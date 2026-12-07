@@ -16,9 +16,10 @@
  "by_code": {
   "ADDRESS_AND_PHONE_UNCONFIRMED": 893,
   "DUPLICATE_CONFLICT": 50,
-  "NAME_MISMATCH": 6,
+  "NAME_SWAPPED": 5,
   "NPI_NOT_FOUND": 3,
-  "NO_NPI": 2
+  "NO_NPI": 2,
+  "NAME_MISMATCH": 1
  },
  "claude_reviewed": 0,
  "claude_verdicts": {},

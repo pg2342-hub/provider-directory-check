@@ -9,9 +9,9 @@
   "phone": "8132692920",
   "flags": [
    {
-    "code": "NAME_MISMATCH",
+    "code": "NAME_SWAPPED",
     "sev": 3,
-    "why": "Directory name 'Stefanny, Molina Mesa PMHNP' does not match NPPES 'Stefanny Molina Mesa'."
+    "why": "First and last name are reversed: the directory files 'Stefanny, Molina Mesa PMHNP' under the last name 'Stefanny', but NPPES lists Stefanny Molina Mesa. A member searching by last name will not find this clinician."
    },
    {
     "code": "ADDRESS_AND_PHONE_UNCONFIRMED",
@@ -31,9 +31,9 @@
   "phone": "8667621743",
   "flags": [
    {
-    "code": "NAME_MISMATCH",
+    "code": "NAME_SWAPPED",
     "sev": 3,
-    "why": "Directory name 'Hadas, Zachor MD' does not match NPPES 'Hadas Zachor'."
+    "why": "First and last name are reversed: the directory files 'Hadas, Zachor MD' under the last name 'Hadas', but NPPES lists Hadas Zachor. A member searching by last name will not find this clinician."
    },
    {
     "code": "ADDRESS_AND_PHONE_UNCONFIRMED",
@@ -70,9 +70,9 @@
   "phone": "7275186444",
   "flags": [
    {
-    "code": "NAME_MISMATCH",
+    "code": "NAME_SWAPPED",
     "sev": 3,
-    "why": "Directory name 'Phyllis, Dougherty ARNP' does not match NPPES 'Phyllis Dougherty'."
+    "why": "First and last name are reversed: the directory files 'Phyllis, Dougherty ARNP' under the last name 'Phyllis', but NPPES lists Phyllis Dougherty. A member searching by last name will not find this clinician."
    }
   ],
   "priority": 39
@@ -138,9 +138,9 @@
   "phone": "8139789494",
   "flags": [
    {
-    "code": "NAME_MISMATCH",
+    "code": "NAME_SWAPPED",
     "sev": 3,
-    "why": "Directory name 'Muqtadir, Khader MD' does not match NPPES 'Khader Muqtadir'."
+    "why": "First and last name are reversed: the directory files 'Muqtadir, Khader MD' under the last name 'Khader', but NPPES lists Khader Muqtadir. A member searching by last name will not find this clinician."
    }
   ],
   "priority": 34
@@ -155,9 +155,9 @@
   "phone": "3522592159",
   "flags": [
    {
-    "code": "NAME_MISMATCH",
+    "code": "NAME_SWAPPED",
     "sev": 3,
-    "why": "Directory name 'Ruthmary, Estabrook APRN' does not match NPPES 'Ruthmary Estabrook'."
+    "why": "First and last name are reversed: the directory files 'Ruthmary, Estabrook APRN' under the last name 'Ruthmary', but NPPES lists Ruthmary Estabrook. A member searching by last name will not find this clinician."
    }
   ],
   "priority": 34
