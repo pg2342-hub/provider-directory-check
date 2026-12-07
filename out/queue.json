@@ -17,7 +17,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The clinician is credentialed as an LMHC and registered in NPPES as a mental health and addiction counselor, but the directory shows her as a Massage Therapist (225700000X), so the specialty should be corrected to mental health counselor.",
+    "why": "The clinician holds an LMHC credential and is registered as a mental health and addiction counselor, but the directory shows the specialty as Massage Therapist (225700000X), a different profession, so the specialty should be corrected to mental health counselor.",
     "by": "claude"
    }
   ],
@@ -139,7 +139,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The clinician is credentialed as an LCSW and registered only as a Clinical Social Worker (1041C0700X), but the directory shows her as a Mental Health Counselor (101YM0800X), which is a separate license type, so the specialty should be corrected to Clinical Social Worker.",
+    "why": "Lisa Armstrong is credentialed as an LCSW and registered only as a Clinical Social Worker (1041C0700X), but the directory shows the clinician as a Mental Health Counselor (101YM0800X), which is a separate licensed profession, so the specialty should be corrected to Clinical Social Worker.",
     "by": "claude"
    }
   ],
@@ -157,7 +157,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The registry was updated in March 2024 and lists this psychiatrist only at Houston, TX and West Hollywood, CA, with no Florida location, so the Tampa listing is likely wrong; call the toll-free number to confirm whether he still sees members in Florida, for example by telehealth, before removing or correcting it.",
+    "why": "The clinician's NPPES record, updated 2024-03-11, lists practice locations only in Houston, TX and West Hollywood, CA and none in Florida, so the Tampa, FL listing is likely outdated and should be confirmed with the clinician's office or removed.",
     "by": "claude"
    }
   ],
@@ -175,7 +175,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The clinician is licensed as a clinical social worker, shown by the LCSW credential and the registry taxonomy 1041C0700X, but the directory lists her as a Mental Health Counselor (101YM0800X), which is a separate license type, so the specialty should be updated to Clinical Social Worker.",
+    "why": "Karyn Restrepo's credential is LCSW and the registry lists only Clinical Social Worker (1041C0700X), so the Mental Health Counselor specialty (101YM0800X) names a different license type; update the specialty to Clinical Social Worker.",
     "by": "claude"
    }
   ],
@@ -247,7 +247,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry and the NP credential show a psychiatric/mental health nurse practitioner, but the directory shows her as a Mental Health Counselor, a different profession, so update the specialty to Nurse Practitioner, Psych/Mental Health (363LP0808X).",
+    "why": "Lalencia Matthews is registered as a Psychiatric/Mental Health Nurse Practitioner (credential NP), which is a different profession from the listed Mental Health Counselor, so the directory specialty should be corrected to the nurse practitioner psych/mental health specialty.",
     "by": "claude"
    }
   ],
@@ -283,25 +283,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated in March 2025 and lists only an Austin, TX practice location for this nurse practitioner, so she has likely moved and the Tampa, FL listing should be verified and removed or updated.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
-  "listing_id": "3c66d40addd5ba9215b2eade55323038a0e047593c8b8444a28dd40543eae929@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
-  "npi": "1295005833",
-  "name": "Flass, Rhiannon DPT",
-  "specialty": "Pediatric Physical Therapist",
-  "behavioral": true,
-  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
-  "phone": "8138218026",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The registry record, updated in April 2022, lists this physical therapist's only practice location in Worcester, MA, so she has likely left the Tampa, FL office; confirm with the office and remove or update the listing.",
+    "why": "The registry record for Margreth Onyiuke was updated in March 2025 and lists only an Austin, TX practice location, so the clinician has likely moved and the Tampa, FL listing should be verified and removed or corrected.",
     "by": "claude"
    }
   ],
@@ -319,7 +301,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "Vonda Roath is a licensed mental health professional (LMHC credential in the listing, registered in NPPES as a Clinical Social Worker), but the directory shows her as a Massage Therapist, which is a different profession, so the specialty should be corrected to a behavioral health counseling specialty.",
+    "why": "Vonda Roath is credentialed as an LMHC and registered in NPPES as a Clinical Social Worker, both mental health professions, so the Massage Therapist specialty (225700000X) shown to members is a different profession and should be corrected to a mental health counseling or clinical social work specialty.",
     "by": "claude"
    }
   ],
@@ -409,7 +391,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The directory lists her as a Mental Health Counselor, but her PsyD credential and her registry taxonomy (Clinical Psychologist, 103TC0700X) show she is a psychologist, which is a different profession, so the specialty should be corrected to Clinical Psychologist.",
+    "why": "Julie Williams holds a PsyD and is registered as a Clinical Psychologist (103TC0700X), but the directory shows the clinician as a Mental Health Counselor (101YM0800X), which is a different profession, so the specialty should be corrected to Clinical Psychologist.",
     "by": "claude"
    }
   ],
@@ -427,7 +409,43 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "Roberto Lluch is an MD registered in NPPES as a psychiatrist (2084P0800X), but the directory shows him as a Mental Health Counselor (101YM0800X), which is a different profession, so the specialty should be corrected to Psychiatry.",
+    "why": "Roberto Lluch, MD is registered in NPPES as a psychiatrist (2084P0800X), but the directory shows the clinician as a Mental Health Counselor (101YM0800X), which is a different profession, so the specialty should be corrected to Psychiatry.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "c55d4aa0c09932191b932d499b99119149026475980eecd0bf7f0cc2e32ae41b@a53d4c2f33f332684db540a180ab185e84be3da7c59049cd3074accdcf4f2534",
+  "npi": "1063115665",
+  "name": "Francavilla, Aubrey LCSW",
+  "specialty": "Clinical Social Worker",
+  "behavioral": true,
+  "address": "2727 W Dr Martin Luther King Jr, Blvd Ste 640, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The directory shows Aubrey Francavilla as a Licensed Clinical Social Worker (LCSW), but the registry lists the clinician only as a Mental Health Counselor, which is a separate license, so verify the clinician's actual license and correct the specialty and credential.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "9c5d15271191c66a44eb819c73a72f768232bee731e49a315370c6e65dff9d49@d25657752b2c9ed301e6457b80a379d9e9648f4aec4a6a00220f91e11c979fc1",
+  "npi": "1063115665",
+  "name": "Francavilla, Aubrey LCSW",
+  "specialty": "Clinical Social Worker",
+  "behavioral": true,
+  "address": "3001 W Dr Martin Luther King Jr, Blvd, Tampa FL 33607",
+  "phone": "8138704000",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The directory shows Aubrey Francavilla as a Licensed Clinical Social Worker (LCSW), but the registry lists the clinician only as a Mental Health Counselor, which is a separate license, so verify the clinician's actual license and correct the specialty and credential.",
     "by": "claude"
    }
   ],
@@ -445,7 +463,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated recently (2025-09-11) and lists only an Oswego, NY practice for Dr. Patil, so he has likely moved and the Tampa, FL listing should be verified with the office and corrected or removed.",
+    "why": "The registry record for Vilas Patil was updated in September 2025 and lists only a practice location in Oswego, NY, so the clinician has likely moved and the Tampa, FL listing should be verified and corrected or removed.",
     "by": "claude"
    }
   ],
@@ -463,7 +481,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated recently (2025-09-11) and lists only an Oswego, NY practice for Dr. Patil, so he has likely moved and the Tampa, FL listing should be verified with the office and corrected or removed.",
+    "why": "The registry record for Vilas Patil was updated in September 2025 and lists only a practice location in Oswego, NY, so the clinician has likely moved and the Tampa, FL listing should be verified and corrected or removed.",
     "by": "claude"
    }
   ],
@@ -499,7 +517,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists her only as a psychologist (Clinical Neuropsychologist, Clinical, Rehabilitation) with a PhD, but the directory shows her as a Mental Health Counselor (101YM0800X), which is a different profession; update the specialty to the appropriate psychologist/neuropsychologist code.",
+    "why": "Seema Weinstein is a PhD registered only under psychologist taxonomies (clinical neuropsychologist, clinical and rehabilitation psychologist), so the Mental Health Counselor listing (101YM0800X) shows a different profession and the specialty should be corrected to psychologist.",
     "by": "claude"
    }
   ],
@@ -553,7 +571,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists this MD only under Internal Medicine and Hospice and Palliative Medicine, with no psychiatry taxonomy, so showing her to members as a Psychiatry Physician is likely wrong and the specialty should be confirmed with the office and corrected.",
+    "why": "The directory shows Amanda Wilson (registry name Wilson Morris) as a Psychiatry physician, but the registry lists the clinician only under Internal Medicine and Hospice and Palliative Medicine, which is a different specialty rather than a more detailed version of psychiatry, so the analyst should confirm the specialty with the office and correct the listing.",
     "by": "claude"
    }
   ],
@@ -571,7 +589,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "William Holmes is credentialed as an LMHC and registered in NPPES only as a Mental Health Counselor (101YM0800X), but the directory shows him as a Massage Therapist (225700000X); change the specialty to mental health counselor.",
+    "why": "William Holmes is credentialed as an LMHC and registered in NPPES as a Mental Health Counselor (101YM0800X), but the directory shows Massage Therapist (225700000X), a different profession, so the specialty should be corrected to mental health counseling.",
     "by": "claude"
    }
   ],
@@ -794,7 +812,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The registry record, updated August 2023, lists Dr. Rua's only practice location in Plainsboro, NJ, so he has likely moved and the Tampa, FL listing should be verified and removed or corrected.",
+    "why": "The NPI registry record for Juan Rua, updated in August 2023, lists only a practice in Plainsboro, NJ, so the clinician has likely moved and the Tampa, FL listing should be verified with the office and removed or updated.",
     "by": "claude"
    }
   ],
@@ -891,6 +909,24 @@
   "priority": 34
  },
  {
+  "listing_id": "1e1718e696c3a505f6ebc523c4ccd9c7bf454ef50a944bee4aa327146f3ec9f1@0608b486cf774edd96883c596da50dbf14ad777eb4f15743170aa7e950297c22",
+  "npi": "1508217951",
+  "name": "Cable, Robert A DO",
+  "specialty": "Family Medicine Physician (Specialist)",
+  "behavioral": false,
+  "address": "3001 W Dr Martin Luther King, Jr Blvd 3 East Ms 3075, Tampa FL 33607",
+  "phone": "8133028388",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists Robert Cable, DO, only as a Hospitalist and Internal Medicine physician, with no Family Medicine taxonomy, so verify the specialty with the clinician and likely change the listing from Family Medicine to Internal Medicine/Hospitalist.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
   "listing_id": "25f6eb210746582585413832d32c41309229fe533e0899900817fee2bbdb3508@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b",
   "npi": "1356013544",
   "name": "Thomas, Rohit PAC",
@@ -902,7 +938,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The directory shows Rohit Thomas as a Nurse Practitioner (363L00000X), but his credential is PA-C and the registry lists him only as a Physician Assistant (363A00000X), so the specialty should be corrected to Physician Assistant.",
+    "why": "Rohit Thomas is credentialed as PA-C and registered in NPPES only as a Physician Assistant (363A00000X), but the directory shows the clinician as a Nurse Practitioner (363L00000X), which is a different profession, so the specialty should be corrected to Physician Assistant.",
     "by": "claude"
    }
   ],
@@ -920,7 +956,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "Ellen Lockwood is a physician assistant (PA-C, registry taxonomy 363A00000X), but the directory lists her as a Dermatology Physician (207N00000X), so her specialty should be corrected to Physician Assistant.",
+    "why": "The clinician is a physician assistant (PA-C credential and NPPES taxonomy 363A00000X), but the directory shows a physician specialty (Dermatology Physician, 207N00000X), so the specialty should be corrected to Physician Assistant.",
     "by": "claude"
    }
   ],
@@ -974,7 +1010,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated on 2025-10-28 and lists Dr. Tuli's only practice location in San Antonio, TX, not Tampa, FL, so he has likely moved and the Tampa listing should be verified and removed or updated.",
+    "why": "Richard Tuli's registry record was updated on 2025-10-28 and lists only a San Antonio, TX practice, so the clinician has likely moved and the Tampa, FL listing should be verified and removed or updated.",
     "by": "claude"
    }
   ],
@@ -992,7 +1028,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The directory lists this MD as a student in a training program, but her registry record (updated October 2025) shows her as a Physical Medicine & Rehabilitation physician at this same Dale Mabry address, so the listing appears to reflect an outdated training status and should be updated to PM&R.",
+    "why": "The directory lists Anabel Anon-Vila, MD as a student in a training program, but the registry, updated 2025-10-02, lists the clinician as a Physical Medicine & Rehabilitation physician, so the training code is likely outdated and the specialty should be updated to Physical Medicine & Rehabilitation.",
     "by": "claude"
    }
   ],
@@ -1010,7 +1046,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated recently (2026-06-15) and lists only a Pittsburgh, PA practice location at Magee-Womens Hospital of UPMC, where she appears to be in training, so the Tampa, FL listing is likely outdated and should be verified or removed.",
+    "why": "The NPI registry was updated 2026-06-15 and lists only a Pittsburgh, PA practice location (Magee-Womens Hospital of UPMC), so Rosiris Leon Rivera has likely left the Tampa, FL office; confirm with the Tampa office and remove or update the listing.",
     "by": "claude"
    }
   ],
@@ -1028,7 +1064,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated recently (2026-06-15) and lists only a Pittsburgh, PA practice location at Magee-Womens Hospital of UPMC, where she appears to be in training, so the Tampa, FL listing is likely outdated and should be verified or removed.",
+    "why": "The NPI registry was updated 2026-06-15 and lists only a Pittsburgh, PA practice location (Magee-Womens Hospital of UPMC), so Rosiris Leon Rivera has likely left the Tampa, FL office; confirm with the Tampa office and remove or update the listing.",
     "by": "claude"
    }
   ],
@@ -1046,7 +1082,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated recently (2026-06-15) and lists only a Pittsburgh, PA practice location at Magee-Womens Hospital of UPMC, where she appears to be in training, so the Tampa, FL listing is likely outdated and should be verified or removed.",
+    "why": "The NPI registry was updated 2026-06-15 and lists only a Pittsburgh, PA practice location (Magee-Womens Hospital of UPMC), so Rosiris Leon Rivera has likely left the Tampa, FL office; confirm with the Tampa office and remove or update the listing.",
     "by": "claude"
    }
   ],
@@ -1064,7 +1100,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated recently (2026-06-15) and lists only a Pittsburgh, PA practice location at Magee-Womens Hospital of UPMC, where she appears to be in training, so the Tampa, FL listing is likely outdated and should be verified or removed.",
+    "why": "The NPI registry was updated 2026-06-15 and lists only a Pittsburgh, PA practice location (Magee-Womens Hospital of UPMC), so Rosiris Leon Rivera has likely left the Tampa, FL office; confirm with the Tampa office and remove or update the listing.",
     "by": "claude"
    }
   ],
@@ -1082,7 +1118,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated in September 2024 and lists Dr. Rivero's only practice location at 3800 Reservoir Rd NW in Washington, DC, so he has likely left the Tampa, FL office; verify with the Tampa office and update or remove the listing.",
+    "why": "The registry record for Gustavo Rivero was updated in September 2024 and lists only a Washington, DC practice (3800 Reservoir Rd NW), so the clinician has likely moved and the Tampa, FL listing should be verified and corrected or removed.",
     "by": "claude"
    }
   ],
@@ -1100,7 +1136,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated in September 2024 and lists Dr. Rivero's only practice location at 3800 Reservoir Rd NW in Washington, DC, so he has likely left the Tampa, FL office; verify with the Tampa office and update or remove the listing.",
+    "why": "The registry record for Gustavo Rivero was updated in September 2024 and lists only a Washington, DC practice (3800 Reservoir Rd NW), so the clinician has likely moved and the Tampa, FL listing should be verified and corrected or removed.",
     "by": "claude"
    }
   ],
@@ -1136,7 +1172,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists this clinician as a Speech-Language Pathologist (consistent with the ST credential), but the directory shows her under Early Intervention Provider Agency, which is an organization type rather than her profession, so the specialty should be updated to Speech-Language Pathologist (235Z00000X).",
+    "why": "The clinician is registered as a Speech-Language Pathologist (235Z00000X), and the ST credential matches that, but the directory shows the organizational category 'Early Intervention Provider Agency' (252Y00000X), so the specialty should be corrected to speech-language pathology.",
     "by": "claude"
    }
   ],
@@ -1154,7 +1190,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry, updated recently on 2026-08-03, lists Dr. Stefi's only practice location at 3800 Reservoir Rd NW in Washington, DC, so she has likely moved and the Tampa, FL listing should be verified and removed or updated.",
+    "why": "The registry record for Erinda Stefi was updated recently (2026-08-03) and lists only a practice location in Washington, DC, so the clinician has likely moved and the Tampa, FL listing should be verified and corrected or removed.",
     "by": "claude"
    }
   ],
@@ -1172,7 +1208,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists this individual only as an Occupational Therapist (225X00000X), matching the OT credential, but the directory shows her under the organizational code 'Early Intervention Provider Agency' (252Y00000X). The specialty should be updated to Occupational Therapist.",
+    "why": "Stacie Jozwiak (registry name Stacie Fox) is registered and credentialed as an individual Occupational Therapist (225X00000X), but the directory shows the organizational category Early Intervention Provider Agency (252Y00000X), so the listed specialty should be corrected to Occupational Therapist.",
     "by": "claude"
    }
   ],
@@ -1244,7 +1280,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated in November 2023 and lists only a Shakopee, MN practice location for Dr. Khattab, so he has likely moved and the Tampa, FL listing should be verified and removed or updated.",
+    "why": "The clinician's registry record, updated 2023-11-28, lists only a practice location in Shakopee, MN, with no Florida location, which suggests Mohamed Khattab has moved and the Tampa, FL listing should be verified and likely removed or updated.",
     "by": "claude"
    }
   ],
@@ -1262,25 +1298,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated in November 2023 and lists only a Shakopee, MN practice location for Dr. Khattab, so he has likely moved and the Tampa, FL listing should be verified and removed or updated.",
-    "by": "claude"
-   }
-  ],
-  "priority": 34
- },
- {
-  "listing_id": "900ccc497bf59aedd4454d5bba3387b98216c1776370e8f677a3dc6718d2d9f5@c23e28a0f98d339e05a1a14a2999d775257e7eb65526d158af550ef1344b760f",
-  "npi": "1730788266",
-  "name": "Jacob, Aarcha M NP",
-  "specialty": "Family Nurse Practitioner",
-  "behavioral": false,
-  "address": "15303 Amberly Dr, Ste A, Tampa FL 33647",
-  "phone": "8137519727",
-  "flags": [
-   {
-    "code": "WRONG_SPECIALTY",
-    "sev": 3,
-    "why": "The registry lists Aarcha Jacob as an Allergy & Immunology physician (207KA0200X) practicing in Bradenton and Sarasota, while the directory shows her as a Family Nurse Practitioner with an NP credential, which is a different profession. Verify her credential and specialty with the practice and correct the listing.",
+    "why": "The clinician's registry record, updated 2023-11-28, lists only a practice location in Shakopee, MN, with no Florida location, which suggests Mohamed Khattab has moved and the Tampa, FL listing should be verified and likely removed or updated.",
     "by": "claude"
    }
   ],
@@ -1298,7 +1316,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists Natalie Mikkelson as an individual Speech-Language Pathologist (235Z00000X), which matches the SLP credential in her name, but the directory shows her under the organizational code Early Intervention Provider Agency (252Y00000X); update her specialty to Speech-Language Pathologist.",
+    "why": "Natalie Mikkelson is credentialed and registered as a Speech-Language Pathologist (235Z00000X), but the directory shows the organizational code Early Intervention Provider Agency (252Y00000X), so the listing should be updated to show Speech-Language Pathologist.",
     "by": "claude"
    }
   ],
@@ -1316,7 +1334,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists this APRN only as a Nurse Practitioner (Acute Care and Gerontology), but the directory shows her as an Adult Health Clinical Nurse Specialist, which is a separate APRN role. Update the listed specialty to the matching Nurse Practitioner taxonomy, or confirm with the office whether she also holds a CNS certification.",
+    "why": "The registry lists Emma Cauwenberghs only as a Nurse Practitioner (Acute Care and Gerontology), which is a different advanced practice nursing role from the Adult Health Clinical Nurse Specialist shown to members, so the listing should likely be updated to the nurse practitioner specialty.",
     "by": "claude"
    }
   ],
@@ -1370,7 +1388,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists only Physical Therapist (225100000X) and the listing's credential is PT, but the directory shows her as a General Practice Physician (208D00000X), which is a different profession; correct the specialty to Physical Therapist.",
+    "why": "The clinician is credentialed as a PT and registered only as a Physical Therapist (225100000X), but the directory shows a General Practice Physician specialty (208D00000X), which is a different profession, so the specialty should be corrected to Physical Therapist.",
     "by": "claude"
    }
   ],
@@ -1388,7 +1406,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated on 2026-06-11 and lists this nuclear medicine physician's only practice location in Northport, NY, so he has likely moved and the Tampa, FL listing should be verified and removed or updated.",
+    "why": "The clinician's registry record was updated recently (2026-06-11) and lists only a practice location in Northport, NY, so Mark Desantis has likely moved and the Tampa, FL listing should be verified and removed or updated.",
     "by": "claude"
    }
   ],
@@ -1478,7 +1496,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry and the CCC-SLP credential show an individual speech-language pathologist (235Z00000X), but the directory lists her under the organizational code Early Intervention Provider Agency (252Y00000X), so the specialty should be corrected to Speech-Language Pathologist.",
+    "why": "Erica Amerson is credentialed (CCC-SLP) and registered as a Speech-Language Pathologist (235Z00000X), but the directory shows the organizational code Early Intervention Provider Agency (252Y00000X), so the specialty should be corrected to Speech-Language Pathologist.",
     "by": "claude"
    }
   ],
@@ -1496,7 +1514,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists Dr. Wilson only as a Neurological Surgery physician, but the directory shows him as a Neurology Physician; these are distinct specialties rather than the same one at a different level of detail, so confirm with the office and correct the listed specialty.",
+    "why": "The directory shows Axel Wilson as a Neurology physician, but the registry lists the clinician only under Neurological Surgery, a separate surgical specialty rather than a more or less detailed version of neurology, so the specialty should be verified and likely corrected to neurosurgery.",
     "by": "claude"
    }
   ],
@@ -1514,7 +1532,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists Dr. Wilson only as a Neurological Surgery physician, but the directory shows him as a Neurology Physician; these are distinct specialties rather than the same one at a different level of detail, so confirm with the office and correct the listed specialty.",
+    "why": "The directory shows Axel Wilson as a Neurology physician, but the registry lists the clinician only under Neurological Surgery, a separate surgical specialty rather than a more or less detailed version of neurology, so the specialty should be verified and likely corrected to neurosurgery.",
     "by": "claude"
    }
   ],
@@ -1532,7 +1550,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists this APRN only as a Women's Health Nurse Practitioner (363LW0102X), but the directory shows her as a Women's Health Clinical Nurse Specialist (364SW0102X), which is a different APRN role, so the specialty should be changed to Nurse Practitioner, Women's Health.",
+    "why": "The registry lists Trina Williams only as a Women's Health Nurse Practitioner (363LW0102X), a different APRN role from the Women's Health Clinical Nurse Specialist (364SW0102X) the directory shows, so the specialty should be corrected to the nurse practitioner code.",
     "by": "claude"
    }
   ],
@@ -1550,7 +1568,7 @@
    {
     "code": "WRONG_SPECIALTY",
     "sev": 3,
-    "why": "The registry lists Dr. Bricoune only as a Neurological Surgery physician, but the directory shows her as Neurology (2084N0400X), which is a separate specialty rather than a narrower or broader version of hers, so the listing should be checked and likely changed to neurosurgery (207T00000X).",
+    "why": "The registry lists Ornella Bricoune, MD, only under Neurological Surgery, a separate surgical specialty rather than a more detailed form of Neurology, so the listing likely needs to change from Neurology Physician to Neurological Surgery unless the office confirms the clinician practices as a neurologist.",
     "by": "claude"
    }
   ],
@@ -1586,7 +1604,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated in July 2023 and lists Dr. Bhat's only practice location in Chicago, IL, not the Tampa, FL listing, so she has likely moved; verify with the Tampa office and remove or update the listing.",
+    "why": "The clinician's registry record was updated fairly recently (2023-07-31) and lists only a Chicago, IL practice location, so Deepa Bhat has likely moved and the Tampa, FL listing should be verified with the office and removed or updated.",
     "by": "claude"
    }
   ],
@@ -1640,7 +1658,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The registry was updated in March 2025 and lists Dr. Budwany's only practice location in Lawrenceville, GA, so he has likely moved and the Tampa, FL listing should be verified and corrected or removed.",
+    "why": "The registry was updated in March 2025 and lists Ryan Budwany's only practice location in Lawrenceville, GA, so the clinician has likely moved and the Tampa, FL listing should be verified and removed or updated.",
     "by": "claude"
    }
   ],
@@ -1694,7 +1712,7 @@
    {
     "code": "LIKELY_MOVED",
     "sev": 3,
-    "why": "The NPI registry was updated in July 2023 and lists Dr. Bhat's only practice location in Chicago, IL, not the Tampa, FL listing, so she has likely moved; verify with the Tampa office and remove or update the listing.",
+    "why": "The clinician's registry record was updated fairly recently (2023-07-31) and lists only a Chicago, IL practice location, so Deepa Bhat has likely moved and the Tampa, FL listing should be verified with the office and removed or updated.",
     "by": "claude"
    }
   ],
@@ -1735,6 +1753,24 @@
   "priority": 24
  },
  {
+  "listing_id": "557780f1120129db09264975709f779c99be90ea2b5569a084cba624c89ece09@0043db28327c50d1bc077756d91703362b041ac567aea01411ddce1c19cf3346",
+  "npi": "1316692601",
+  "name": "Margaret, Erin R APRN",
+  "specialty": "Nurse Practitioner",
+  "behavioral": false,
+  "address": "2901 W Swann Ave, Tampa FL 33609",
+  "phone": "8138736400",
+  "flags": [
+   {
+    "code": "NAME_DIFFERS",
+    "sev": 2,
+    "why": "The directory lists the clinician's last name as Margaret, but the registry records the name as Erin Reilly with no other last names on file, so the listing appears to have a misordered or incorrect last name and should be corrected to Reilly, Erin.",
+    "by": "claude"
+   }
+  ],
+  "priority": 24
+ },
+ {
   "listing_id": "ac7a95fb1819a0fa370fb6183525317a8b1334f7b26ef77a687298b1f45194a4@6e4fad79bd00809437ce8adeb93a9133956e54e88f9a7d912fb1455bc75d5958",
   "npi": "1841632544",
   "name": "Tomam, Jullia MD",
@@ -1746,7 +1782,7 @@
    {
     "code": "NAME_DIFFERS",
     "sev": 2,
-    "why": "The specialty and address match the registry, so this is the same clinician, but the directory misspells her name as \"Jullia Tomam\" instead of \"Julia Toman\" and the listing should be corrected.",
+    "why": "The listing appears to misspell the clinician's name as 'Tomam, Jullia' where the registry has 'Julia Toman'. The specialty and address match, so this is likely the same clinician, and the listing should be corrected to 'Toman, Julia MD'.",
     "by": "claude"
    }
   ],
@@ -1902,7 +1938,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory's Clinical Social Worker specialty matches the LCSW credential on the listing, but the registry, last updated in 2012, lists him only as a Mental Health Counselor, so verify his current license type with the office or the state licensing board.",
+    "why": "The listing shows Christopher Chiappetta as an LCSW and Clinical Social Worker, but the registry record (last updated 2012) shows only a Mental Health Counselor taxonomy, so the analyst should check the state license to confirm whether the clinician holds a clinical social work license.",
     "by": "claude"
    }
   ],
@@ -1920,7 +1956,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory shows her as an LCSW clinical social worker, but her registry taxonomy is mental health counselor, a separately licensed profession, so check her Florida license type and correct either the directory specialty or have her update NPPES.",
+    "why": "The directory shows Kristen Seidl Denick as an LCSW and Clinical Social Worker, but the registry lists the clinician only as a Mental Health Counselor, which is a different profession; check the Florida license to see whether the clinician holds an LCSW or a counselor (LMHC) license, then correct the listing or the registry taxonomy to match.",
     "by": "claude"
    }
   ],
@@ -1938,7 +1974,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory's LMHC credential matches the Counselor specialty, but the NPI registry lists him only as a Clinical Social Worker, so verify with the Florida license lookup or the office which license he holds before changing the specialty.",
+    "why": "The listing's LMHC credential matches the Counselor specialty shown, but the registry lists Frederick Potter only as a Clinical Social Worker, so check the clinician's state license to confirm whether it is an LMHC, an LCSW, or both before changing the specialty.",
     "by": "claude"
    }
   ],
@@ -1974,7 +2010,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory's LCSW credential matches the Clinical Social Worker specialty shown, but the registry lists her only as a Clinical Psychologist, a different profession. Verify her license type with the Florida licensing board or the office before changing the listing.",
+    "why": "The listing's LCSW credential matches the Clinical Social Worker specialty, but the NPPES registry lists Nattasha Del Puppo only as a Clinical Psychologist, a different profession, so check the clinician's Florida license to confirm which specialty is correct.",
     "by": "claude"
    }
   ],
@@ -1993,6 +2029,24 @@
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
     "why": "The registry lists only San Antonio, TX practice locations, but it was last updated in August 2019 and may be stale, so call the Tampa office at 813-870-4300 to confirm whether Dr. Rodriguez still practices at 4918 N Habana Ave.",
+    "by": "claude"
+   }
+  ],
+  "priority": 19
+ },
+ {
+  "listing_id": "3c66d40addd5ba9215b2eade55323038a0e047593c8b8444a28dd40543eae929@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
+  "npi": "1295005833",
+  "name": "Flass, Rhiannon DPT",
+  "specialty": "Pediatric Physical Therapist",
+  "behavioral": true,
+  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
+  "phone": "8138218026",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "why": "The clinician's only registry practice location is in Worcester, MA, with a toll-free phone that may belong to a corporate or billing office, and the record was last updated in April 2022, so the registry may be stale. Call the Tampa office at 813-821-8026 to confirm whether Rhiannon Flass still practices there.",
     "by": "claude"
    }
   ],
@@ -2046,7 +2100,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory shows Mental Health Counselor with an LMHC credential, but the registry lists only Clinical Social Worker, a different license, and the registry record was last updated in 2007 and may be stale, so check the Florida license board or call the office to confirm which license she holds.",
+    "why": "The listing's LMHC credential matches the Mental Health Counselor specialty, but the clinician's registry record (last updated in 2007) shows only Clinical Social Worker, so check the clinician's current Florida license type before changing the specialty.",
     "by": "claude"
    }
   ],
@@ -2107,6 +2161,24 @@
   "priority": 19
  },
  {
+  "listing_id": "b6d696771c7683591d9f06e937018037c0791772e13da02b17832917c6371974@328dbfba8e74f74aa6f046462a9c75dc2e47e96e823d91ab2894fb891a212984",
+  "npi": "1558729939",
+  "name": "Huertas, Erica LMHC",
+  "specialty": "Mental Health Counselor",
+  "behavioral": true,
+  "address": "5835 Memorial Hwy, Ste 19, Tampa FL 33615",
+  "phone": "8135861414",
+  "flags": [
+   {
+    "code": "NAME_UNCLEAR",
+    "sev": 1,
+    "why": "The registry lists this clinician as Erica Cossia with no former last names on file, while the directory shows Huertas; the matching phone and mental health counselor taxonomy suggest the same person after a name change, so call the office to confirm which last name is current.",
+    "by": "claude"
+   }
+  ],
+  "priority": 19
+ },
+ {
   "listing_id": "cb63e2ee35420fdff77ba658f51522dc69b22ab8b35702b500d353fe191563d2@b27739e01b4edc79350036f9794c723880658b1e4c5b746b9b386dd28e51682a",
   "npi": "1821649211",
   "name": "Munz, Shannon T APRN",
@@ -2154,7 +2226,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory lists him as an LMHC and Mental Health Counselor, but his only registry taxonomy is Clinical Social Worker, a different license. It isn't clear whether he holds both licenses or one source is wrong, so confirm his actual license type with the office or the Florida licensing board before changing the specialty.",
+    "why": "The directory shows Frederick Potter with the LMHC credential as a Mental Health Counselor, but the registry lists only a Clinical Social Worker taxonomy, so check the Florida license lookup to confirm which license the clinician holds before keeping or changing the specialty.",
     "by": "claude"
    }
   ],
@@ -2172,7 +2244,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory lists her as an LCSW and Social Worker, but her NPPES record lists only Mental Health Counselor (101YM0800X), which is a different license type, so check the Florida license lookup to confirm whether she holds an LCSW or an LMHC before keeping or changing the specialty.",
+    "why": "The directory's Social Worker listing matches the LCSW credential on the listing, but the clinician's registry record shows only Counselor, Mental Health, so check the clinician's state license to see whether Aubrey Francavilla is licensed as a clinical social worker or a mental health counselor.",
     "by": "claude"
    }
   ],
@@ -2190,61 +2262,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory lists her as an LCSW and Social Worker, but her NPPES record lists only Mental Health Counselor (101YM0800X), which is a different license type, so check the Florida license lookup to confirm whether she holds an LCSW or an LMHC before keeping or changing the specialty.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "e83332d51dd6594cb3984ae0f6094adf232a5891ed72d6fb3ca2fc1548e1e6bb@ce7219b3503d31b4b08c6cb4d56e884c0128c52f573f6e17c9a6c86066f85f1c",
-  "npi": "1356883276",
-  "name": "Melton, Barry P LCSW",
-  "specialty": "Clinical Social Worker",
-  "behavioral": true,
-  "address": "3610 Madaca Ln, Tampa FL 33618",
-  "phone": "8139731304",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "The directory lists an LCSW credential and shows Clinical Social Worker, but the registry has him only under the generic Counselor taxonomy, which is a different profession. Since the registry was last updated in 2018, check his Florida license type (LCSW vs. LMHC) to confirm which specialty is correct.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "c55d4aa0c09932191b932d499b99119149026475980eecd0bf7f0cc2e32ae41b@a53d4c2f33f332684db540a180ab185e84be3da7c59049cd3074accdcf4f2534",
-  "npi": "1063115665",
-  "name": "Francavilla, Aubrey LCSW",
-  "specialty": "Clinical Social Worker",
-  "behavioral": true,
-  "address": "2727 W Dr Martin Luther King Jr, Blvd Ste 640, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "The directory's LCSW credential matches its Clinical Social Worker specialty, but the registry lists only a Mental Health Counselor taxonomy, so check the state license to confirm whether she is an LCSW or an LMHC.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "9c5d15271191c66a44eb819c73a72f768232bee731e49a315370c6e65dff9d49@d25657752b2c9ed301e6457b80a379d9e9648f4aec4a6a00220f91e11c979fc1",
-  "npi": "1063115665",
-  "name": "Francavilla, Aubrey LCSW",
-  "specialty": "Clinical Social Worker",
-  "behavioral": true,
-  "address": "3001 W Dr Martin Luther King Jr, Blvd, Tampa FL 33607",
-  "phone": "8138704000",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "The directory's LCSW credential matches its Clinical Social Worker specialty, but the registry lists only a Mental Health Counselor taxonomy, so check the state license to confirm whether she is an LCSW or an LMHC.",
+    "why": "The directory's Social Worker listing matches the LCSW credential on the listing, but the clinician's registry record shows only Counselor, Mental Health, so check the clinician's state license to see whether Aubrey Francavilla is licensed as a clinical social worker or a mental health counselor.",
     "by": "claude"
    }
   ],
@@ -3028,7 +3046,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory shows her as an ARNP nurse practitioner, but her registry record has no nurse practitioner code, only Registered Nurse (Wound Care) plus physician cardiology and hyperbaric medicine codes that a nurse would not hold, so check her Florida APRN license before keeping or changing the Nurse Practitioner specialty.",
+    "why": "The directory's ARNP credential fits the Nurse Practitioner listing, but the registry has no nurse practitioner code, only Registered Nurse (Wound Care) plus physician specialties that a nurse cannot hold, so the analyst should check the state license to confirm whether Kristin Eversole is licensed as an APRN or only as an RN.",
     "by": "claude"
    }
   ],
@@ -3046,7 +3064,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The registry lists her as an MD in pediatric cardiology, while the directory shows adult Cardiovascular Disease; both are physician cardiology, but pediatric and adult cardiology are separate specialties, so call the office to confirm she sees adult patients (e.g., adult congenital heart disease) before keeping the adult cardiology listing.",
+    "why": "Frances Arrillaga is an MD cardiologist in both sources, but the registry lists Pediatric Cardiology while the directory shows adult Cardiovascular Disease, so call the office to confirm whether the clinician sees adult Medicare members before keeping or changing the specialty.",
     "by": "claude"
    }
   ],
@@ -3065,24 +3083,6 @@
     "code": "NAME_UNCLEAR",
     "sev": 1,
     "why": "The first name, Tampa address, phone, and nurse practitioner profession all match, but the registry shows the last name Joniak with no record of Brown as another name, so call the office to confirm whether this is a married-name change and which surname is current.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "1e1718e696c3a505f6ebc523c4ccd9c7bf454ef50a944bee4aa327146f3ec9f1@0608b486cf774edd96883c596da50dbf14ad777eb4f15743170aa7e950297c22",
-  "npi": "1508217951",
-  "name": "Cable, Robert A DO",
-  "specialty": "Family Medicine Physician (Specialist)",
-  "behavioral": false,
-  "address": "3001 W Dr Martin Luther King, Jr Blvd 3 East Ms 3075, Tampa FL 33607",
-  "phone": "8133028388",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Both sources describe a DO physician, but the directory shows Family Medicine while the registry lists only Internal Medicine and Hospitalist, so confirm the doctor's actual specialty and whether he sees outpatient members before changing the listing.",
     "by": "claude"
    }
   ],
@@ -3262,7 +3262,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "The registry shows only a Bronx, NY practice, but it was last updated in February 2022, which may be too old to confirm a move; call the Tampa office to verify she still practices there.",
+    "why": "The registry lists the clinician only at a Bronx, NY location, but that record was last updated in February 2022 and may be out of date, so call the Tampa office at 813-579-1769 to confirm whether Mayada Ali still practices there.",
     "by": "claude"
    }
   ],
@@ -3281,24 +3281,6 @@
     "code": "NAME_UNCLEAR",
     "sev": 1,
     "why": "The first name and nurse practitioner profession match, but the registry lists the last name as Sussman with no other last names recorded, and the practice address is different. This could be an unrecorded married-name change or a mismatched NPI, so call the office to confirm the clinician's legal name and NPI.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "2447b31d638b6033c57f921577961db85e200841c118fcc9601e054a26867904@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b",
-  "npi": "1255581070",
-  "name": "Nallu, Sagarika MD",
-  "specialty": "Sleep Medicine (Family Medicine) Physician",
-  "behavioral": false,
-  "address": "1 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218029",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Both sources describe an MD physician, and sleep medicine is a plausible subspecialty for a child neurologist, but the directory files it under Family Medicine while the registry lists only Child Neurology, so confirm with the office whether she practices sleep medicine and recode it under Neurology if so.",
     "by": "claude"
    }
   ],
@@ -3334,7 +3316,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Both sources show a physician (MD), but the registry lists only Anesthesiology\u2013Critical Care Medicine while the directory shows Pulmonary Disease, a different board specialty that overlaps only through critical care, so the office should confirm whether he actually practices pulmonology.",
+    "why": "Jack Haj Obeid is an MD in both sources, but the registry lists only Anesthesiology, Critical Care Medicine rather than Pulmonary Disease; the clinician may practice critical care alongside pulmonologists without being one, so confirm with the office whether pulmonary disease is an accurate specialty for members.",
     "by": "claude"
    }
   ],
@@ -3352,7 +3334,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Both sources show a physician (MD), but the registry lists only Anesthesiology\u2013Critical Care Medicine while the directory shows Pulmonary Disease, a different board specialty that overlaps only through critical care, so the office should confirm whether he actually practices pulmonology.",
+    "why": "Jack Haj Obeid is an MD in both sources, but the registry lists only Anesthesiology, Critical Care Medicine rather than Pulmonary Disease; the clinician may practice critical care alongside pulmonologists without being one, so confirm with the office whether pulmonary disease is an accurate specialty for members.",
     "by": "claude"
    }
   ],
@@ -3370,7 +3352,25 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "The registry's only practice location is in Houston, TX, but that record was last updated in 2015 and still lists him as a trainee, so it is likely stale; call the Tampa office to confirm Dr. Bradshaw still practices at 13330 USF Laurel Dr.",
+    "why": "The registry lists Anthony Bradshaw only in Houston, TX, but that record was last updated in 2015 and still shows a trainee taxonomy, so it is likely stale; call the Tampa office to confirm the clinician still practices there.",
+    "by": "claude"
+   }
+  ],
+  "priority": 14
+ },
+ {
+  "listing_id": "900ccc497bf59aedd4454d5bba3387b98216c1776370e8f677a3dc6718d2d9f5@c23e28a0f98d339e05a1a14a2999d775257e7eb65526d158af550ef1344b760f",
+  "npi": "1730788266",
+  "name": "Jacob, Aarcha M NP",
+  "specialty": "Family Nurse Practitioner",
+  "behavioral": false,
+  "address": "15303 Amberly Dr, Ste A, Tampa FL 33647",
+  "phone": "8137519727",
+  "flags": [
+   {
+    "code": "SPECIALTY_UNCLEAR",
+    "sev": 1,
+    "why": "The directory shows the clinician as a Family Nurse Practitioner, matching the NP credential, but the NPPES record lists only a physician Allergy & Immunology taxonomy at Bradenton and Sarasota offices, so contact the clinician or the Tampa office to confirm the licensed profession and specialty.",
     "by": "claude"
    }
   ],
@@ -3388,7 +3388,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The listing's APRN credential matches the Pediatric Nurse Practitioner specialty, but the registry lists her only under the physician Pediatrics taxonomy, so check her state license to confirm whether she is a nurse practitioner or a physician before changing the listing.",
+    "why": "The directory shows Gabriella Papachrisanthou as a Pediatric Nurse Practitioner, which matches the APRN credential, but the registry lists only the physician Pediatrics taxonomy (208000000X), so check the clinician's state license to confirm whether the clinician is a nurse practitioner or a physician.",
     "by": "claude"
    }
   ],
@@ -3442,7 +3442,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Both sources show an MD primary care physician, but the directory lists Family Medicine while the registry lists only Internal Medicine, which are distinct specialties (family medicine also treats children), so confirm her board specialty with the office before changing the listing.",
+    "why": "Neisa Diaz is an MD in both sources, but the registry lists Internal Medicine while the directory shows Family Medicine, which are sibling primary-care specialties rather than the same specialty at different detail. Confirm with the office which specialty the clinician practices, especially whether the clinician sees children, before changing the listing.",
     "by": "claude"
    }
   ],
@@ -3460,25 +3460,25 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory lists Melissa Joseph as an APRN and Nurse Practitioner, but her NPI registry record shows only physician taxonomies (Family Medicine and Interventional Pain Medicine), so check her state license to confirm whether she is a nurse practitioner or a physician before changing the listing.",
+    "why": "The directory's APRN credential matches its Nurse Practitioner specialty, but the NPI registry lists Melissa Joseph only under the physician codes Family Medicine and Interventional Pain Medicine. Because the two sources conflict on profession, the analyst should check Melissa Joseph's license (APRN or MD/DO) with the Florida board or the office before changing the listing.",
     "by": "claude"
    }
   ],
   "priority": 14
  },
  {
-  "listing_id": "557780f1120129db09264975709f779c99be90ea2b5569a084cba624c89ece09@0043db28327c50d1bc077756d91703362b041ac567aea01411ddce1c19cf3346",
-  "npi": "1316692601",
-  "name": "Margaret, Erin R APRN",
-  "specialty": "Nurse Practitioner",
+  "listing_id": "7eed7c3b061df901ca6d1c7ee941644028e26445938b08cd5bf2f958b8219794@6cb4eb0192e575b0f468e8e10a107109886936ac7e5891cc5b5e31fcb401603f",
+  "npi": "1760403307",
+  "name": "Rosenthal, Todd K MD",
+  "specialty": "Family Medicine Physician (PCP)",
   "behavioral": false,
-  "address": "2901 W Swann Ave, Tampa FL 33609",
-  "phone": "8138736400",
+  "address": "8004 N Armenia Ave, Tampa FL 33604",
+  "phone": "8139339131",
   "flags": [
    {
-    "code": "NAME_UNCLEAR",
+    "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory lists last name Margaret but the registry shows Erin Reilly with no other last names on file; the middle initial R could be a maiden name Reilly kept after marriage, so call the office to confirm her current legal last name before changing the listing.",
+    "why": "Todd Rosenthal MD is a physician in both sources, but the directory shows Family Medicine (PCP) while the registry, last updated in 2007, lists only Internal Medicine; confirm the clinician's board specialty with the office, since an internist may not see children, and correct the specialty code if needed.",
     "by": "claude"
    }
   ],
@@ -3514,7 +3514,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "The directory lists her as a Nurse Practitioner with an ARNP credential, but her registry record lists only a physician taxonomy (Internal Medicine, Infectious Disease) at the same address, so call the office to confirm whether she is an NP or a physician before changing the specialty.",
+    "why": "The directory shows Jennifer Bush as an ARNP and Nurse Practitioner, but the NPI registry lists only a physician taxonomy (Internal Medicine, Infectious Disease) at the same address and phone, so check the clinician's state license to confirm whether the listing or the NPI linkage is wrong.",
     "by": "claude"
    }
   ],
@@ -3550,7 +3550,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "The registry's only practice location is a New York training program and it still lists him as a student, last updated May 2023, so it may simply predate a move to Tampa after training; call the Tampa office to confirm he practices there.",
+    "why": "The registry, last updated May 2023, lists only a New York training location with a student/trainee taxonomy, so Fabiano Das Gracas may have finished training and moved to Tampa without updating the record; call the Tampa office at 813-853-0500 to confirm the clinician practices there.",
     "by": "claude"
    }
   ],
@@ -3748,7 +3748,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "The first name, nurse practitioner taxonomy and phone number all match, but the registry lists the last name as McKinnish with no other last names on record, so the link to Garcia cannot be confirmed; call the office to check whether this is a married-name change and which surname she currently uses.",
+    "why": "The first name, Nurse Practitioner taxonomy and phone number (8138447585) all match, but the registry lists the last name as McKinnish with no other last name on file, so call the office to confirm whether Stephanie Garcia changed names and which name the listing should show.",
     "by": "claude"
    }
   ],
@@ -3766,7 +3766,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "The first name, nurse practitioner taxonomy and phone number all match, but the registry lists the last name as McKinnish with no other last names on record, so the link to Garcia cannot be confirmed; call the office to check whether this is a married-name change and which surname she currently uses.",
+    "why": "The first name, Nurse Practitioner taxonomy and phone number (8138447585) all match, but the registry lists the last name as McKinnish with no other last name on file, so call the office to confirm whether Stephanie Garcia changed names and which name the listing should show.",
     "by": "claude"
    }
   ],
@@ -3784,7 +3784,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "The registry lists only a Temecula, CA practice for Dr. Rosanio, but that record was last updated in October 2019 and may be stale, so call the Tampa office at 813-425-8970 to confirm he still practices at 4340 W Hillsborough Ave.",
+    "why": "The registry shows Salvatore Rosanio practicing only in Temecula, CA, but that record was last updated in October 2019 and may be stale, so call the Tampa, FL office at 813-425-8970 to confirm whether the clinician still practices there.",
     "by": "claude"
    }
   ],
