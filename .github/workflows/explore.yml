@@ -1,0 +1,23 @@
+name: explore
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/triggers/explore.txt"]
+permissions:
+  contents: write
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts_explore.py
+      - name: commit
+        run: |
+          git config user.name pg2342-hub
+          git config user.email pg2342-hub@users.noreply.github.com
+          git add out/explore
+          git commit -m "Explore Humana directory API" || echo nothing
+          git push
