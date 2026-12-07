@@ -1,0 +1,17 @@
+{
+ "resourceType": "Bundle",
+ "type": "searchset",
+ "timestamp": "2026-12-07T09:56:24.942+00:00",
+ "meta": {
+  "lastUpdated": "2026-12-07T09:56:24.942+00:00",
+  "versionId": "64df3a22-f5fa-4631-9403-715c64510059"
+ },
+ "total": 0,
+ "link": [
+  {
+   "relation": "self",
+   "url": "https://fhir.humana.com/api/InsurancePlan?name=Gold%20Plus&_total=estimate&_count=50&_skip=0"
+  }
+ ],
+ "id": "7e0ebd96-6f6d-491f-a151-dcbc737fb172"
+}

@@ -1,0 +1,319 @@
+{
+ "resourceType": "Bundle",
+ "type": "searchset",
+ "timestamp": "2026-12-07T09:56:43.308+00:00",
+ "meta": {
+  "lastUpdated": "2026-12-07T09:56:43.308+00:00",
+  "versionId": "cedfaa12-50d5-4b9b-aa6d-cb167abb8fe1"
+ },
+ "entry": [
+  {
+   "fullUrl": "https://fhir.humana.com/api/Location/657b62688153ca3e8ef9acc1e9a0e9d22c67ec45a3d0c3656609be6b4f76eabb",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "Location",
+    "id": "657b62688153ca3e8ef9acc1e9a0e9d22c67ec45a3d0c3656609be6b4f76eabb",
+    "meta": {
+     "versionId": "743733de-e609-48fb-b997-3e64007e4285",
+     "lastUpdated": "2024-12-18T03:04:44.777+00:00"
+    },
+    "identifier": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "TAX",
+         "display": "Tax ID number"
+        }
+       ]
+      },
+      "value": "923479126"
+     }
+    ],
+    "status": "active",
+    "name": "Florida Medical Clinic Orlando Health, Tampa",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "8137510765",
+      "use": "work"
+     },
+     {
+      "system": "fax",
+      "value": "8133771719",
+      "use": "work"
+     }
+    ],
+    "address": {
+     "line": [
+      "2727 W Martin Luther King Jr Blvd, Ste 780"
+     ],
+     "city": "Tampa",
+     "district": "Hillsborough",
+     "state": "FL",
+     "postalCode": "33607"
+    },
+    "position": {
+     "longitude": -82.35,
+     "latitude": 27.9
+    },
+    "managingOrganization": {
+     "reference": "https://fhir.humana.com/api/Organization/135f820c51425cfebf9765b9df2ed0d692f9dfb7992c8dd6d1a9552dd0d798e2",
+     "display": "Florida Medical Clinic Orlando Health"
+    },
+    "hoursOfOperation": [
+     {
+      "daysOfWeek": [
+       "mon"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "tue"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "wed"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "thu"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "fri"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://fhir.humana.com/api/Location/825d08c256636e9fefbdc8cde6515a84ad8591c4cee1cd319af6e73ce88d4b61",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "Location",
+    "id": "825d08c256636e9fefbdc8cde6515a84ad8591c4cee1cd319af6e73ce88d4b61",
+    "meta": {
+     "versionId": "0d5e8789-f25c-4b11-8093-e657337e01ec",
+     "lastUpdated": "2024-12-18T03:16:21.302+00:00"
+    },
+    "identifier": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "TAX",
+         "display": "Tax ID number"
+        }
+       ]
+      },
+      "value": "593697354"
+     }
+    ],
+    "status": "active",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "8138741662",
+      "use": "work"
+     },
+     {
+      "system": "fax",
+      "value": "8138795064",
+      "use": "work"
+     }
+    ],
+    "address": {
+     "line": [
+      "2727 W Martin Luther King Blvd, Ste 620"
+     ],
+     "city": "Tampa",
+     "district": "Hillsborough",
+     "state": "FL",
+     "postalCode": "33607"
+    },
+    "position": {
+     "longitude": -82.486999,
+     "latitude": 27.981377
+    },
+    "hoursOfOperation": [
+     {
+      "daysOfWeek": [
+       "mon"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "tue"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "wed"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "thu"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "fri"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "sat"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "sun"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "https://fhir.humana.com/api/Location/dbe8777098c14125efc02e507b71edee8dea1e051ee976f9ea7d7f49bbb6a3a9",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "Location",
+    "id": "dbe8777098c14125efc02e507b71edee8dea1e051ee976f9ea7d7f49bbb6a3a9",
+    "meta": {
+     "versionId": "647dabfe-28dd-4789-a604-fa017abc1f76",
+     "lastUpdated": "2024-12-18T03:17:11.505+00:00"
+    },
+    "identifier": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+         "code": "TAX",
+         "display": "Tax ID number"
+        }
+       ]
+      },
+      "value": "593290241"
+     }
+    ],
+    "status": "active",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "8138704438",
+      "use": "work"
+     },
+     {
+      "system": "fax",
+      "value": "8138704153",
+      "use": "work"
+     }
+    ],
+    "address": {
+     "line": [
+      "3003 W Dr Martin L King Jr Blvd, Medical Arts Building"
+     ],
+     "city": "Tampa",
+     "district": "Hillsborough",
+     "state": "FL",
+     "postalCode": "33607"
+    },
+    "position": {
+     "longitude": -82.492,
+     "latitude": 27.9814
+    },
+    "hoursOfOperation": [
+     {
+      "daysOfWeek": [
+       "mon"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "tue"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "wed"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "thu"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "fri"
+      ],
+      "openingTime": "09:00:00",
+      "closingTime": "17:00:00"
+     }
+    ]
+   }
+  }
+ ],
+ "total": 729,
+ "link": [
+  {
+   "relation": "self",
+   "url": "https://fhir.humana.com/api/Location?address-postalcode=33607&_total=estimate&_count=3&_skip=0"
+  },
+  {
+   "relation": "next",
+   "url": "https://fhir.humana.com/api/Location?address-postalcode=33607&_total=estimate&_count=3&_skip=3"
+  },
+  {
+   "relation": "last",
+   "url": "https://fhir.humana.com/api/Location?address-postalcode=33607&_total=estimate&_count=3&_skip=726"
+  }
+ ],
+ "id": "8fa86f25-4cfa-4bb4-b7df-1eb83a3c5d70"
+}

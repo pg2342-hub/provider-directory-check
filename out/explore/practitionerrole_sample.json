@@ -1,0 +1,221 @@
+{
+ "resourceType": "Bundle",
+ "type": "searchset",
+ "timestamp": "2026-12-07T09:56:42.949+00:00",
+ "meta": {
+  "lastUpdated": "2026-12-07T09:56:42.949+00:00",
+  "versionId": "61777f8b-2602-47dc-9b59-14fd8c4c74d7"
+ },
+ "entry": [
+  {
+   "fullUrl": "https://fhir.humana.com/api/PractitionerRole/ee5a63da549164e6a4306bd46ca90efa288bb17d2ca6cc30757cdfafa92fc0d8",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "PractitionerRole",
+    "id": "ee5a63da549164e6a4306bd46ca90efa288bb17d2ca6cc30757cdfafa92fc0d8",
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/network-reference",
+      "valueReference": {
+       "reference": "https://fhir.humana.com/api/Organization/3e8bd99e0dfc0891a09a79316baa20a5b2f86e9445d69c14efef4fe025fcc812",
+       "display": "HD DHMO/Prepaid CS350"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "acceptingPatients",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/AcceptingPatientsCS",
+           "code": "newpt",
+           "display": "Accepting"
+          }
+         ]
+        }
+       }
+      ],
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/newpatients"
+     }
+    ],
+    "active": true,
+    "practitioner": {
+     "reference": "https://fhir.humana.com/api/Practitioner/1e3ef62f79e7b7fe80b789f555361f23e767d05effda3d58a06c5d115e58ce2d"
+    },
+    "organization": {
+     "reference": "https://fhir.humana.com/api/Organization/02356a7977eebd5beb298b609b985ef0a2d7c3dfc3f95b0dd81ba8753a1ef6dc",
+     "display": "Sage Dental of Downtown Fort Lauderdale PLLC"
+    },
+    "location": [
+     {
+      "reference": "https://fhir.humana.com/api/Location/a9bf3f7e31ed7b3af4261a1b6d8d37c116414ec0a265e5b47f4bbceda5cb92e9",
+      "display": "Sage Dental of Downtown Fort Lauderdale PLLC, Fort Lauderdale"
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "9543582722",
+      "use": "work"
+     },
+     {
+      "system": "fax",
+      "value": "9543808154",
+      "use": "work"
+     }
+    ],
+    "meta": {
+     "versionId": "c3b0bce4-0688-4134-8e89-8f3349ccb4ae",
+     "lastUpdated": "2026-12-07T08:22:15.380+00:00"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://fhir.humana.com/api/PractitionerRole/e7ee79453efb06ea8735bace0fd745a53d7357b3c90897a2e1d703e813fb4157",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "PractitionerRole",
+    "id": "e7ee79453efb06ea8735bace0fd745a53d7357b3c90897a2e1d703e813fb4157",
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/network-reference",
+      "valueReference": {
+       "reference": "https://fhir.humana.com/api/Organization/3ccc76a2712a64cda15d851604c6ad2096c622c4c282335825534dbd349d02b9",
+       "display": "SISCO PPO"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "acceptingPatients",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/AcceptingPatientsCS",
+           "code": "newpt",
+           "display": "Accepting"
+          }
+         ]
+        }
+       }
+      ],
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/newpatients"
+     }
+    ],
+    "active": true,
+    "practitioner": {
+     "reference": "https://fhir.humana.com/api/Practitioner/1e3ef62f79e7b7fe80b789f555361f23e767d05effda3d58a06c5d115e58ce2d"
+    },
+    "organization": {
+     "reference": "https://fhir.humana.com/api/Organization/e16a5b311828eafeaded163cb9c26602dc36a43939d0bd7c648151e75a99022a",
+     "display": "Sage Dental of Ft Lauderdale PLLC"
+    },
+    "location": [
+     {
+      "reference": "https://fhir.humana.com/api/Location/abc5450f7e3063d357aa5a25898443481d4eb6fde5232e620af0eceff12a107b",
+      "display": "Sage Dental of Ft Lauderdale PLLC, Fort Lauderdale"
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "7546633360",
+      "use": "work"
+     },
+     {
+      "system": "fax",
+      "value": "9546415611",
+      "use": "work"
+     }
+    ],
+    "meta": {
+     "versionId": "4e3e66ad-728e-4baf-8c24-c5c77d38ee4b",
+     "lastUpdated": "2026-12-07T08:22:15.378+00:00"
+    }
+   }
+  },
+  {
+   "fullUrl": "https://fhir.humana.com/api/PractitionerRole/1bbc9f0aad883be8101e22b10e82b4d03392e53eeef3f89bb7006dbd31c90bd5",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "PractitionerRole",
+    "id": "1bbc9f0aad883be8101e22b10e82b4d03392e53eeef3f89bb7006dbd31c90bd5",
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/network-reference",
+      "valueReference": {
+       "reference": "https://fhir.humana.com/api/Organization/dc7a320bf27ef6ddd65356dbd7593ae25e73f44d047629949996b063c8672421",
+       "display": "Humana Family Dental PPO"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "acceptingPatients",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/AcceptingPatientsCS",
+           "code": "newpt",
+           "display": "Accepting"
+          }
+         ]
+        }
+       }
+      ],
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/newpatients"
+     }
+    ],
+    "active": true,
+    "practitioner": {
+     "reference": "https://fhir.humana.com/api/Practitioner/1e3ef62f79e7b7fe80b789f555361f23e767d05effda3d58a06c5d115e58ce2d"
+    },
+    "organization": {
+     "reference": "https://fhir.humana.com/api/Organization/e16a5b311828eafeaded163cb9c26602dc36a43939d0bd7c648151e75a99022a",
+     "display": "Sage Dental of Ft Lauderdale PLLC"
+    },
+    "location": [
+     {
+      "reference": "https://fhir.humana.com/api/Location/abc5450f7e3063d357aa5a25898443481d4eb6fde5232e620af0eceff12a107b",
+      "display": "Sage Dental of Ft Lauderdale PLLC, Fort Lauderdale"
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "7546633360",
+      "use": "work"
+     },
+     {
+      "system": "fax",
+      "value": "9546415611",
+      "use": "work"
+     }
+    ],
+    "meta": {
+     "versionId": "b15eb745-47f0-4062-a3a0-0274e5777634",
+     "lastUpdated": "2026-12-07T08:22:15.378+00:00"
+    }
+   }
+  }
+ ],
+ "total": 16696416,
+ "link": [
+  {
+   "relation": "self",
+   "url": "https://fhir.humana.com/api/PractitionerRole?_total=estimate&_count=3"
+  },
+  {
+   "relation": "next",
+   "url": "https://fhir.humana.com/api/PractitionerRole?_total=estimate&_count=3&_continuationToken=eyJMYXN0TGFzdFVwZGF0ZWRWYWx1ZSI6IjIwMjYtMTItMDdUMDg6MjI6MTUuMzc4KzAwOjAwIiwiVG90YWwiOjE2Njk2NDE2LCJMYXN0RW50cnlJZCI6IjZiMTY2Y2I3NDk2YzQ3ODU5MGQyMGYxNSJ9"
+  }
+ ],
+ "id": "14c9387d-4612-4fe4-a162-6b0268d064d6"
+}

@@ -1,0 +1,200 @@
+{
+ "resourceType": "Bundle",
+ "type": "searchset",
+ "timestamp": "2026-12-07T09:56:45.144+00:00",
+ "meta": {
+  "lastUpdated": "2026-12-07T09:56:45.144+00:00",
+  "versionId": "aa066019-7be8-453d-b247-c51c3ffb6146"
+ },
+ "entry": [
+  {
+   "fullUrl": "https://fhir.humana.com/api/Location/1716f85ad5837d40fa3be4528c5e06b7b26197c370d68274fde67d04c62cb9d1",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "Location",
+    "id": "1716f85ad5837d40fa3be4528c5e06b7b26197c370d68274fde67d04c62cb9d1",
+    "meta": {
+     "versionId": "a5b90a64-12b1-4cef-a685-8bc37ae2834b",
+     "lastUpdated": "2024-12-21T21:53:20.178+00:00"
+    },
+    "status": "active",
+    "name": "FLORIDA EYE CENTER, TAMPA",
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+        "code": "prov",
+        "display": "Healthcare Provider"
+       },
+       {
+        "system": "https://fhir.humana.com/documentation/glossary/DirectoryType",
+        "code": "Vision"
+       }
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "8139724444"
+     },
+     {
+      "system": "fax",
+      "value": "8139791600"
+     }
+    ],
+    "address": {
+     "line": [
+      "13602 N 46TH ST"
+     ],
+     "city": "TAMPA",
+     "district": "HILLSBOROUGH",
+     "state": "FL",
+     "postalCode": "33613",
+     "country": "USA"
+    },
+    "position": {
+     "longitude": -82.4104,
+     "latitude": 28.0704
+    }
+   }
+  },
+  {
+   "fullUrl": "https://fhir.humana.com/api/Location/5807d5effed5356960e1a5b08f5b03c2ca017c4fedf94b9d7df7c1e7203120dc",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "Location",
+    "id": "5807d5effed5356960e1a5b08f5b03c2ca017c4fedf94b9d7df7c1e7203120dc",
+    "meta": {
+     "versionId": "60e83885-8615-46a3-a648-52f91970d419",
+     "lastUpdated": "2024-12-21T21:57:51.067+00:00"
+    },
+    "status": "active",
+    "name": "RONALD M PATTERSON OD, TAMPA",
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+        "code": "prov",
+        "display": "Healthcare Provider"
+       },
+       {
+        "system": "https://fhir.humana.com/documentation/glossary/DirectoryType",
+        "code": "Vision"
+       }
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "8138712020"
+     },
+     {
+      "system": "fax",
+      "value": "8138712021"
+     },
+     {
+      "system": "email",
+      "value": "pattersoneyecen@aol.com"
+     }
+    ],
+    "address": {
+     "line": [
+      "2917 W KENNEDY BLVD, STE B"
+     ],
+     "city": "TAMPA",
+     "district": "HILLSBOROUGH",
+     "state": "FL",
+     "postalCode": "33609",
+     "country": "USA"
+    },
+    "position": {
+     "longitude": -82.491,
+     "latitude": 27.9451
+    }
+   }
+  },
+  {
+   "fullUrl": "https://fhir.humana.com/api/Location/0d3060a31fa25272f5cf6b93f8d74e52e51fd267260080f9904b8ab24855fca2",
+   "search": {
+    "mode": "match"
+   },
+   "resource": {
+    "resourceType": "Location",
+    "id": "0d3060a31fa25272f5cf6b93f8d74e52e51fd267260080f9904b8ab24855fca2",
+    "meta": {
+     "versionId": "adb20cce-96dd-4f15-8e1f-41921b3e95b4",
+     "lastUpdated": "2024-12-21T21:58:15.704+00:00"
+    },
+    "status": "active",
+    "name": "CARROLLWOOD OPTICAL, TAMPA",
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+        "code": "prov",
+        "display": "Healthcare Provider"
+       },
+       {
+        "system": "https://fhir.humana.com/documentation/glossary/DirectoryType",
+        "code": "Vision"
+       }
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "8139621006"
+     },
+     {
+      "system": "fax",
+      "value": "8132690600"
+     },
+     {
+      "system": "email",
+      "value": "CWOODVISION@VERIZON.NET"
+     }
+    ],
+    "address": {
+     "line": [
+      "3604 MADACA LN"
+     ],
+     "city": "TAMPA",
+     "district": "HILLSBOROUGH",
+     "state": "FL",
+     "postalCode": "33618",
+     "country": "USA"
+    },
+    "position": {
+     "longitude": -82.5011,
+     "latitude": 28.0835
+    }
+   }
+  }
+ ],
+ "total": 5684,
+ "link": [
+  {
+   "relation": "self",
+   "url": "https://fhir.humana.com/api/Location?address-city=Tampa&_total=estimate&_count=3&_skip=0"
+  },
+  {
+   "relation": "next",
+   "url": "https://fhir.humana.com/api/Location?address-city=Tampa&_total=estimate&_count=3&_skip=3"
+  },
+  {
+   "relation": "last",
+   "url": "https://fhir.humana.com/api/Location?address-city=Tampa&_total=estimate&_count=3&_skip=5682"
+  }
+ ],
+ "id": "171d0f1d-6cfc-4bb0-9b5c-6d529dd54490"
+}
