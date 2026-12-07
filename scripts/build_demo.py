@@ -135,6 +135,7 @@ def main() -> None:
 <meta name="description" content="Checked {fmt(s['listings'])} listings in a Medicare Advantage HMO network against the national NPI registry; {len(q)} went to a review queue, {states['all']['high']} of them high severity.">
 <style>{base_css}
 /* ---- page-specific rules ---- */
+[hidden]{{display:none!important}}
 .state{{padding:18px 24px 0}}
 .state .seg{{margin:0}}
 .sumbar{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:18px 24px 6px}}
@@ -200,7 +201,7 @@ def main() -> None:
 
   <h2 id="funnel-h">From {fmt(s['listings'])} listings to {states['all']['high']} urgent fixes</h2>
   {''.join(svg)}
-  <p class="note">Each bar is drawn to scale. Claude read {fmt(n_q)} distinct questions covering {fmt(s['claude_listings_covered'])} listings and cleared {verdicts.get('same', 0)} of them as the same clinician, specialty or place, which kept them out of the queue. That review cost about ${cost:.2f} on Opus 5.5 through the Batches API.</p>
+  <p class="note">Each bar is drawn to scale. Claude read {fmt(n_q)} distinct questions covering {fmt(s['claude_listings_covered'])} listings and cleared {verdicts.get('same', 0)} of them as the same clinician, specialty or place, which kept them out of the queue. Every Claude call behind this page, including two re-runs while I fixed the prompt, cost ${cost:.2f} on Opus 5.5 through the Batches API.</p>
 
   <h2 id="queue-h">Review queue</h2>
   <div class="qbar">
