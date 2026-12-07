@@ -17,10 +17,10 @@ OUT = ROOT / "out"
 GROUPS = [  # key, label, one line, codes
     ("specialty", "Wrong specialty", "Members are shown a different profession from the one the clinician is licensed as.",
      {"WRONG_SPECIALTY"}),
-    ("moved", "Likely moved away", "The registry, updated recently, shows practice only in another state.",
+    ("moved", "Likely moved away", "The registry shows practice only in another state, and the listing has a local phone.",
      {"LIKELY_MOVED"}),
     ("name", "Name filed wrong", "First and last name reversed, or a name the registry does not match.",
-     {"NAME_SWAPPED", "NAME_MISMATCH", "NAME_DIFFERS"}),
+     {"NAME_SWAPPED", "NAME_FIELDS_SWAPPED", "NAME_MISMATCH", "NAME_DIFFERS"}),
     ("dupe", "Two phone numbers", "The same clinician at the same address, listed twice with different phones.",
      {"DUPLICATE_CONFLICT"}),
     ("npi", "Missing or unknown NPI", "No NPI on the listing, or one the national registry does not have.",
@@ -31,7 +31,7 @@ GROUPS = [  # key, label, one line, codes
 CODE_GROUP = {c: g[0] for g in GROUPS for c in g[3]}
 SEV = {3: "High", 2: "Medium", 1: "Low"}
 CODE_LABEL = {
-    "WRONG_SPECIALTY": "Wrong specialty", "LIKELY_MOVED": "Likely moved", "NAME_SWAPPED": "Name reversed",
+    "WRONG_SPECIALTY": "Wrong specialty", "LIKELY_MOVED": "Likely moved", "NAME_SWAPPED": "Name reversed", "NAME_FIELDS_SWAPPED": "Name fields swapped",
     "NAME_MISMATCH": "Name mismatch", "NAME_DIFFERS": "Name differs", "DUPLICATE_CONFLICT": "Two phones",
     "NO_NPI": "No NPI", "NPI_NOT_FOUND": "NPI not found", "NPI_DEACTIVATED": "NPI deactivated",
     "ORG_NPI_ON_CLINICIAN": "Group NPI", "SPECIALTY_UNCLEAR": "Specialty unclear", "NAME_UNCLEAR": "Name unclear",
@@ -197,7 +197,7 @@ def main() -> None:
 <div class="layout">
 <div class="content">
   <h2 id="why">Why it matters</h2>
-  <p class="point">Starting with the 2027 plan year, Medicare Plan Finder shows each plan's provider directory, so people compare networks while they choose a plan. Plans attest the directory is accurate, and CMS checks NPI, name and type against the national registry and geocodes addresses, but nobody audits whether the clinician is still there or licensed for the specialty shown. Behavioral health is where it hurts most: a 2023 Senate Finance Committee secret-shopper study of Medicare Advantage mental health listings found a third were inaccurate and got an appointment only 18% of the time. This build ranks those listings first.</p>
+  <p class="point">Starting with the 2027 plan year, Medicare Plan Finder shows each plan's provider directory, so people compare networks while they choose a plan. Plans attest the directory is accurate, and CMS checks NPI, name and type against the national registry and geocodes addresses, but those checks do not test whether the clinician is still at the address or licensed for the specialty shown. Behavioral health is where it hurts most: a 2023 Senate Finance Committee secret-shopper study of Medicare Advantage mental health listings found a third were inaccurate or did not answer, and callers got an appointment only 18% of the time. This build ranks those listings first.</p>
 
   <h2 id="funnel-h">From {fmt(s['listings'])} listings to {states['all']['high']} urgent fixes</h2>
   {''.join(svg)}
@@ -220,7 +220,7 @@ def main() -> None:
   <ol class="steps">
     <li>Pull the network from the plan's public Plan-Net FHIR API: locations in the city, the practitioner roles at each location that are in the network, and the practitioners behind them.</li>
     <li>Look up every NPI in NPPES and run code checks: missing or unknown NPI, reversed or mismatched names, the same clinician listed twice at one address with different phones.</li>
-    <li>Send only the disagreements code cannot settle (a specialty that might be a different profession, a clinician whose registry record shows another state, a name that only partly matches) to Claude, one question per clinician, through the Batches API.</li>
+    <li>Send only the disagreements code cannot settle (a specialty that might be a different profession, a clinician whose registry record shows another state, a name that only partly matches) to Claude through the Batches API, asking each question once per clinician even when the clinician has several listings.</li>
     <li>Rank the queue (behavioral health and accepting new patients first) and show each fix with its evidence. A directory analyst confirms or calls; nothing is written back.</li>
   </ol>
 

@@ -92,42 +92,6 @@
   "priority": 39
  },
  {
-  "listing_id": "e1261309f37884e166db05a385f05c32bb4fa4f3978c2b280882c01cb4c94725@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1881829596",
-  "name": "Ruiz, Clara MD",
-  "specialty": "Geriatric Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The NPI registry record was updated in June 2024 and lists Dr. Clara Ruiz's only practice location in Portland, OR, so the Tampa, FL listing is likely outdated and should be verified or removed.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
-  "listing_id": "4091c5076ae08e0103e0e4e78376f35f2d60b4494ce1e153b16ecbdaaba4d193@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1881829596",
-  "name": "Ruiz, Clara MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The NPI registry record was updated in June 2024 and lists Dr. Clara Ruiz's only practice location in Portland, OR, so the Tampa, FL listing is likely outdated and should be verified or removed.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
   "listing_id": "ea7195797f91383e464523d7755820774cf073f8622f75d511f57a98d0bd9288@61b6bac125ea604cfbaa95aeba5e842ddea1c1ff714a834c240b34fb4eab4753",
   "npi": "1336243799",
   "name": "Armstrong, Lisa K LCSW",
@@ -146,24 +110,6 @@
   "priority": 39
  },
  {
-  "listing_id": "1e192813c039fe5238325f035f347734f029985c66fec6ccbff2b65db2c368d5@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1093727943",
-  "name": "Fishkind, Avrim MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The clinician's NPPES record, updated 2024-03-11, lists practice locations only in Houston, TX and West Hollywood, CA and none in Florida, so the Tampa, FL listing is likely outdated and should be confirmed with the clinician's office or removed.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
   "listing_id": "f6fd100412cfc6072316e66117a5f512f467c0089f4869bca7b47901dd63cebc@d661de885b1f57d1f1bb18ed167c7c32d9ed04ec78669925936509fd33172a56",
   "npi": "1568605582",
   "name": "Restrepo, Karyn F LCSW",
@@ -176,42 +122,6 @@
     "code": "WRONG_SPECIALTY",
     "sev": 3,
     "why": "Karyn Restrepo's credential is LCSW and the registry lists only Clinical Social Worker (1041C0700X), so the Mental Health Counselor specialty (101YM0800X) names a different license type; update the specialty to Clinical Social Worker.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
-  "listing_id": "c28e4688a35f34f31f82b09c8b651048f6b4dc59c3e660c55839d316a7080982@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1396234969",
-  "name": "Chirimunj, Krishan MD",
-  "specialty": "Child & Adolescent Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The NPI registry was updated in December 2025 and lists this child psychiatrist only at practice locations in Connecticut, Virginia and Pennsylvania, with none in Florida, so the Tampa listing is likely outdated; confirm with the provider before removing or correcting the location, since the toll-free number may point to a telehealth group.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
-  "listing_id": "83c87b0fd322555e26851ef9b4c602682e635fc089820cf52928a0b0279098f4@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1396234969",
-  "name": "Chirimunj, Krishan MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The NPI registry was updated in December 2025 and lists this child psychiatrist only at practice locations in Connecticut, Virginia and Pennsylvania, with none in Florida, so the Tampa listing is likely outdated; confirm with the provider before removing or correcting the location, since the toll-free number may point to a telehealth group.",
     "by": "claude"
    }
   ],
@@ -338,42 +248,6 @@
     "code": "WRONG_SPECIALTY",
     "sev": 3,
     "why": "The clinician is credentialed as an LCSW and registered in NPPES only as a Social Worker (104100000X), but the directory lists them as a Mental Health Counselor (101YM0800X), which is a separately licensed profession, so the specialty should be corrected to Social Worker/Clinical Social Worker.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
-  "listing_id": "6d885370a78551bbe50d3db8309673f975bb454cebaf5fd4191438afd7e84b6c@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1710509302",
-  "name": "Patel, Harsh P MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The NPI registry, updated 2026-07-15, lists this psychiatrist only at practices in NJ, PA and VA and none in Florida, so the Tampa, FL listing is likely outdated; confirm with the provider and remove or correct the address.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
-  "listing_id": "ab2bcf5d0551ef1d282089d3742eb4b2ceb7102b1dd99bcb533e8acd941c6fee@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1205953858",
-  "name": "Ralph, Pamela MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The NPI registry record was updated recently (2026-06-11) and lists practice locations only in Pennsylvania and Virginia, with none in Florida, so the Tampa, FL listing is likely outdated; confirm with the provider before updating or removing it.",
     "by": "claude"
    }
   ],
@@ -542,24 +416,6 @@
   "priority": 39
  },
  {
-  "listing_id": "773949052a8ef4cab93dfa6df7a89e3177f1166217187ab6700b99b3687043a8@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1477133312",
-  "name": "Solanki, Mitali MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The NPI registry was updated in March 2026 and lists this psychiatrist only at practices in Tennessee, Pennsylvania and Virginia, with nothing in Florida, so the Tampa listing is likely wrong; the toll-free directory number may point to a telehealth arrangement, so confirm with that group before removing the listing.",
-    "by": "claude"
-   }
-  ],
-  "priority": 39
- },
- {
   "listing_id": "33083e1a8b9e12319e7cb0bee6d81f87aede4ae299b0be1dc097c825580ef493@2452182e093162695aac4368f2b7e084e59360a6ae7d5bf7022b81733322d6e9",
   "npi": "1669768610",
   "name": "Wilson, Amanda A MD",
@@ -691,7 +547,7 @@
    {
     "code": "NPI_NOT_FOUND",
     "sev": 3,
-    "why": "NPI 1568424075 is not in the NPPES registry."
+    "why": "NPI 1568424075 is not in the NPPES registry, which also leaves out deactivated NPIs."
    }
   ],
   "priority": 34
@@ -708,7 +564,7 @@
    {
     "code": "NPI_NOT_FOUND",
     "sev": 3,
-    "why": "NPI 1568424075 is not in the NPPES registry."
+    "why": "NPI 1568424075 is not in the NPPES registry, which also leaves out deactivated NPIs."
    }
   ],
   "priority": 34
@@ -725,24 +581,7 @@
    {
     "code": "NPI_NOT_FOUND",
     "sev": 3,
-    "why": "NPI 1568424075 is not in the NPPES registry."
-   }
-  ],
-  "priority": 34
- },
- {
-  "listing_id": "9d109cd8fe7235ecb3685aec769f2bc26d9a2687a189ec59a9e580e1cc7bfdbd@204e8a5adb692481f09f4e0464ae01c1b2f305161a35d098c5a46abfec80879b",
-  "npi": "1619196185",
-  "name": "Muqtadir, Khader MD",
-  "specialty": "Surgery of the Hand (Surgery) Physician",
-  "behavioral": false,
-  "address": "13905 Bruce B Downs Blvd, Ste B, Tampa FL 33613",
-  "phone": "8139789494",
-  "flags": [
-   {
-    "code": "NAME_SWAPPED",
-    "sev": 3,
-    "why": "First and last name are reversed: the directory files 'Muqtadir, Khader MD' under the last name 'Khader', but NPPES lists Khader Muqtadir. A member searching by last name will not find this clinician."
+    "why": "NPI 1568424075 is not in the NPPES registry, which also leaves out deactivated NPIs."
    }
   ],
   "priority": 34
@@ -1647,24 +1486,6 @@
   "priority": 34
  },
  {
-  "listing_id": "cf4d856a02644986c1b5bbc33e656baca98302e81eef550fe93e5d44e30e9bee@0b8a5751088d1e1a07442da1a15466ba0e34d1346f6917fd7e8dc2a66aadb037",
-  "npi": "1013302140",
-  "name": "Budwany, Ryan MD",
-  "specialty": "Interventional Pain Medicine Physician",
-  "behavioral": false,
-  "address": "2202 N West Shore Blvd, Ste 140, Tampa FL 33607",
-  "phone": "8667246807",
-  "flags": [
-   {
-    "code": "LIKELY_MOVED",
-    "sev": 3,
-    "why": "The registry was updated in March 2025 and lists Ryan Budwany's only practice location in Lawrenceville, GA, so the clinician has likely moved and the Tampa, FL listing should be verified and removed or updated.",
-    "by": "claude"
-   }
-  ],
-  "priority": 34
- },
- {
   "listing_id": "8ef60a0d2033ad34f5a3022126182175d268bf9977831eddf0058b2f598ed28f@038e4177eb2a6bfd89fbbab0e60495bfc756f7a68b5893d45342276ca6f70d88",
   "npi": "1134396351",
   "name": "Grossman, Craig E MD",
@@ -1734,6 +1555,23 @@
    }
   ],
   "priority": 29
+ },
+ {
+  "listing_id": "9d109cd8fe7235ecb3685aec769f2bc26d9a2687a189ec59a9e580e1cc7bfdbd@204e8a5adb692481f09f4e0464ae01c1b2f305161a35d098c5a46abfec80879b",
+  "npi": "1619196185",
+  "name": "Muqtadir, Khader MD",
+  "specialty": "Surgery of the Hand (Surgery) Physician",
+  "behavioral": false,
+  "address": "13905 Bruce B Downs Blvd, Ste B, Tampa FL 33613",
+  "phone": "8139789494",
+  "flags": [
+   {
+    "code": "NAME_FIELDS_SWAPPED",
+    "sev": 2,
+    "why": "The name members read, 'Muqtadir, Khader MD', is right, but the directory's structured fields file the family name as 'Khader'. A search on the family-name field will miss this clinician."
+   }
+  ],
+  "priority": 24
  },
  {
   "listing_id": "88266cea637c88fb335e57c3cde6d69a6948cb0b8f2ce3485152c4843fba9cc5@504fcdf1e13a96d4ac04a637bd139d4a9d611c6078eb12c1e648a6c3a3ba5667",
@@ -1945,6 +1783,42 @@
   "priority": 19
  },
  {
+  "listing_id": "e1261309f37884e166db05a385f05c32bb4fa4f3978c2b280882c01cb4c94725@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1881829596",
+  "name": "Ruiz, Clara MD",
+  "specialty": "Geriatric Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The NPI registry record was updated in June 2024 and lists Dr. Clara Ruiz's only practice location in Portland, OR, so the Tampa, FL listing is likely outdated and should be verified or removed. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
+   }
+  ],
+  "priority": 19
+ },
+ {
+  "listing_id": "4091c5076ae08e0103e0e4e78376f35f2d60b4494ce1e153b16ecbdaaba4d193@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1881829596",
+  "name": "Ruiz, Clara MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The NPI registry record was updated in June 2024 and lists Dr. Clara Ruiz's only practice location in Portland, OR, so the Tampa, FL listing is likely outdated and should be verified or removed. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
+   }
+  ],
+  "priority": 19
+ },
+ {
   "listing_id": "bbe138bf7208906afe53a1e6ddda9c8817d965168b2d6cd4fa079db21b50195e@dc915add867097a25df17e525b74c76e36170bf6fc567935dd06ee2714c8ad9f",
   "npi": "1700895463",
   "name": "Seidl Denick, Kristen M LCSW",
@@ -1981,6 +1855,24 @@
   "priority": 19
  },
  {
+  "listing_id": "1e192813c039fe5238325f035f347734f029985c66fec6ccbff2b65db2c368d5@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1093727943",
+  "name": "Fishkind, Avrim MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The clinician's NPPES record, updated 2024-03-11, lists practice locations only in Houston, TX and West Hollywood, CA and none in Florida, so the Tampa, FL listing is likely outdated and should be confirmed with the clinician's office or removed. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
+   }
+  ],
+  "priority": 19
+ },
+ {
   "listing_id": "e231d317e6be1371d96eccdfdd0a65b426a7bdfa881b78dfebff1f6bc8de8fa7@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
   "npi": "1639632417",
   "name": "Dickinson, Sarah PhD",
@@ -1994,6 +1886,42 @@
     "sev": 1,
     "why": "The registry lists only an Illinois practice (Eldorado, IL), but the record was last updated in April 2019 and may be stale, so call the Tampa, FL office to confirm whether Dr. Dickinson still practices there.",
     "by": "claude"
+   }
+  ],
+  "priority": 19
+ },
+ {
+  "listing_id": "c28e4688a35f34f31f82b09c8b651048f6b4dc59c3e660c55839d316a7080982@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1396234969",
+  "name": "Chirimunj, Krishan MD",
+  "specialty": "Child & Adolescent Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The NPI registry was updated in December 2025 and lists this child psychiatrist only at practice locations in Connecticut, Virginia and Pennsylvania, with none in Florida, so the Tampa listing is likely outdated; confirm with the provider before removing or correcting the location, since the toll-free number may point to a telehealth group. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
+   }
+  ],
+  "priority": 19
+ },
+ {
+  "listing_id": "83c87b0fd322555e26851ef9b4c602682e635fc089820cf52928a0b0279098f4@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1396234969",
+  "name": "Chirimunj, Krishan MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The NPI registry was updated in December 2025 and lists this child psychiatrist only at practice locations in Connecticut, Virginia and Pennsylvania, with none in Florida, so the Tampa listing is likely outdated; confirm with the provider before removing or correcting the location, since the toll-free number may point to a telehealth group. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
    }
   ],
   "priority": 19
@@ -2197,6 +2125,24 @@
   "priority": 19
  },
  {
+  "listing_id": "6d885370a78551bbe50d3db8309673f975bb454cebaf5fd4191438afd7e84b6c@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1710509302",
+  "name": "Patel, Harsh P MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The NPI registry, updated 2026-07-15, lists this psychiatrist only at practices in NJ, PA and VA and none in Florida, so the Tampa, FL listing is likely outdated; confirm with the provider and remove or correct the address. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
+   }
+  ],
+  "priority": 19
+ },
+ {
   "listing_id": "87e925779860bed22e0cb0cf9ad52c4440969ebc6176060073e7f552c5b1640d@7b70e4f258bffcaece6f100b47bc4d6330444d0a1660ee5d9078ab4102855a3f",
   "npi": "1902068869",
   "name": "Pitaluga, Anthony LMHC",
@@ -2210,6 +2156,24 @@
     "sev": 1,
     "why": "The registry lists only a Winston-Salem, NC practice location, but that record was last updated in 2011 and may be stale, so call the Tampa, FL office to confirm the clinician still practices there.",
     "by": "claude"
+   }
+  ],
+  "priority": 19
+ },
+ {
+  "listing_id": "ab2bcf5d0551ef1d282089d3742eb4b2ceb7102b1dd99bcb533e8acd941c6fee@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1205953858",
+  "name": "Ralph, Pamela MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The NPI registry record was updated recently (2026-06-11) and lists practice locations only in Pennsylvania and Virginia, with none in Florida, so the Tampa, FL listing is likely outdated; confirm with the provider before updating or removing it. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
    }
   ],
   "priority": 19
@@ -2282,6 +2246,24 @@
     "sev": 1,
     "why": "The registry lists only a Fairfax, VA practice, but that record was last updated in February 2020 and may be stale, so call the Tampa office at 813-563-1155 to confirm whether Evangelin Browne still practices there.",
     "by": "claude"
+   }
+  ],
+  "priority": 19
+ },
+ {
+  "listing_id": "773949052a8ef4cab93dfa6df7a89e3177f1166217187ab6700b99b3687043a8@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1477133312",
+  "name": "Solanki, Mitali MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The NPI registry was updated in March 2026 and lists this psychiatrist only at practices in Tennessee, Pennsylvania and Virginia, with nothing in Florida, so the Tampa listing is likely wrong; the toll-free directory number may point to a telehealth arrangement, so confirm with that group before removing the listing. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
    }
   ],
   "priority": 19
@@ -3732,6 +3714,24 @@
     "sev": 1,
     "why": "The registry lists only a Washington, DC practice, but that record was last updated in 2007 and may be stale, so call the Tampa office at 813-844-8910 to confirm Dr. Collins still practices there.",
     "by": "claude"
+   }
+  ],
+  "priority": 14
+ },
+ {
+  "listing_id": "cf4d856a02644986c1b5bbc33e656baca98302e81eef550fe93e5d44e30e9bee@0b8a5751088d1e1a07442da1a15466ba0e34d1346f6917fd7e8dc2a66aadb037",
+  "npi": "1013302140",
+  "name": "Budwany, Ryan MD",
+  "specialty": "Interventional Pain Medicine Physician",
+  "behavioral": false,
+  "address": "2202 N West Shore Blvd, Ste 140, Tampa FL 33607",
+  "phone": "8667246807",
+  "flags": [
+   {
+    "code": "LOCATION_UNCLEAR",
+    "sev": 1,
+    "by": "claude",
+    "why": "The registry was updated in March 2025 and lists Ryan Budwany's only practice location in Lawrenceville, GA, so the clinician has likely moved and the Tampa, FL listing should be verified and removed or updated. The listing's phone is a toll-free number, which often means a telehealth group, so call before removing it."
    }
   ],
   "priority": 14

@@ -30,7 +30,7 @@ def main():
     amb = amb[: a.max_judge]
     judged = None if a.no_judge else judge.run(amb, by_id, nv, os.path.join(a.out, "judged.json"))
     meta = {"source": a.base, "zips": zips, "city": a.city, "state": a.state, "label": a.label, "network": a.network,
-            "pulled_on": datetime.date.today().isoformat(), "ambiguous_sent_to_claude": len(amb)}
+            "pulled_on": datetime.date.today().isoformat(), "listings_sent_to_claude": len(amb)}
     q, s = report.build(ls, flags, judged, meta, unconf)
     json.dump(ls, open(os.path.join(a.out, "listings.json"), "w"))
     json.dump(nv, open(os.path.join(a.out, "nppes.json"), "w"))

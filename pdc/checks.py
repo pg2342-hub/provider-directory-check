@@ -42,7 +42,7 @@ def run(listings, nppes):
             continue
         rec = nppes.get(l["npi"])
         if rec is None:
-            flags[lid].append({"code": "NPI_NOT_FOUND", "sev": 3, "why": f"NPI {l['npi']} is not in the NPPES registry."})
+            flags[lid].append({"code": "NPI_NOT_FOUND", "sev": 3, "why": f"NPI {l['npi']} is not in the NPPES registry, which also leaves out deactivated NPIs."})
             continue
         if "_error" in (rec or {}):
             continue
@@ -54,7 +54,11 @@ def run(listings, nppes):
             flags[lid].append({"code": "ORG_NPI_ON_CLINICIAN", "sev": 1,
                                "why": "The clinician listing carries an organization NPI, not a personal one."})
         ns = _name_state(l, n)
-        if ns == "swapped":
+        shown_last = l["name"]["text"].split(",")[0].strip().lower()
+        if ns == "swapped" and shown_last == n["last"].lower():
+            flags[lid].append({"code": "NAME_FIELDS_SWAPPED", "sev": 2,
+                               "why": f"The name members read, '{l['name']['text']}', is right, but the directory's structured fields file the family name as '{l['name']['last'].title()}'. A search on the family-name field will miss this clinician."})
+        elif ns == "swapped":
             flags[lid].append({"code": "NAME_SWAPPED", "sev": 3,
                                "why": f"First and last name are reversed: the directory files '{l['name']['text']}' under the last name '{l['name']['last'].title()}', but NPPES lists {n['first'].title()} {n['last'].title()}. A member searching by last name will not find this clinician."})
         elif ns == "mismatch":
