@@ -1,0 +1,1762 @@
+{
+ "ip_first": [
+  {
+   "id": "0cb04a7ee6c1066845ed439dbfaac3065780d9b0f99f06824686f403ff424d06",
+   "name": "Humana Value Choice",
+   "ident": [
+    "H3642-001-000-2027"
+   ],
+   "type": [
+    {
+     "coding": [
+      {
+       "system": "https://fhir.humana.com/documentation/glossary/PlanType",
+       "code": "LPPO"
+      }
+     ]
+    }
+   ],
+   "network": [
+    {
+     "reference": "https://fhir.humana.com/api/Organization/b4da7dceca660702845c3227ed63e31ec77ed893dd567d7156a4a22d062a1790",
+     "display": "Group Medicare PPO+"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/f8d3bbe174ecae019d3d0f1c9ba7b9653e31f49e30b2f66795e77c119b51ba14",
+     "display": "Medicare PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/897ecb8ab4bfb7b500f8a8180e4c841b4a5ccea21c29de45eabde98d61025968",
+     "display": "Humana Honor PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/0cb6855617e3bbdfff71dad34dd9d6a7fad89371586fabb27464ff7e33eaa91b",
+     "display": "Community Health Medicare PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/25f2a606ae2faa4d6b4597daa510448edaeaa4667ac368e36f9bf783824a333e",
+     "display": "Medicare PPO,Medicare PPO-SNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/a03a5b28de5ac5eee44774f3486510b5954d30c314ccaec16ecb84744f9564c2",
+     "display": "Humana Together in Health ISNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/51987193c219c3da22b276b8284aa8c1107facfa4f4e0df8f4df983c5e87aaad",
+     "display": "Humana Together In Health PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/3261c65d0bd30492b7ea6809a8890822dc97667b645d5e990ee3489457a6e323",
+     "display": "Humana USAA Honor PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/66972bd49758d79e77a293abeed3ae814949dbb667310639f2a67dc5533dcf76",
+     "display": "Medicare PPO-SNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/3db46ef79ae1d45c9578bb85f4da85788ef9dc442c077784f30d9aea340b7e5b",
+     "display": "Humana Senior Living Plan PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/51987193c219c3da22b276b8284aa8c1107facfa4f4e0df8f4df983c5e87aaad",
+     "display": "Humana Together in Health PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/5b27c6c1ff4467d344407a0042ea3f0dfd6f507078c52f9bac1c0fcc03a6a5fd",
+     "display": "Medicare PPO/Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/e2740d8ec86489a1dc28039a6330816913e2a16f1a9f335d66592137d991097e",
+     "display": "Medicare PPO, Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/9526ff4386f1dce81666d980dd261f8b329511edfbd44339f8bea08cd6c502ad",
+     "display": "Medicare PPO,Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/032c774ca9d7a26a9a435b23954646cb0d1ed1562dd8c8e8450728526c2feeac",
+     "display": "HumanaDental Medicare"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/47831b23d2f8454842cfde8f361be2e530f878c0acf595525e9948cb2559bd07",
+     "display": "EyeMed Vision"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/464ef8dd779a6f2e4cdf9372b3e21dba554f447fe22f65994fc1fc1e2fc9fe65",
+     "display": "Long Term Care Network"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/10ab332314a1a845b73bf0dd65c9dc8f06bee476a59be274ba08bce756e6cd4d",
+     "display": "Humana National Rx Plan (MAPD) Network - 2024"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/8272b8c7ecd4ddb7986924abfd544f3edc6ca8e50b8df9b30a3af7345c43e3db",
+     "display": "Humana Value Rx Plan (PDP) Network - 2025 & Humana Premier Rx Plan (PDP) Network - 2024"
+    }
+   ],
+   "coverageArea": [
+    {
+     "reference": "https://fhir.humana.com/api/Location/d2815aaea0bfeb4f43acffbbc750b39e9c47e922769c06b6f3d12a684473a5c1",
+     "display": "Wood, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/ad3be0935d9413ec8a28e17697cf6be861dcd661c1289a465dff9b8644c8ba62",
+     "display": "Brown, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/41e479349b01f95a25f4228b406f4a62cdc6c48a77b0ac03c1073d6a9ddedfac",
+     "display": "Calumet, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/67be08fbc85cda08c6d091c05d955a9156d907f0ceda4f20a2bfc0beb0560fd5",
+     "display": "Forest, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/769585281ce6656dda0f887c6339e49a27af564693f3a06379c6ece49122c7cb",
+     "display": "Kewaunee, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/c0cb18829261205b0649e1427ae20df2b76825fa152663741166ff7ba3df90bf",
+     "display": "Manitowoc, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/26f47a56c230c4fe93a9182c5dfdc32a5bb651c770af12d996b798a83dac5372",
+     "display": "Marinette, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/a1a9a2ae542d7c9525055f6754d2b8b4afbf7adf3d6d940d6ced09e2a011ca3c",
+     "display": "Marquette, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/45f6058acaa79fa8299756124c617908e45dd9789f7369e03e82b2f515c9a622",
+     "display": "Menominee, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/1a99dc999145d7e5dddbb7006fb2f62769276a290c623f1f10f90e0d9ea2ff97",
+     "display": "Oconto, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/b080b43e1bef229395883c52cfe0d8d1d59c4f0a37d6ad7a903ca96276262676",
+     "display": "Outagamie, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/ffb1e1aae1553ffd25ceb08fa711b658a49068689951e3cfeff176bea2b4ef9f",
+     "display": "Portage, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/76366268bae90bc3dd7a3f7059eb915c167b46749f8c290d4e8053474eb84017",
+     "display": "Shawano, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/8c4f767cb34a8821992986f9986658ff9bb149da5b633d00f933d6a37e36c560",
+     "display": "Waupaca, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/4498d225df29612eedc6467fc5eea65ca4be1a538de699803f9a427975f7b7a0",
+     "display": "Waushara, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/cfba9eb5cd44771be3f6ab849e7d675b108ce5c9ca4c5b3e4c550ae2b00edc4b",
+     "display": "Winnebago, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/b9aec3b42dc296f4545901a34bf83b2756939c649fdf0fa43b56e931f5404bd6",
+     "display": "Dodge, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/48f6bba6cbfd3b8603e2cf87ab2792aeec582cb95afab4cba47b3bd569251a8b",
+     "display": "Milwaukee, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/cd3049f7a81266e32bda76cfa6a51ec232a3cd58fbddb6f57fe86d1b64880010",
+     "display": "Ozaukee, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/d6f8e93bd2a34173ffa327411f07b029916b8e051108b3248af813e227d897b1",
+     "display": "Racine, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/083db855c228899788d1c6a03857fcaa14491367ffae4497a17f16ae03046bf4",
+     "display": "Sheboygan, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/4a7219299a46971f2e85239cfffe4960de4423ddc577e02206db183ab67b8320",
+     "display": "Washington, WI"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/e5892d353d0df5459718cdba8ff1dd09b36f2120cd5aff30acbe9fdce117353c",
+     "display": "Waukesha, WI"
+    }
+   ],
+   "plan": [
+    {
+     "identifier": [
+      {
+       "system": "https://fhir.humana.com/documentation/glossary/PlanId",
+       "value": "H3642-001-000-2027"
+      }
+     ],
+     "type": {
+      "coding": [
+       {
+        "system": "https://fhir.humana.com/documentation/glossary/PlanType",
+        "code": "MA-PD",
+        "display": "Plan offers both medical and pharmacy benefits."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dbfb69e2bf12ad83ed7621673e1c8f28add8496a89da92aabfd71402bf08b8ea",
+   "name": "Humana Gold Plus",
+   "ident": [
+    "H4461-080-002-2027"
+   ],
+   "type": [
+    {
+     "coding": [
+      {
+       "system": "https://fhir.humana.com/documentation/glossary/PlanType",
+       "code": "HMO"
+      }
+     ]
+    }
+   ],
+   "network": [
+    {
+     "reference": "https://fhir.humana.com/api/Organization/23fd04e0dcaf9be526e6306625c3d1a9f6690a62078bff5802d9f0df59f2ba3b",
+     "display": "Natl Med HMO/SNP H4461-Home"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/032c774ca9d7a26a9a435b23954646cb0d1ed1562dd8c8e8450728526c2feeac",
+     "display": "HumanaDental Medicare"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/47831b23d2f8454842cfde8f361be2e530f878c0acf595525e9948cb2559bd07",
+     "display": "EyeMed Vision"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/464ef8dd779a6f2e4cdf9372b3e21dba554f447fe22f65994fc1fc1e2fc9fe65",
+     "display": "Long Term Care Network"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/10ab332314a1a845b73bf0dd65c9dc8f06bee476a59be274ba08bce756e6cd4d",
+     "display": "Humana National Rx Plan (MAPD) Network - 2024"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/8272b8c7ecd4ddb7986924abfd544f3edc6ca8e50b8df9b30a3af7345c43e3db",
+     "display": "Humana Value Rx Plan (PDP) Network - 2025 & Humana Premier Rx Plan (PDP) Network - 2024"
+    }
+   ],
+   "coverageArea": [
+    {
+     "reference": "https://fhir.humana.com/api/Location/add11d9eb8d931e6ce1d17d22cb941500a43987194efe9a48eb4e2afbf7daa45",
+     "display": "Anderson, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/c2d8ddbb58ba56cc88c505f7c4d2e9aab24a0c4925eecd3c3dd08cd69089e771",
+     "display": "Blount, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/ee55e205513ee11fe824c0473ac200c8bb8aabcca55bd5a4ee54ef4cbc7ec9e6",
+     "display": "Campbell, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/88376a3b7c958869f882510000281376936443dcfee649bf944f3683cf7981dd",
+     "display": "Claiborne, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/79536d5caa3f7ead16a2ba2b455687982396ff7a57f720ea0fd101e6dbc7a4e7",
+     "display": "Cocke, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/f5e4120ebea0ca70018575cdfa98c66f08911b8fe05fccb3a2fdcf95bded2d95",
+     "display": "Cumberland, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/b8dc3199aecf7f4bbf3369df7ea89f326e3484cab7f1b7e991bbf39d79328d9f",
+     "display": "Grainger, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/46c2ffbbecf9969395d018e875cdc17fd4e073f6e6c00038d0c59b693c06d74f",
+     "display": "Hamblen, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/296f4dfe4fbc0d097c4b9b50206cdc0de667eafb63940db03217e308a44946da",
+     "display": "Jefferson, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/5534a91f1c30979b27b5daac13439bc0bbcad4f0476b2309aaf84e695f3b3ffc",
+     "display": "Knox, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/0927ee29429813440c098e78a6fbdbaf307c4180dd75e7bf8733bd8556a0ba63",
+     "display": "Loudon, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/03c584e034431fbb58ab43ca943f1a8d69495bd18df73400f9983adc87bd1093",
+     "display": "Monroe, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/fce480a1264d1825ee1060556fb63b41fa5ce3f8be38500203285eccb46d499d",
+     "display": "Morgan, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/16260982e53d2efaf3d8c8b7b7623119b3ae53871c0c5d82ffcd9484c52bf301",
+     "display": "Putnam, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/eed4369a8f1f11bfce50a4462e81e8537b3b8ba072271d9b3dab01c3f042ba02",
+     "display": "Roane, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/4b067b9fdaf6207455bb8b96a2f5b035921210ec4230599179bd810210e8abdd",
+     "display": "Scott, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/cdc347d24affaf3543ae932c4d11c9afbc26aa3d8084871570342d521ef545d4",
+     "display": "Sevier, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/2d35f65d54dc4698c60e65894adf96a43f299f2e3ba3aac51e806c5a2d279bfb",
+     "display": "Union, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/9228589c751c1a39bc6f5d5cdc1bcd58aaa4fd7d73872f762be2e3635df7febe",
+     "display": "Carter, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/3ddf760b1d89409afc45be34e900a7cf62cc2496ccebc661f75724071b3bd23b",
+     "display": "Greene, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/814aaadebda69a74e566fc50c72a5978bea200bddd8eab060a9b8d9208bc77b5",
+     "display": "Hancock, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/e88121c004cd5ce796a822531b5f607f48ff001716c84c5956d8fe1383845cba",
+     "display": "Hawkins, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/f5cbe9548b891901ccafd6e27db7013d98925353aa3867f335a9f74f37a10154",
+     "display": "Johnson, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/f1db673474d44f8a243843ec848e37f5781b45bdf3a3d1991cbabbfa150268b7",
+     "display": "Sullivan, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/28f758fb3c91d4ab18ef961d218fd2d11ee465f1109b05eb01abbe1b7dcde4b9",
+     "display": "Unicoi, TN"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/99e4747fe0e3539c4796e6f004d80f2fb4af481268bc861359a232258a187fea",
+     "display": "Washington, TN"
+    }
+   ],
+   "plan": [
+    {
+     "identifier": [
+      {
+       "system": "https://fhir.humana.com/documentation/glossary/PlanId",
+       "value": "H4461-080-002-2027"
+      }
+     ],
+     "type": {
+      "coding": [
+       {
+        "system": "https://fhir.humana.com/documentation/glossary/PlanType",
+        "code": "MA-PD",
+        "display": "Plan offers both medical and pharmacy benefits."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "2d682ce67f48d640b1937d0b7837ef8d4481ffbc97a6b25bae69fc3ee1b40bf7",
+   "name": "HumanaChoice",
+   "ident": [
+    "H5216-316-001-2027"
+   ],
+   "type": [
+    {
+     "coding": [
+      {
+       "system": "https://fhir.humana.com/documentation/glossary/PlanType",
+       "code": "LPPO"
+      }
+     ]
+    }
+   ],
+   "network": [
+    {
+     "reference": "https://fhir.humana.com/api/Organization/b4da7dceca660702845c3227ed63e31ec77ed893dd567d7156a4a22d062a1790",
+     "display": "Group Medicare PPO+"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/f8d3bbe174ecae019d3d0f1c9ba7b9653e31f49e30b2f66795e77c119b51ba14",
+     "display": "Medicare PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/897ecb8ab4bfb7b500f8a8180e4c841b4a5ccea21c29de45eabde98d61025968",
+     "display": "Humana Honor PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/0cb6855617e3bbdfff71dad34dd9d6a7fad89371586fabb27464ff7e33eaa91b",
+     "display": "Community Health Medicare PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/25f2a606ae2faa4d6b4597daa510448edaeaa4667ac368e36f9bf783824a333e",
+     "display": "Medicare PPO,Medicare PPO-SNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/a03a5b28de5ac5eee44774f3486510b5954d30c314ccaec16ecb84744f9564c2",
+     "display": "Humana Together in Health ISNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/51987193c219c3da22b276b8284aa8c1107facfa4f4e0df8f4df983c5e87aaad",
+     "display": "Humana Together In Health PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/3261c65d0bd30492b7ea6809a8890822dc97667b645d5e990ee3489457a6e323",
+     "display": "Humana USAA Honor PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/66972bd49758d79e77a293abeed3ae814949dbb667310639f2a67dc5533dcf76",
+     "display": "Medicare PPO-SNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/3db46ef79ae1d45c9578bb85f4da85788ef9dc442c077784f30d9aea340b7e5b",
+     "display": "Humana Senior Living Plan PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/51987193c219c3da22b276b8284aa8c1107facfa4f4e0df8f4df983c5e87aaad",
+     "display": "Humana Together in Health PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/5b27c6c1ff4467d344407a0042ea3f0dfd6f507078c52f9bac1c0fcc03a6a5fd",
+     "display": "Medicare PPO/Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/e2740d8ec86489a1dc28039a6330816913e2a16f1a9f335d66592137d991097e",
+     "display": "Medicare PPO, Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/9526ff4386f1dce81666d980dd261f8b329511edfbd44339f8bea08cd6c502ad",
+     "display": "Medicare PPO,Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/032c774ca9d7a26a9a435b23954646cb0d1ed1562dd8c8e8450728526c2feeac",
+     "display": "HumanaDental Medicare"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/47831b23d2f8454842cfde8f361be2e530f878c0acf595525e9948cb2559bd07",
+     "display": "EyeMed Vision"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/464ef8dd779a6f2e4cdf9372b3e21dba554f447fe22f65994fc1fc1e2fc9fe65",
+     "display": "Long Term Care Network"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/10ab332314a1a845b73bf0dd65c9dc8f06bee476a59be274ba08bce756e6cd4d",
+     "display": "Humana National Rx Plan (MAPD) Network - 2024"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/8272b8c7ecd4ddb7986924abfd544f3edc6ca8e50b8df9b30a3af7345c43e3db",
+     "display": "Humana Value Rx Plan (PDP) Network - 2025 & Humana Premier Rx Plan (PDP) Network - 2024"
+    }
+   ],
+   "coverageArea": [
+    {
+     "reference": "https://fhir.humana.com/api/Location/b1b1a7901ba6787578982cfde8e994bdc7086db45ffc8baf8e008e9ce831835c",
+     "display": "Adair, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/a1c12e4127d34a5a3ebe5a979d54f1d8301050dce04c07d31ce3e7f11447cd8c",
+     "display": "Caddo, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/13df3e1debee35df7ed4e2ee5fce312b623b4a9309e9d73a8ca9ffcd82ef9c3d",
+     "display": "Cherokee, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/e4433f39b3a475e5255b0313563b94e9798c1a61c90db22eeafaad69bc9000dd",
+     "display": "Choctaw, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/70d62c464d7dfd4117d0e877334da2aa37ea20d216204ad0f9a546049a6d3b9a",
+     "display": "Coal, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/65765bf3ce56d6a3c92fdd87ab09217ee05c27b6046b269c4b3012d95750316d",
+     "display": "Comanche, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/b0d45490c671ef9c1e05e97e760b5324a756466f7e062bbc4eba6c06d55e3da4",
+     "display": "Craig, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/08d0bc9e49aa92d43776a775cda13aae05aaede3a6f3ddf5b84a18ea4e5937eb",
+     "display": "Delaware, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/94de41d20abb7cd1b2a8614f58014afae0e2392af9d4368373bb1ad4106ce030",
+     "display": "Dewey, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/2ea38c9ecd3f54f283aaf5e749082055ce2fb7880aeef8ad784c5013312ae273",
+     "display": "Garfield, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/f6e4134b128f289b6585e088ac5427ac0a509349760bc878ea4161d191934527",
+     "display": "Garvin, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/2a5ba3487cd7e36ed769bdaa5ae2a0f9773d5e36b5a8d44bb57d1a0e46143e83",
+     "display": "Haskell, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/36f1bab5d98f98cb5689061a2bca96c7904799618ca99b76aa065b0e798b9525",
+     "display": "Hughes, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/532c6db5f0c43176ed44c616de49a612466e78e7cb1718506883a4f0e4b94d0a",
+     "display": "Jackson, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/d86f2e7ca21a76421af8c3b010dd21c78283f651bdabb32c46f32e82757db3e2",
+     "display": "Johnston, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/63c2b747959e674440f7880637bf8f63cbb1f0fcaa78fb1e24c00046b913b891",
+     "display": "Kiowa, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/677014ddb31f3e293289df2da8d71d30821dd574cd922f946ef4d3970105b9db",
+     "display": "Latimer, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/9249c633a161e3cbf4059fbe26b4aa5c2873ef2a498a8d3f2fc380e16856cb4a",
+     "display": "McCurtain, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/15e47d58b52b50cb603e47e90648a785f0cfa7335889da98972ba5318901a44a",
+     "display": "McIntosh, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/130d9264162f400abed62475d32958d5ac8eaab5786d3342a45fdb7df61aa9f2",
+     "display": "Murray, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/a827bd13c4e39c1e7f7ff9ef1ac219ab7783496ec1a860481b4c647ce71a05c5",
+     "display": "Muskogee, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/c3d1f1a4709f80e289fa206df0f30e6f128782d5504cfc3e7734bc400ed75f58",
+     "display": "Noble, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/23f9aa912b5a449635db348ffa236d42fd84e296c9f088abd27d71c161a15251",
+     "display": "Nowata, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/60c29d511561c844e78323be175eb024458c0daf5cb6bc88fd962eb4526c3917",
+     "display": "Okfuskee, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/ac87d717464fd9f3e0021492ab11779300d1052b6d75dfd27749b34dad95bec1",
+     "display": "Ottawa, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/ef884f8c921cca814387bf3301ccb07826fe1e7934d0c80a073683758213b467",
+     "display": "Pawnee, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/1fabf2a0cc64121b22f03b96af57772028a35de6911be79ef6eb127d2dcfd7c3",
+     "display": "Payne, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/5dcf75043526e49d32e099a92ed3945082b0ef0468d198b2af1d87373d85bd49",
+     "display": "Pittsburg, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/144f9d1f8ca7e7175487bf7a37e14e3ffb268ea83e1bf97936a8e52cd9174482",
+     "display": "Pontotoc, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/358fa7bc5868b3e20d18d63fe3478d8edc9ca84f4ab052b16bbb7fcf1d84031e",
+     "display": "Pushmataha, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/a79dd0d1418fc0afb7d77d806461def49687669195dca2cfe1a445e3721ae0d5",
+     "display": "Woodward, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/fa67e51281067dad0670ccb8001333df40f969b4f4b6dc91acfee2f1ff6099d1",
+     "display": "Le Flore, OK"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/001320855fbfd51df5099329e8a8fe0a5b49d145737f9e5453fba61397dd499d",
+     "display": "Sequoyah, OK"
+    }
+   ],
+   "plan": [
+    {
+     "identifier": [
+      {
+       "system": "https://fhir.humana.com/documentation/glossary/PlanId",
+       "value": "H5216-316-001-2027"
+      }
+     ],
+     "type": {
+      "coding": [
+       {
+        "system": "https://fhir.humana.com/documentation/glossary/PlanType",
+        "code": "MA-PD",
+        "display": "Plan offers both medical and pharmacy benefits."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "803e00f46eeaaecd69913cb71f06164f4364d1407dad367e12c9543ce8604ea4",
+   "name": "Humana Value Choice",
+   "ident": [
+    "H5216-318-003-2027"
+   ],
+   "type": [
+    {
+     "coding": [
+      {
+       "system": "https://fhir.humana.com/documentation/glossary/PlanType",
+       "code": "LPPO"
+      }
+     ]
+    }
+   ],
+   "network": [
+    {
+     "reference": "https://fhir.humana.com/api/Organization/b4da7dceca660702845c3227ed63e31ec77ed893dd567d7156a4a22d062a1790",
+     "display": "Group Medicare PPO+"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/f8d3bbe174ecae019d3d0f1c9ba7b9653e31f49e30b2f66795e77c119b51ba14",
+     "display": "Medicare PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/897ecb8ab4bfb7b500f8a8180e4c841b4a5ccea21c29de45eabde98d61025968",
+     "display": "Humana Honor PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/0cb6855617e3bbdfff71dad34dd9d6a7fad89371586fabb27464ff7e33eaa91b",
+     "display": "Community Health Medicare PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/25f2a606ae2faa4d6b4597daa510448edaeaa4667ac368e36f9bf783824a333e",
+     "display": "Medicare PPO,Medicare PPO-SNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/a03a5b28de5ac5eee44774f3486510b5954d30c314ccaec16ecb84744f9564c2",
+     "display": "Humana Together in Health ISNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/51987193c219c3da22b276b8284aa8c1107facfa4f4e0df8f4df983c5e87aaad",
+     "display": "Humana Together In Health PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/3261c65d0bd30492b7ea6809a8890822dc97667b645d5e990ee3489457a6e323",
+     "display": "Humana USAA Honor PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/66972bd49758d79e77a293abeed3ae814949dbb667310639f2a67dc5533dcf76",
+     "display": "Medicare PPO-SNP"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/3db46ef79ae1d45c9578bb85f4da85788ef9dc442c077784f30d9aea340b7e5b",
+     "display": "Humana Senior Living Plan PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/51987193c219c3da22b276b8284aa8c1107facfa4f4e0df8f4df983c5e87aaad",
+     "display": "Humana Together in Health PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/5b27c6c1ff4467d344407a0042ea3f0dfd6f507078c52f9bac1c0fcc03a6a5fd",
+     "display": "Medicare PPO/Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/e2740d8ec86489a1dc28039a6330816913e2a16f1a9f335d66592137d991097e",
+     "display": "Medicare PPO, Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/9526ff4386f1dce81666d980dd261f8b329511edfbd44339f8bea08cd6c502ad",
+     "display": "Medicare PPO,Employer PPO"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/032c774ca9d7a26a9a435b23954646cb0d1ed1562dd8c8e8450728526c2feeac",
+     "display": "HumanaDental Medicare"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/47831b23d2f8454842cfde8f361be2e530f878c0acf595525e9948cb2559bd07",
+     "display": "EyeMed Vision"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/464ef8dd779a6f2e4cdf9372b3e21dba554f447fe22f65994fc1fc1e2fc9fe65",
+     "display": "Long Term Care Network"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/10ab332314a1a845b73bf0dd65c9dc8f06bee476a59be274ba08bce756e6cd4d",
+     "display": "Humana National Rx Plan (MAPD) Network - 2024"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Organization/8272b8c7ecd4ddb7986924abfd544f3edc6ca8e50b8df9b30a3af7345c43e3db",
+     "display": "Humana Value Rx Plan (PDP) Network - 2025 & Humana Premier Rx Plan (PDP) Network - 2024"
+    }
+   ],
+   "coverageArea": [
+    {
+     "reference": "https://fhir.humana.com/api/Location/fb80af7b5ecbf705fd0e17b1fc00ccf60a736057f5d84bc3c3d27407cc946879",
+     "display": "Barton, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/76ecd2c25bd4615087ffc531015a9153c9d6a8ce1811028f918a54d38c2df671",
+     "display": "Chase, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/5b0c608e905a910b02b0dcdfccad31f277e8b26d86ed57464d5bd7c1a79199bb",
+     "display": "Clay, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/2fd76bdac4ac36f8b921e88e14d2209a11b06cfd928af03f0461537560946f32",
+     "display": "Cowley, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/34fd3f98d8c875f3eff73f7d19c2eb159c4b02ca44c048535f825b00c2dc8fab",
+     "display": "Ellsworth, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/21733f55841ee7628fa2d86e53ffedbdfd85b0f6ec20a5a061b0b41b3156e2c3",
+     "display": "Geary, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/75c53be263c109ae6765683e35b88a73760e93b09756254a5160fc9e9246297b",
+     "display": "Greenwood, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/99407536643e8f009f47a2b31c6c35a146908a8e4f1d34cf61406a93b766ce3e",
+     "display": "Harper, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/76e587223b8b1262691ff47b5cb7dfe31ec9e04a3eb8d8fe782a97a53aecac64",
+     "display": "Kingman, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/0d52aed2391f0e774875a630c523387cb0b5161b0df016bcc1b6bd3fcd9f97c7",
+     "display": "Marshall, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/2864bc6ce93fe070e27ba1d8f8cc47c86edcc187753f2333842f317738de2065",
+     "display": "Morris, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/311a7699e7b6fb894be02bee226f9160d443b53edf913c80e9c38f90eb1eeb36",
+     "display": "Ottawa, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/fe6198adf7cfe52a357aedee14425c29fb88cb89be40050f09e5103cd6342b84",
+     "display": "Pawnee, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/57c8cfa834d9b51888ea42189538c13b913ec3253e3d122f022428589f8daba7",
+     "display": "Pottawatomie, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/db370b3f263f8103e823801c1b09e4bae8d9c60963b68e41a0ba690aaa29fa34",
+     "display": "Pratt, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/72a95ee375b1ff92a7d10918aab3c4ff0a1eba74d3e6bd68ead0b24860980ee2",
+     "display": "Riley, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/4f31c540e513ddee54929ec35d000c46dbdebc0b922a0e66a1b6526c1379006d",
+     "display": "Saline, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/26e6893b8b4f33d64fd7f4e8bde82959d6a7fe4dc39fce0b36b113f440d420a5",
+     "display": "Washington, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/195e740ea42c74982a2ac1deebfbc148c117c9760e655dbbacfd6a20d02d0fad",
+     "display": "Butler, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/476bd71e9e89902debc8a7dee0c06b5f42287a95502a4397fa669ac97ad83917",
+     "display": "Dickinson, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/16523806b19f8ed02ec6cb5e4ca41abb321329ba1de42fee4dac2c3c0e4ed18a",
+     "display": "Harvey, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/fd0b9f92fd2b4a14dbdce82d00fb042c24657d5f4efb7cc722cfd6d2b81a4410",
+     "display": "Marion, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/8d82bcff4219587f00c52dfdc8d812517c4e863c93bbe1d19bd63a34169f4d8e",
+     "display": "McPherson, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/d7b9180c5c5e2f0b81d1c397d4082a05b3bacb3a1e889d9e9d9869bde52fc3cf",
+     "display": "Reno, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/fa5d6bba261d4416827ca0c634b470c117b239d3bcbfafea250ac384437b05a5",
+     "display": "Sedgwick, KS"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/f3451a57e0cc173629cd90e823c6597a3f4cfe8b4d5a7fd3f003e6ef4d43302a",
+     "display": "Sumner, KS"
+    }
+   ],
+   "plan": [
+    {
+     "identifier": [
+      {
+       "system": "https://fhir.humana.com/documentation/glossary/PlanId",
+       "value": "H5216-318-003-2027"
+      }
+     ],
+     "type": {
+      "coding": [
+       {
+        "system": "https://fhir.humana.com/documentation/glossary/PlanType",
+        "code": "MA-PD",
+        "display": "Plan offers both medical and pharmacy benefits."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "ip_goldplus_total": 2127,
+ "ip_goldplus_err": null,
+ "ip_goldplus": [
+  [
+   "Humana Gold Plus",
+   [
+    "H0028-053-004-2022"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "Humana Gold Plus",
+   [
+    "H6622-074-001-2022"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "Humana Gold Plus",
+   [
+    "H6622-033-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "Humana GoldPlus-Diab",
+   [
+    "H5619-161-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Diab/Heart",
+   [
+    "H1951-044-000-2022"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-296-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1951-044-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-051-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-160-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-050-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H6622-029-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-039-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-292-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H6622-071-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-087-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-055-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-121-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-156-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-046-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-141-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H6622-017-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-299-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-301-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-303-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-056-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-055-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-300-000-2023"
+   ],
+   [
+    "CAREington Medicare",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-145-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-057-000-2023"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision",
+    "Humana National Rx Plan (MAPD) Network"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-160-000-2024"
+   ],
+   [
+    "CAREington Medicare"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-051-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-301-000-2024"
+   ],
+   [
+    "CAREington Medicare"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-055-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-050-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-292-000-2024"
+   ],
+   [
+    "CAREington Medicare"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-299-000-2024"
+   ],
+   [
+    "CAREington Medicare"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-039-000-2024"
+   ],
+   [
+    "HumanaDental Medicare"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1951-044-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-145-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H6622-071-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H6622-017-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-057-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-300-000-2024"
+   ],
+   [
+    "CAREington Medicare"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-055-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-056-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-046-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H0028-060-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H5619-164-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H1036-121-000-2024"
+   ],
+   [
+    "CAREington Medicare"
+   ]
+  ],
+  [
+   "HUM Gold Pl-Diab/Hrt",
+   [
+    "H6622-029-000-2024"
+   ],
+   [
+    "HumanaDental Medicare",
+    "EyeMed Vision"
+   ]
+  ]
+ ],
+ "ip_fl_total": 0,
+ "ip_fl_err": null,
+ "pr_total_20locs": 45,
+ "pr_err": null,
+ "roles_on_page": 45,
+ "with_specialty": 8,
+ "networks_on_page": [
+  [
+   "PPO/Traditional Preferred",
+   5
+  ],
+  [
+   "Humana Family Dental PPO",
+   5
+  ],
+  [
+   "HumanaDental Network",
+   5
+  ],
+  [
+   "Florida GoldPlus Dental",
+   4
+  ],
+  [
+   "HumanaDental Medicare Access",
+   4
+  ],
+  [
+   "HumanaDental Medicare",
+   4
+  ],
+  [
+   "SISCO PPO",
+   3
+  ],
+  [
+   "Dental Savings",
+   3
+  ],
+  [
+   "Federal Standard Advantage EPO",
+   2
+  ],
+  [
+   "HD AdvantagePlus CompBenefits",
+   1
+  ],
+  [
+   "HumanaDentalAdvantagePlus",
+   1
+  ],
+  [
+   "FL Medicare FIDE HMO27",
+   1
+  ],
+  [
+   "Natl Medicare HMO/SNP-Travel27",
+   1
+  ],
+  [
+   "Employer HMO",
+   1
+  ],
+  [
+   "FL Medicare HMO",
+   1
+  ],
+  [
+   "FL Medicare HMO27",
+   1
+  ],
+  [
+   "Natl Medicare HMO/SNP-Travel",
+   1
+  ],
+  [
+   "FL Medicare HIDE HMO27",
+   1
+  ],
+  [
+   "Employer HMO27",
+   1
+  ]
+ ],
+ "role_examples": [
+  {
+   "resourceType": "PractitionerRole",
+   "id": "0d48be36c29c7a7a87550cae48e509fd26c6443b78ae05dc116757f1eb46725b",
+   "extension": [
+    {
+     "extension": [
+      {
+       "url": "ratingType",
+       "valueCodeableConcept": {
+        "coding": [
+         {
+          "system": "https://fhir.humana.com/documentation/glossary/ProviderRatings",
+          "code": "efficiencyDescription"
+         }
+        ]
+       }
+      },
+      {
+       "url": "ratingValue",
+       "valueString": "4 badges"
+      }
+     ],
+     "url": "http://hl7.org/fhir/us/directory-query/StructureDefinition/rating"
+    },
+    {
+     "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/network-reference",
+     "valueReference": {
+      "reference": "https://fhir.humana.com/api/Organization/5341513a47253465d79124c8a9fbb43239087d9f170e4b7030e8cd7df32d222d",
+      "display": "FL Medicare FIDE HMO27"
+     }
+    },
+    {
+     "extension": [
+      {
+       "url": "acceptingPatients",
+       "valueCodeableConcept": {
+        "coding": [
+         {
+          "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/AcceptingPatientsCS",
+          "code": "newpt",
+          "display": "Accepting"
+         }
+        ]
+       }
+      }
+     ],
+     "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/newpatients"
+    }
+   ],
+   "active": true,
+   "practitioner": {
+    "reference": "https://fhir.humana.com/api/Practitioner/22040ddedb2dfaa745e4f2596e8c657d977d45134a94fc74daa3ec224787fd37"
+   },
+   "organization": {
+    "reference": "https://fhir.humana.com/api/Organization/116659e58faaa6900581442fee1cdac294c61f800fbabfb988987209fe90c825",
+    "display": "Norman B Edgerton Jr MD PA"
+   },
+   "specialty": [
+    {
+     "coding": [
+      {
+       "system": "http://nucc.org/provider-taxonomy",
+       "code": "207RG0100X",
+       "display": "Gastroenterology Physician"
+      }
+     ]
+    }
+   ],
+   "location": [
+    {
+     "reference": "https://fhir.humana.com/api/Location/c1c60ff2efa3e6e15aa3b5d762f3fe5f5d311d1c432034c20dd0d21bc0bfa36a",
+     "display": "Norman B Edgerton Jr MD PA, Tampa"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/f18bf802cf71668db531d991f25c66c88fb4e9de9e6adc3a7a0659b1f24c2899",
+     "display": "Norman B Edgerton Jr MD PA, Tampa"
+    }
+   ],
+   "telecom": [
+    {
+     "system": "phone",
+     "value": "8138758650",
+     "use": "work"
+    },
+    {
+     "system": "fax",
+     "value": "8138754409",
+     "use": "work"
+    }
+   ],
+   "meta": {
+    "versionId": "1c26ba17-a0d0-41c1-bcbf-8882c8622f76",
+    "lastUpdated": "2026-11-02T23:52:56.443+00:00"
+   }
+  },
+  {
+   "resourceType": "PractitionerRole",
+   "id": "f85315320576ced0c52ca9f2f8df712597a75ea6f4ad47866e296044ff169ae8",
+   "extension": [
+    {
+     "extension": [
+      {
+       "url": "ratingType",
+       "valueCodeableConcept": {
+        "coding": [
+         {
+          "system": "https://fhir.humana.com/documentation/glossary/ProviderRatings",
+          "code": "efficiencyDescription"
+         }
+        ]
+       }
+      },
+      {
+       "url": "ratingValue",
+       "valueString": "4 badges"
+      }
+     ],
+     "url": "http://hl7.org/fhir/us/directory-query/StructureDefinition/rating"
+    },
+    {
+     "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/network-reference",
+     "valueReference": {
+      "reference": "https://fhir.humana.com/api/Organization/08debbaaea60d87ef1c300c904f8640b9ab7feb2fad166f73486b4193dbdef8f",
+      "display": "Natl Medicare HMO/SNP-Travel27"
+     }
+    },
+    {
+     "extension": [
+      {
+       "url": "acceptingPatients",
+       "valueCodeableConcept": {
+        "coding": [
+         {
+          "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/AcceptingPatientsCS",
+          "code": "newpt",
+          "display": "Accepting"
+         }
+        ]
+       }
+      }
+     ],
+     "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/newpatients"
+    }
+   ],
+   "active": true,
+   "practitioner": {
+    "reference": "https://fhir.humana.com/api/Practitioner/22040ddedb2dfaa745e4f2596e8c657d977d45134a94fc74daa3ec224787fd37"
+   },
+   "organization": {
+    "reference": "https://fhir.humana.com/api/Organization/116659e58faaa6900581442fee1cdac294c61f800fbabfb988987209fe90c825",
+    "display": "Norman B Edgerton Jr MD PA"
+   },
+   "specialty": [
+    {
+     "coding": [
+      {
+       "system": "http://nucc.org/provider-taxonomy",
+       "code": "207RG0100X",
+       "display": "Gastroenterology Physician"
+      }
+     ]
+    }
+   ],
+   "location": [
+    {
+     "reference": "https://fhir.humana.com/api/Location/c1c60ff2efa3e6e15aa3b5d762f3fe5f5d311d1c432034c20dd0d21bc0bfa36a",
+     "display": "Norman B Edgerton Jr MD PA, Tampa"
+    },
+    {
+     "reference": "https://fhir.humana.com/api/Location/f18bf802cf71668db531d991f25c66c88fb4e9de9e6adc3a7a0659b1f24c2899",
+     "display": "Norman B Edgerton Jr MD PA, Tampa"
+    }
+   ],
+   "telecom": [
+    {
+     "system": "phone",
+     "value": "8138758650",
+     "use": "work"
+    },
+    {
+     "system": "fax",
+     "value": "8138754409",
+     "use": "work"
+    }
+   ],
+   "meta": {
+    "versionId": "2812ed69-1914-48cb-9b41-c779a507b5f1",
+    "lastUpdated": "2026-11-02T23:52:56.440+00:00"
+   }
+  }
+ ],
+ "pract_examples": [
+  {
+   "resourceType": "Practitioner",
+   "id": "0bbc2e4bb1f4ba390df3948060fb1be80431298e6c70f1d9ba836c2bf83de6d8",
+   "identifier": [
+    {
+     "system": "http://hl7.org/fhir/sid/us-npi",
+     "value": "1528281227"
+    }
+   ],
+   "active": true,
+   "name": [
+    {
+     "text": "Miguel A Lopez Jr DMD PA",
+     "family": "Lopez",
+     "given": [
+      "Angel",
+      "Lopez"
+     ]
+    }
+   ],
+   "telecom": [
+    {
+     "system": "phone",
+     "value": "8138759933",
+     "use": "work"
+    },
+    {
+     "system": "fax",
+     "value": "8138737071",
+     "use": "work"
+    },
+    {
+     "system": "phone",
+     "value": "8132297427",
+     "use": "work"
+    },
+    {
+     "system": "fax",
+     "value": "8136695478",
+     "use": "work"
+    }
+   ],
+   "gender": "male",
+   "communication": [
+    {
+     "coding": [
+      {
+       "display": "Hindi"
+      },
+      {
+       "display": "Spanish"
+      }
+     ]
+    }
+   ],
+   "meta": {
+    "versionId": "1420618a-7bda-4f58-956c-f454dbde54f8",
+    "lastUpdated": "2026-11-10T07:49:29.354+00:00"
+   }
+  },
+  {
+   "resourceType": "Practitioner",
+   "id": "137872cea7aa47b9864adca645e38e7c113f3242ceffe6ff72ff38fd5358ebd6",
+   "identifier": [
+    {
+     "system": "http://hl7.org/fhir/sid/us-npi",
+     "value": "1811255664"
+    }
+   ],
+   "active": true,
+   "name": [
+    {
+     "text": "George, Kali R DMD",
+     "family": "George",
+     "given": [
+      "Kali",
+      "George"
+     ]
+    }
+   ],
+   "telecom": [
+    {
+     "system": "phone",
+     "value": "8138825211",
+     "use": "work"
+    },
+    {
+     "system": "fax",
+     "value": "8134359225",
+     "use": "work"
+    },
+    {
+     "system": "phone",
+     "value": "8137976453",
+     "use": "work"
+    },
+    {
+     "system": "fax",
+     "value": "8137976451",
+     "use": "work"
+    },
+    {
+     "system": "url",
+     "value": "WWW.WS-DENTIST.COM",
+     "use": "work"
+    }
+   ],
+   "gender": "female",
+   "communication": [
+    {
+     "coding": [
+      {
+       "display": "Spanish"
+      }
+     ]
+    }
+   ],
+   "meta": {
+    "versionId": "dba4043f-2536-4064-9ebe-421c74f4850e",
+    "lastUpdated": "2026-11-10T10:54:40.845+00:00"
+   }
+  }
+ ]
+}
