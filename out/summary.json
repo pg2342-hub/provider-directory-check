@@ -1,0 +1,26 @@
+{
+ "source": "https://fhir.humana.com/api",
+ "zips": [],
+ "city": "Tampa",
+ "state": "FL",
+ "label": "Tampa, FL",
+ "network": "FL Medicare HMO27",
+ "pulled_on": "2026-12-07",
+ "ambiguous_sent_to_claude": 470,
+ "listings": 2933,
+ "clinicians": 2034,
+ "flagged_listings": 928,
+ "high_severity_listings": 9,
+ "behavioral_listings": 627,
+ "behavioral_flagged": 260,
+ "by_code": {
+  "ADDRESS_AND_PHONE_UNCONFIRMED": 893,
+  "DUPLICATE_CONFLICT": 50,
+  "NAME_MISMATCH": 6,
+  "NPI_NOT_FOUND": 3,
+  "NO_NPI": 2
+ },
+ "claude_reviewed": 0,
+ "claude_verdicts": {},
+ "claude_usage": null
+}
