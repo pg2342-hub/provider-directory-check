@@ -9,7 +9,9 @@ from pdc import fhir, nppes as np_, normalize, checks, judge, report
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", required=True)
-    ap.add_argument("--zips", required=True)
+    ap.add_argument("--zips", default="")
+    ap.add_argument("--city")
+    ap.add_argument("--state")
     ap.add_argument("--label", default="")
     ap.add_argument("--network")
     ap.add_argument("--out", default="out")
@@ -18,16 +20,16 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     zips = [z.strip() for z in a.zips.split(",") if z.strip()]
-    roles, practs, locs = fhir.pull(a.base, zips, cache="data/fhir", network=a.network)
+    roles, practs, locs = fhir.pull(a.base, cache="data/fhir", zips=zips, city=a.city, state=a.state,
+                                    network_display=a.network)
     ls = normalize.listings(roles, practs, locs)
-    ls = [l for l in ls if l["address"]["zip"] in zips]
     raw = np_.lookup([l["npi"] for l in ls], cache="data/nppes")
     nv = {k: (normalize.nppes_view(v) if v and "_error" not in v else v) for k, v in raw.items()}
     flags, amb = checks.run(ls, nv)
     by_id = {l["listing_id"]: l for l in ls}
     amb = amb[: a.max_judge]
     judged = None if a.no_judge else judge.run(amb, by_id, nv, os.path.join(a.out, "judged.json"))
-    meta = {"source": a.base, "zips": zips, "label": a.label, "network": a.network,
+    meta = {"source": a.base, "zips": zips, "city": a.city, "state": a.state, "label": a.label, "network": a.network,
             "pulled_on": datetime.date.today().isoformat(), "ambiguous_sent_to_claude": len(amb)}
     q, s = report.build(ls, flags, judged, meta)
     json.dump(ls, open(os.path.join(a.out, "listings.json"), "w"))

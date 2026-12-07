@@ -1,0 +1,33 @@
+name: run
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/triggers/run.txt"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install anthropic==0.69.0
+      - uses: actions/cache@v4
+        with:
+          path: data
+          key: pdc-data-${{ github.run_id }}
+          restore-keys: pdc-data-
+      - name: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: bash -c "python run.py $(head -1 .github/triggers/run.txt)" | tail -60
+      - name: commit
+        run: |
+          git config user.name pg2342-hub
+          git config user.email pg2342-hub@users.noreply.github.com
+          git add out
+          git commit -m "Directory check results" || echo nothing
+          git pull --rebase -q
+          git push

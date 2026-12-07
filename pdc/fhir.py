@@ -24,31 +24,55 @@ def _ref_id(ref):
     return (ref or {}).get("reference", "").split("/")[-1]
 
 
-def pull(base, zips, cache, network=None, page_size=100):
-    """Return (roles, practitioners, locations) for locations in the given ZIP codes."""
+NETWORK_EXT = "network-reference"
+
+
+def network_of(role):
+    for x in role.get("extension", []):
+        if (x.get("url") or "").endswith(NETWORK_EXT):
+            return (x.get("valueReference") or {}).get("display")
+    return None
+
+
+def pull(base, cache, zips=(), city=None, state=None, network_display=None, page_size=100):
+    """Return (roles, practitioners, locations) for one network at locations in a city or ZIP list.
+
+    The server has no network search parameter, so roles are filtered on their
+    Plan-Net network-reference extension after download.
+    """
     locations = {}
-    for z in zips:
-        for b in _pages(base, "Location", {"address-postalcode": z, "_count": page_size}, cache):
+    queries = [{"address-postalcode": z} for z in zips] or [{"address-city": city}]
+    for q in queries:
+        for b in _pages(base, "Location", {**q, "_count": page_size}, cache):
             for e in b.get("entry", []):
                 r = e.get("resource", {})
-                if r.get("resourceType") == "Location":
-                    locations[r["id"]] = r
+                if r.get("resourceType") != "Location":
+                    continue
+                if state and (r.get("address") or {}).get("state") != state:
+                    continue
+                locations[r["id"]] = r
     roles, practs = {}, {}
     ids = list(locations)
     for i in range(0, len(ids), 20):
         params = {"location": ",".join("Location/" + x for x in ids[i:i + 20]),
                   "_include": "PractitionerRole:practitioner", "_count": page_size}
-        if network:
-            params["network"] = network
         for b in _pages(base, "PractitionerRole", params, cache):
             for e in b.get("entry", []):
                 r = e.get("resource", {})
                 t = r.get("resourceType")
                 if t == "PractitionerRole":
+                    if network_display and network_of(r) != network_display:
+                        continue
                     roles[r["id"]] = r
                 elif t == "Practitioner":
                     practs[r["id"]] = r
     # fetch any practitioner the server did not _include
+    keep = {}
+    for r in roles.values():
+        pid = _ref_id(r.get("practitioner"))
+        if pid in practs:
+            keep[pid] = practs[pid]
+    practs = keep
     for r in roles.values():
         pid = _ref_id(r.get("practitioner"))
         if pid and pid not in practs:

@@ -76,9 +76,9 @@ def _phone(telecom):
 
 def _name(pract):
     for n in pract.get("name", []):
-        given = " ".join(n.get("given", []))
-        return {"first": given.split(" ")[0].lower() if given else "", "last": (n.get("family") or "").lower(),
-                "text": n.get("text") or f"{given} {n.get('family', '')}".strip()}
+        given = [g for g in n.get("given", []) if g]
+        return {"first": given[0].lower() if given else "", "last": (n.get("family") or "").lower(),
+                "text": n.get("text") or f"{' '.join(given)} {n.get('family', '')}".strip()}
     return {"first": "", "last": "", "text": ""}
 
 
@@ -118,6 +118,9 @@ def listings(roles, practs, locations):
                 "phone": _phone(r.get("telecom")) or _phone(loc.get("telecom")),
                 "accepting_new": _accepting(r),
                 "active": r.get("active", True),
+                "network": next((x.get("valueReference", {}).get("display") for x in r.get("extension", [])
+                                 if (x.get("url") or "").endswith("network-reference")), None),
+                "organization": (r.get("organization") or {}).get("display"),
             })
     return out
 
