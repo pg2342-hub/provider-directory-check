@@ -20,7 +20,7 @@ def nrec(npi, first, last, line, z, phone, codes, deact=None, other=()):
             "basic": {"first_name": first, "last_name": last, "deactivation_date": deact},
             "other_names": [{"last_name": o} for o in other],
             "taxonomies": [{"code": c, "desc": c} for c in codes],
-            "addresses": [{"address_purpose": "LOCATION", "address_1": line, "postal_code": z, "telephone_number": phone}]}
+            "addresses": [{"address_purpose": "LOCATION", "address_1": line, "postal_code": z, "state": "NY", "telephone_number": phone}]}
 
 class T(unittest.TestCase):
     def setUp(self):
@@ -46,10 +46,10 @@ class T(unittest.TestCase):
         return {f["code"] for f in flags.get(lid, [])}
 
     def test_checks(self):
-        flags, amb = checks.run(self.ls, self.nv)
+        flags, amb, unconf = checks.run(self.ls, self.nv)
         self.assertEqual(self.codes(flags, "R1@L1"), set())            # suite and suffix noise ignored
         self.assertIn("NPI_DEACTIVATED", self.codes(flags, "R2@L1"))
-        self.assertIn("ADDRESS_AND_PHONE_UNCONFIRMED", self.codes(flags, "R3@LX"))
+        self.assertIn("R3@LX", unconf)                                   # same state, other site: counted, not queued
         self.assertIn(("R4@L1", "name"), amb)                         # last name matches, first does not
         self.assertIn("MANY_SITES", self.codes(flags, "S1@L1"))
 

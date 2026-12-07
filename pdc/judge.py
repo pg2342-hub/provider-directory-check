@@ -12,9 +12,9 @@ You get the directory listing and the clinician's record from the national NPI r
 Code already flagged this row because one field could not be settled automatically: the field is named in the request.
 
 Decide whether the directory is likely WRONG on that field, or whether the two sources describe the same thing.
-- address: same building written differently (abbreviations, "One" vs "1", hospital campus names, suite numbers) is the same. A different street or building is likely wrong, unless the NPPES record is clearly older than a move.
+- location: the registry lists every practice location of this clinician in a different state from the directory listing. If the registry record was updated recently (look at last_updated) and shows only an out-of-state practice, the clinician has likely moved and the listing is likely wrong. If the registry record is many years old, say unclear: the registry may simply be stale, and the office should be called.
 - name: nicknames, middle names used as first names, hyphenated or married last names are the same person.
-- specialty: compare what the clinician is trained and registered as with what members are told. A primary care listing for a registered internist or family physician is fine. A psychiatrist listed as a psychologist, or a nurse practitioner listed as a physician specialty, is likely wrong.
+- specialty: compare what the clinician is licensed and registered as (registry taxonomies and the credential after the name, such as MD, LCSW, LMHC, APRN, PA-C) with the specialty members are shown. Same profession at a different level of detail is the same (a hand surgeon registered under plastic surgery; a urologist registered only as the generic "Specialist" code). A different profession is likely wrong: a licensed mental health counselor shown as a massage therapist, a physician assistant shown as a physician specialty, a psychiatrist shown as a counselor.
 
 Reply with JSON only: {"verdict": "likely_wrong" | "same" | "unclear", "reason": "<one plain sentence a directory analyst can act on>"}"""
 
@@ -41,18 +41,32 @@ def parse(text):
     return {"verdict": "unclear", "reason": "Model reply could not be read."}
 
 
+def _key(field, l):
+    if field == "name":
+        return (l["npi"], field, l["name"]["text"])
+    if field == "specialty":
+        return (l["npi"], field, tuple(l["taxonomy"]), tuple(l["specialty_text"]))
+    return (l["npi"], field, l["address"]["state"])
+
+
 def run(ambiguous, by_id, nppes, out_path, poll=30):
-    """ambiguous: list of (listing_id, field). Returns {custom_id: verdict}. Reuses out_path if present."""
+    """ambiguous: list of (listing_id, field). Identical questions are asked once and the answer
+    applies to every listing that shares them. Reuses out_path if present."""
     if os.path.exists(out_path):
         with open(out_path) as f:
             return json.load(f)
     import anthropic
     client = anthropic.Anthropic()
-    reqs, index = [], {}
-    for i, (lid, field) in enumerate(ambiguous):
-        cid = f"q{i}"
-        index[cid] = (lid, field)
+    reqs, index, seen = [], {}, {}
+    for lid, field in ambiguous:
         l = by_id[lid]
+        k = _key(field, l)
+        if k in seen:
+            index[seen[k]][0].append(lid)
+            continue
+        cid = f"q{len(reqs)}"
+        seen[k] = cid
+        index[cid] = ([lid], field)
         reqs.append(_req(cid, field, l, nppes[l["npi"]]))
     if not reqs:
         return {}
@@ -65,7 +79,7 @@ def run(ambiguous, by_id, nppes, out_path, poll=30):
     results = {}
     usage = {"input": 0, "cache_read": 0, "cache_write": 0, "output": 0}
     for r in client.messages.batches.results(batch.id):
-        lid, field = index[r.custom_id]
+        lids, field = index[r.custom_id]
         if r.result.type == "succeeded":
             m = r.result.message
             txt = "".join(c.text for c in m.content if c.type == "text")
@@ -77,7 +91,7 @@ def run(ambiguous, by_id, nppes, out_path, poll=30):
             usage["cache_write"] += getattr(u, "cache_creation_input_tokens", 0) or 0
         else:
             v = {"verdict": "unclear", "reason": f"Batch request {r.result.type}."}
-        results[r.custom_id] = {"listing_id": lid, "field": field, **v}
+        results[r.custom_id] = {"listing_ids": lids, "field": field, **v}
     out = {"model": MODEL, "batch_id": batch.id, "usage": usage, "results": results}
     with open(out_path, "w") as f:
         json.dump(out, f, indent=1)

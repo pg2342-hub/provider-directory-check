@@ -28,6 +28,7 @@ def _name_state(l, n):
 def run(listings, nppes):
     flags = defaultdict(list)
     ambiguous = []  # (listing_id, question kind)
+    unconfirmed = set()
 
     by_npi = defaultdict(list)
     for l in listings:
@@ -73,15 +74,14 @@ def run(listings, nppes):
         # location and phone against every NPPES practice location
         keys = {x["key"] for x in n["locations"] if x["key"]}
         phones = {x["phone"] for x in n["locations"] if x["phone"]}
-        zips = {x["zip"] for x in n["locations"]}
+        states = {x["state"] for x in n["locations"]}
         addr_hit = l["street_key"] in keys
         phone_hit = l["phone"] in phones if l["phone"] else False
         if not addr_hit and not phone_hit:
-            if l["address"]["zip"] in zips:
-                ambiguous.append((lid, "address"))  # same ZIP, different spelling? let Claude read both
+            if l["address"]["state"] and states and l["address"]["state"] not in states:
+                ambiguous.append((lid, "location"))  # registry says they practice in another state
             else:
-                flags[lid].append({"code": "ADDRESS_AND_PHONE_UNCONFIRMED", "sev": 1,
-                                   "why": "Neither the address nor the phone appears anywhere in the clinician's NPPES practice locations."})
+                unconfirmed.add(lid)  # same area, other site: common for group practices, not queued
 
     # one clinician at many places
     for npi, ls in by_npi.items():
@@ -99,7 +99,7 @@ def run(listings, nppes):
                 for g in group:
                     flags[g["listing_id"]].append({"code": "DUPLICATE_CONFLICT", "sev": 1,
                                                    "why": f"{len(group)} listings for the same clinician at the same address with different phone numbers."})
-    return flags, ambiguous
+    return flags, ambiguous, unconfirmed
 
 
 def priority(listing, flag_list):

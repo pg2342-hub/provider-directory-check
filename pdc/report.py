@@ -4,20 +4,21 @@ from collections import Counter
 from .checks import priority
 from .taxonomy import is_behavioral
 
-FIELD_CODE = {"address": ("ADDRESS_DIFFERS", 2), "name": ("NAME_DIFFERS", 3), "specialty": ("SPECIALTY_DIFFERS", 2)}
+FIELD_CODE = {"location": ("LIKELY_MOVED", 3), "name": ("NAME_DIFFERS", 2), "specialty": ("WRONG_SPECIALTY", 3)}
 
 
-def build(listings, flags, judged, meta):
+def build(listings, flags, judged, meta, unconfirmed=()):
     by_id = {l["listing_id"]: l for l in listings}
     jres = (judged or {}).get("results", {})
     verdicts = Counter()
     for r in jres.values():
         verdicts[(r["field"], r["verdict"])] += 1
-        if r["verdict"] == "likely_wrong":
-            code, sev = FIELD_CODE[r["field"]]
-            flags.setdefault(r["listing_id"], []).append({"code": code, "sev": sev, "why": r["reason"], "by": "claude"})
-        elif r["verdict"] == "unclear":
-            flags.setdefault(r["listing_id"], []).append({"code": r["field"].upper() + "_UNCLEAR", "sev": 1, "why": r["reason"], "by": "claude"})
+        for lid in r["listing_ids"]:
+            if r["verdict"] == "likely_wrong":
+                code, sev = FIELD_CODE[r["field"]]
+                flags.setdefault(lid, []).append({"code": code, "sev": sev, "why": r["reason"], "by": "claude"})
+            elif r["verdict"] == "unclear":
+                flags.setdefault(lid, []).append({"code": r["field"].upper() + "_UNCLEAR", "sev": 1, "why": r["reason"], "by": "claude"})
     queue = []
     for lid, fl in flags.items():
         if not fl:
@@ -39,7 +40,9 @@ def build(listings, flags, judged, meta):
                "behavioral_listings": bh_total,
                "behavioral_flagged": sum(1 for q in queue if q["behavioral"]),
                "by_code": dict(codes.most_common()),
-               "claude_reviewed": len(jres),
+               "registry_unconfirmed_same_state": len(unconfirmed),
+               "claude_questions": len(jres),
+               "claude_listings_covered": sum(len(r["listing_ids"]) for r in jres.values()),
                "claude_verdicts": {f"{k[0]}:{k[1]}": v for k, v in verdicts.items()},
                "claude_usage": (judged or {}).get("usage")}
     return queue, summary

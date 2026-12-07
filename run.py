@@ -25,13 +25,13 @@ def main():
     ls = normalize.listings(roles, practs, locs)
     raw = np_.lookup([l["npi"] for l in ls], cache="data/nppes")
     nv = {k: (normalize.nppes_view(v) if v and "_error" not in v else v) for k, v in raw.items()}
-    flags, amb = checks.run(ls, nv)
+    flags, amb, unconf = checks.run(ls, nv)
     by_id = {l["listing_id"]: l for l in ls}
     amb = amb[: a.max_judge]
     judged = None if a.no_judge else judge.run(amb, by_id, nv, os.path.join(a.out, "judged.json"))
     meta = {"source": a.base, "zips": zips, "city": a.city, "state": a.state, "label": a.label, "network": a.network,
             "pulled_on": datetime.date.today().isoformat(), "ambiguous_sent_to_claude": len(amb)}
-    q, s = report.build(ls, flags, judged, meta)
+    q, s = report.build(ls, flags, judged, meta, unconf)
     json.dump(ls, open(os.path.join(a.out, "listings.json"), "w"))
     json.dump(nv, open(os.path.join(a.out, "nppes.json"), "w"))
     json.dump(q, open(os.path.join(a.out, "queue.json"), "w"), indent=1)
