@@ -33,6 +33,7 @@ def main():
             "pulled_on": datetime.date.today().isoformat(), "ambiguous_sent_to_claude": len(amb)}
     q, s = report.build(ls, flags, judged, meta)
     json.dump(ls, open(os.path.join(a.out, "listings.json"), "w"))
+    json.dump(nv, open(os.path.join(a.out, "nppes.json"), "w"))
     json.dump(q, open(os.path.join(a.out, "queue.json"), "w"), indent=1)
     json.dump(s, open(os.path.join(a.out, "summary.json"), "w"), indent=1)
     print(json.dumps(s, indent=1))

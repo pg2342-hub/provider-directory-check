@@ -16,8 +16,8 @@ jobs:
       - run: python scripts_explore2.py
       - name: commit
         run: |
-          git config user.name pg2342-hub
-          git config user.email pg2342-hub@users.noreply.github.com
+          git config user.name "Pranav Gudise"
+          git config user.email 273664482+pg2342-hub@users.noreply.github.com
           git add out/explore
           git commit -m "Explore Humana directory API" || echo nothing
           git push

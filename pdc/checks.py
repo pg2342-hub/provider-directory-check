@@ -12,6 +12,9 @@ SPRAWL_MIN = 6  # distinct street addresses for one clinician inside the checked
 def _name_state(l, n):
     if not l["name"]["last"] or not n["last"]:
         return "unknown"
+    lf, ll = l["name"]["first"], l["name"]["last"]
+    if ll.split(" ")[0] == n["first"] and (lf.split(" ")[0] == n["last"].split(" ")[0] or lf.split(" ")[0] == n["last"].split("-")[0]):
+        return "swapped"
     last_ok = l["name"]["last"] == n["last"] or l["name"]["last"] in n["other_last"] \
         or l["name"]["last"].split("-")[0] == n["last"].split("-")[0]
     first_ok = (l["name"]["first"][:1] == n["first"][:1]) if l["name"]["first"] and n["first"] else True
@@ -50,7 +53,10 @@ def run(listings, nppes):
             flags[lid].append({"code": "ORG_NPI_ON_CLINICIAN", "sev": 1,
                                "why": "The clinician listing carries an organization NPI, not a personal one."})
         ns = _name_state(l, n)
-        if ns == "mismatch":
+        if ns == "swapped":
+            flags[lid].append({"code": "NAME_SWAPPED", "sev": 3,
+                               "why": f"First and last name are reversed: the directory files '{l['name']['text']}' under the last name '{l['name']['last'].title()}', but NPPES lists {n['first'].title()} {n['last'].title()}. A member searching by last name will not find this clinician."})
+        elif ns == "mismatch":
             flags[lid].append({"code": "NAME_MISMATCH", "sev": 3,
                                "why": f"Directory name '{l['name']['text']}' does not match NPPES '{n['first'].title()} {n['last'].title()}'."})
         elif ns == "partial":
