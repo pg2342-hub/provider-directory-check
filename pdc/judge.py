@@ -3,7 +3,7 @@
 One cached system prompt; each request carries a single listing and its NPPES record.
 The model that judges the shipped result is never downgraded.
 """
-import json, os, time
+import json, os, re, time
 
 MODEL = os.environ.get("JUDGE_MODEL", "claude-opus-5-5")
 
@@ -16,6 +16,8 @@ Decide whether the directory is likely WRONG on that field, or whether the two s
 - name: nicknames, middle names used as first names, hyphenated or married last names are the same person.
 - specialty: compare what the clinician is licensed and registered as (registry taxonomies and the credential after the name, such as MD, LCSW, LMHC, APRN, PA-C) with the specialty members are shown. Same profession at a different level of detail is the same (a hand surgeon registered under plastic surgery; a urologist registered only as the generic "Specialist" code). A different profession is likely wrong: a licensed mental health counselor shown as a massage therapist, a physician assistant shown as a physician specialty, a psychiatrist shown as a counselor.
 
+Refer to the clinician by name or as "the clinician"; never use he, she, him, her or his, because the records do not say how the person identifies.
+
 Reply with JSON only: {"verdict": "likely_wrong" | "same" | "unclear", "reason": "<one plain sentence a directory analyst can act on>"}"""
 
 
@@ -24,6 +26,7 @@ SCHEMA = {"type": "object", "properties": {
     "reason": {"type": "string"}}, "required": ["verdict", "reason"], "additionalProperties": False}
 
 FAILED = "Model reply could not be read."
+PRONOUN = re.compile(r"\b(he|she|his|her|him|hers|himself|herself)\b", re.I)
 
 
 def _req(cid, field, listing, nppes):
@@ -78,7 +81,7 @@ def run(ambiguous, by_id, nppes, out_path, poll=30):
         reqs.append(_req(cid, field, l, nppes[l["npi"]]))
     if prev:
         redo = {c for c, r in prev["results"].items()
-                if r["reason"] == FAILED or r["reason"].startswith("Batch request")}
+                if r["reason"] == FAILED or r["reason"].startswith("Batch request") or PRONOUN.search(r["reason"])}
         for c in redo:  # the same input must map to the same question ids
             assert c in index and sorted(index[c][0]) == sorted(prev["results"][c]["listing_ids"]), c
         reqs = [r for r in reqs if r["custom_id"] in redo]
