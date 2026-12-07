@@ -9,38 +9,40 @@
  "ambiguous_sent_to_claude": 365,
  "listings": 2933,
  "clinicians": 2034,
- "flagged_listings": 276,
- "high_severity_listings": 55,
+ "flagged_listings": 213,
+ "high_severity_listings": 94,
  "behavioral_listings": 627,
- "behavioral_flagged": 74,
+ "behavioral_flagged": 64,
  "by_code": {
-  "SPECIALTY_UNCLEAR": 80,
-  "NAME_UNCLEAR": 51,
   "DUPLICATE_CONFLICT": 50,
-  "LOCATION_UNCLEAR": 45,
-  "LIKELY_MOVED": 32,
-  "WRONG_SPECIALTY": 14,
+  "LIKELY_MOVED": 45,
+  "WRONG_SPECIALTY": 40,
+  "LOCATION_UNCLEAR": 32,
+  "SPECIALTY_UNCLEAR": 23,
+  "NAME_UNCLEAR": 14,
   "NAME_SWAPPED": 5,
   "NPI_NOT_FOUND": 3,
   "NO_NPI": 2,
-  "NAME_MISMATCH": 1
+  "NAME_MISMATCH": 1,
+  "NAME_DIFFERS": 1
  },
  "registry_unconfirmed_same_state": 998,
  "claude_questions": 292,
  "claude_listings_covered": 365,
  "claude_verdicts": {
-  "name:same": 66,
-  "specialty:likely_wrong": 13,
-  "location:unclear": 32,
-  "specialty:same": 46,
-  "location:likely_wrong": 24,
-  "specialty:unclear": 72,
-  "name:unclear": 39
+  "name:same": 94,
+  "specialty:likely_wrong": 38,
+  "location:likely_wrong": 35,
+  "specialty:same": 73,
+  "location:unclear": 21,
+  "specialty:unclear": 20,
+  "name:unclear": 10,
+  "name:likely_wrong": 1
  },
  "claude_usage": {
-  "input": 249824,
-  "cache_read": 0,
-  "cache_write": 0,
-  "output": 47707
+  "input": 296375,
+  "cache_read": 98020,
+  "cache_write": 754,
+  "output": 86390
  }
 }

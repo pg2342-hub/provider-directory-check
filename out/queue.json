@@ -1,5 +1,29 @@
 [
  {
+  "listing_id": "9868d714d303ca0dfbb76bc7d8ef453d41feb50358266bfa7c09d97ab340a43f@a53d4c2f33f332684db540a180ab185e84be3da7c59049cd3074accdcf4f2534",
+  "npi": "1912320656",
+  "name": "Yurko, Adrianna LMHC",
+  "specialty": "Massage Therapist",
+  "behavioral": true,
+  "address": "2727 W Dr Martin Luther King Jr, Blvd Ste 640, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "NAME_UNCLEAR",
+    "sev": 1,
+    "why": "The first name and the counselor licensure match, but the directory's last name Yurko differs from the registry's Peguero and the registry lists no other last name, so call the office to confirm whether this is a married or changed name before treating it as the same clinician; separately, the Massage Therapist specialty does not fit this LMHC's counselor registration.",
+    "by": "claude"
+   },
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The clinician is credentialed as an LMHC and registered in NPPES as a mental health and addiction counselor, but the directory shows her as a Massage Therapist (225700000X), so the specialty should be corrected to mental health counselor.",
+    "by": "claude"
+   }
+  ],
+  "priority": 40
+ },
+ {
   "listing_id": "e6d39d762f1e24d419038b73909181117f314aa191a21a8fa225437579ec9fa5@5be189ec30b654d12bafbf24426180e957f3640f86cfe641b85e138b49dcff8f",
   "npi": "1851909212",
   "name": "Stefanny, Molina Mesa PMHNP",
@@ -104,6 +128,96 @@
   "priority": 39
  },
  {
+  "listing_id": "ea7195797f91383e464523d7755820774cf073f8622f75d511f57a98d0bd9288@61b6bac125ea604cfbaa95aeba5e842ddea1c1ff714a834c240b34fb4eab4753",
+  "npi": "1336243799",
+  "name": "Armstrong, Lisa K LCSW",
+  "specialty": "Mental Health Counselor",
+  "behavioral": true,
+  "address": "7402 N 56th St, Ste 801, Tampa FL 33617",
+  "phone": "8133742237",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The clinician is credentialed as an LCSW and registered only as a Clinical Social Worker (1041C0700X), but the directory shows her as a Mental Health Counselor (101YM0800X), which is a separate license type, so the specialty should be corrected to Clinical Social Worker.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "1e192813c039fe5238325f035f347734f029985c66fec6ccbff2b65db2c368d5@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1093727943",
+  "name": "Fishkind, Avrim MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The registry was updated in March 2024 and lists this psychiatrist only at Houston, TX and West Hollywood, CA, with no Florida location, so the Tampa listing is likely wrong; call the toll-free number to confirm whether he still sees members in Florida, for example by telehealth, before removing or correcting it.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "f6fd100412cfc6072316e66117a5f512f467c0089f4869bca7b47901dd63cebc@d661de885b1f57d1f1bb18ed167c7c32d9ed04ec78669925936509fd33172a56",
+  "npi": "1568605582",
+  "name": "Restrepo, Karyn F LCSW",
+  "specialty": "Mental Health Counselor",
+  "behavioral": true,
+  "address": "3314 Henderson Blvd, Ste 100N, Tampa FL 33609",
+  "phone": "8138572243",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The clinician is licensed as a clinical social worker, shown by the LCSW credential and the registry taxonomy 1041C0700X, but the directory lists her as a Mental Health Counselor (101YM0800X), which is a separate license type, so the specialty should be updated to Clinical Social Worker.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "c28e4688a35f34f31f82b09c8b651048f6b4dc59c3e660c55839d316a7080982@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1396234969",
+  "name": "Chirimunj, Krishan MD",
+  "specialty": "Child & Adolescent Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPI registry was updated in December 2025 and lists this child psychiatrist only at practice locations in Connecticut, Virginia and Pennsylvania, with none in Florida, so the Tampa listing is likely outdated; confirm with the provider before removing or correcting the location, since the toll-free number may point to a telehealth group.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "83c87b0fd322555e26851ef9b4c602682e635fc089820cf52928a0b0279098f4@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1396234969",
+  "name": "Chirimunj, Krishan MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPI registry was updated in December 2025 and lists this child psychiatrist only at practice locations in Connecticut, Virginia and Pennsylvania, with none in Florida, so the Tampa listing is likely outdated; confirm with the provider before removing or correcting the location, since the toll-free number may point to a telehealth group.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
   "listing_id": "1f6ff82be78dbdece6ef109a90667029bb75a59ee4b7f2eff819cb347acf40b5@0c00b6415540414c46e2b49b520ff5e0453386633bb695a6cc6f7de3c9f60685",
   "npi": "1417393778",
   "name": "Smith, Tracy LMHC",
@@ -134,6 +248,168 @@
     "code": "WRONG_SPECIALTY",
     "sev": 3,
     "why": "The registry and the NP credential show a psychiatric/mental health nurse practitioner, but the directory shows her as a Mental Health Counselor, a different profession, so update the specialty to Nurse Practitioner, Psych/Mental Health (363LP0808X).",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "01dfc72288e5dfb0a07c0b72b84ae13619645bddf877b40f608ba63f4a739e6b@5f308a3f70c2020a1cc9740c495f55b46eddee3154ae9b46065ae241cdd0188e",
+  "npi": "1538674106",
+  "name": "Gordon, Brittany LMHC",
+  "specialty": "Mental Health Counselor",
+  "behavioral": true,
+  "address": "4520 Oak Fair Blvd, Tampa FL 33610",
+  "phone": "4078753700",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPPES record was updated in June 2024 and lists only a Houston, TX practice location, so the clinician has likely moved and the Tampa, FL listing should be verified and probably removed or updated.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "f1737dd56710a7edf4c13331b9e36e16dd86001271ff671ada0a2ffbec1d9689@f712f57d25d7dd414f2e2dfb910afce4dbb308dab945f25f70f49cca8a036d2c",
+  "npi": "1184339426",
+  "name": "Onyiuke, Margreth MSN",
+  "specialty": "Psychiatric/Mental Health Nurse Practitioner",
+  "behavioral": true,
+  "address": "4014 Gunn Hwy, Ste 160, Tampa FL 33618",
+  "phone": "7814871107",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPI registry was updated in March 2025 and lists only an Austin, TX practice location for this nurse practitioner, so she has likely moved and the Tampa, FL listing should be verified and removed or updated.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "3c66d40addd5ba9215b2eade55323038a0e047593c8b8444a28dd40543eae929@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
+  "npi": "1295005833",
+  "name": "Flass, Rhiannon DPT",
+  "specialty": "Pediatric Physical Therapist",
+  "behavioral": true,
+  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
+  "phone": "8138218026",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The registry record, updated in April 2022, lists this physical therapist's only practice location in Worcester, MA, so she has likely left the Tampa, FL office; confirm with the office and remove or update the listing.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "a0f3848c7a7107eee51553a040da06cd94e680f6e2a312b4ad81416a6363f9bf@fac7ef5eb42d95ddcc826d95c00cbbaa719ca34b1bdca86cd2d85eb71623d088",
+  "npi": "1063629947",
+  "name": "Roath, Vonda LMHC",
+  "specialty": "Massage Therapist",
+  "behavioral": true,
+  "address": "3107 N 50th St, Ste A, Tampa FL 33619",
+  "phone": "8132722244",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "Vonda Roath is a licensed mental health professional (LMHC credential in the listing, registered in NPPES as a Clinical Social Worker), but the directory shows her as a Massage Therapist, which is a different profession, so the specialty should be corrected to a behavioral health counseling specialty.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "246da49db0aa3a5a8de68e28ba4eee70ed1fd0f7c9c9667c8faf502b0a0b6e73@ee5ca414f8d1ed723a49aafcb57c0b080f02a7d5c167ba6699b5c866961f9386",
+  "npi": "1093924649",
+  "name": "Olsen, Billie M LCSW",
+  "specialty": "Mental Health Counselor",
+  "behavioral": true,
+  "address": "7823 N Dale Mabry Hwy, Ste 104, Tampa FL 33614",
+  "phone": "8139573244",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The clinician's credential is LCSW and the registry lists only Clinical Social Worker (1041C0700X), so the listing's Mental Health Counselor specialty (101YM0800X) is a different license type and should be changed to Clinical Social Worker.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "917ad74d7545e448bbba0655a79362e90f1e7e2af84aec7973f97fe545756e05@378e78dbff97bb8e4569580ed7ae2d856c9be60033e7c2701be685fdddd58401",
+  "npi": "1326115015",
+  "name": "Blount, M Leslie LCSW",
+  "specialty": "Mental Health Counselor",
+  "behavioral": true,
+  "address": "14505 Bruce B Downs Blvd, Tampa FL 33613",
+  "phone": "8134161454",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The clinician is credentialed as an LCSW and registered in NPPES only as a Social Worker (104100000X), but the directory lists them as a Mental Health Counselor (101YM0800X), which is a separately licensed profession, so the specialty should be corrected to Social Worker/Clinical Social Worker.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "6d885370a78551bbe50d3db8309673f975bb454cebaf5fd4191438afd7e84b6c@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1710509302",
+  "name": "Patel, Harsh P MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPI registry, updated 2026-07-15, lists this psychiatrist only at practices in NJ, PA and VA and none in Florida, so the Tampa, FL listing is likely outdated; confirm with the provider and remove or correct the address.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "ab2bcf5d0551ef1d282089d3742eb4b2ceb7102b1dd99bcb533e8acd941c6fee@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1205953858",
+  "name": "Ralph, Pamela MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPI registry record was updated recently (2026-06-11) and lists practice locations only in Pennsylvania and Virginia, with none in Florida, so the Tampa, FL listing is likely outdated; confirm with the provider before updating or removing it.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "f06278c151f9d049d3b33be1092c145fbc84cd6f96dc3b29e3d9bc8a119a4599@7563f52f80bd7fe3d3abb1d9015ca9f10f1b1bfd8016a0e007c6d6540654de6f",
+  "npi": "1952717720",
+  "name": "Williams, Julie PsyD",
+  "specialty": "Mental Health Counselor",
+  "behavioral": true,
+  "address": "13902 N Dale Mabry Hwy, Ste 240, Tampa FL 33618",
+  "phone": "8134219940",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The directory lists her as a Mental Health Counselor, but her PsyD credential and her registry taxonomy (Clinical Psychologist, 103TC0700X) show she is a psychologist, which is a different profession, so the specialty should be corrected to Clinical Psychologist.",
     "by": "claude"
    }
   ],
@@ -248,6 +524,42 @@
   "priority": 39
  },
  {
+  "listing_id": "773949052a8ef4cab93dfa6df7a89e3177f1166217187ab6700b99b3687043a8@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
+  "npi": "1477133312",
+  "name": "Solanki, Mitali MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "3503 E Frontage Rd, Tampa FL 33607",
+  "phone": "8667621743",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPI registry was updated in March 2026 and lists this psychiatrist only at practices in Tennessee, Pennsylvania and Virginia, with nothing in Florida, so the Tampa listing is likely wrong; the toll-free directory number may point to a telehealth arrangement, so confirm with that group before removing the listing.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
+  "listing_id": "33083e1a8b9e12319e7cb0bee6d81f87aede4ae299b0be1dc097c825580ef493@2452182e093162695aac4368f2b7e084e59360a6ae7d5bf7022b81733322d6e9",
+  "npi": "1669768610",
+  "name": "Wilson, Amanda A MD",
+  "specialty": "Psychiatry Physician",
+  "behavioral": true,
+  "address": "1 Tampa General Cir, Tampa FL 33606",
+  "phone": "8138218038",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists this MD only under Internal Medicine and Hospice and Palliative Medicine, with no psychiatry taxonomy, so showing her to members as a Psychiatry Physician is likely wrong and the specialty should be confirmed with the office and corrected.",
+    "by": "claude"
+   }
+  ],
+  "priority": 39
+ },
+ {
   "listing_id": "c1a7a049fd041fd6dfe4a4c8284855a057d78b121ef4bf6a5a47b65164da6cdb@0c00b6415540414c46e2b49b520ff5e0453386633bb695a6cc6f7de3c9f60685",
   "npi": "1427215466",
   "name": "Holmes, William B LMHC",
@@ -319,7 +631,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only New Haven, CT practice locations for this clinician, but the record was last updated in July 2021 and may be stale, so call the Tampa office to confirm whether Jaime Kramer still practices there; separately, note that the listing shows a physician specialty (Gynecologic Oncology) for a clinician registered as a Physician Assistant.",
     "by": "claude"
    }
   ],
@@ -343,7 +655,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only New Haven, CT practice locations for this clinician, but the record was last updated in July 2021 and may be stale, so call the Tampa office to confirm whether Jaime Kramer still practices there; separately, note that the listing shows a physician specialty (Gynecologic Oncology) for a clinician registered as a Physician Assistant.",
     "by": "claude"
    }
   ],
@@ -453,6 +765,42 @@
   "priority": 34
  },
  {
+  "listing_id": "111752825d08ff6627e69e41dea401c2c2a5f30729bbd50a80f1f03fd6b7e9de@d4c27e3d1dc088c17e05bc34108ed1bb7c38a5cd9a2e728108aab2027a3519ea",
+  "npi": "1811402068",
+  "name": "Passman, Liliya M NMW",
+  "specialty": "Nurse Practitioner",
+  "behavioral": false,
+  "address": "10740 Palm River Rd, Tampa FL 33619",
+  "phone": "8138218019",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists this clinician only as an Advanced Practice Midwife and Midwife, and the credential is NMW (nurse midwife), so the Nurse Practitioner specialty in the directory is likely wrong. Update it to Advanced Practice Midwife (367A00000X) after confirming with the practice.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "c4cf48f71714bccda789d4582ffe248e65109e33d7a32b0c48803eaaf6d94119@237bfcce750dc3b63e285c9efd3f7dc291f07a4d0c55ceb83b88bc75259c13a3",
+  "npi": "1083118228",
+  "name": "Rua, Juan P MD",
+  "specialty": "Surgery Physician",
+  "behavioral": false,
+  "address": "2501 W Kennedy Blvd, Tampa FL 33609",
+  "phone": "8138441385",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The registry record, updated August 2023, lists Dr. Rua's only practice location in Plainsboro, NJ, so he has likely moved and the Tampa, FL listing should be verified and removed or corrected.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
   "listing_id": "c6ef0554fac215e4fc2da66b33e754e9a47c8bb10a0963aa19da6b571ebb86a6@83a20307337d94d393b0c333032875e91fe35fa400e5430e882b826a8e0dd8d0",
   "npi": "1578672135",
   "name": "Jarstad, John S MD",
@@ -489,6 +837,24 @@
   "priority": 34
  },
  {
+  "listing_id": "27789bcb0b96554b57c3b01667981fadbdebf62e26ab44f210eb7092c89c26d5@d89de27e0562b778ffd25ba2852dc6e3bb85dce4b3e28cd9cef2df5480a98ad9",
+  "npi": "1174582464",
+  "name": "Lefler, James E MD",
+  "specialty": "Vascular Neurology Physician",
+  "behavioral": false,
+  "address": "3100 E Fletcher Ave, Tampa FL 33613",
+  "phone": "8136157008",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The directory lists Dr. Lefler as a Vascular Neurology physician (2084V0102X), but the registry shows only Diagnostic Radiology and Vascular & Interventional Radiology. That is a different specialty, not the same specialty at a different level of detail, so the listing should be corrected to radiology.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
   "listing_id": "8af3bc7f14a141bc4282f187a2f0d4b8b98ba4886b2d309401dc3df95019cdc9@54969dec07a9420f47f1f77d0fa212a4f279e902fcd4417bc266276c0facc1eb",
   "npi": "1992937544",
   "name": "Priyank, Kumar MD",
@@ -501,6 +867,24 @@
     "code": "LIKELY_MOVED",
     "sev": 3,
     "why": "The NPI registry was updated recently (2026-05-18) and lists Dr. Kumar Priyank's only practice location in Danville, PA, so the Tampa, FL listing is likely outdated; confirm with the Tampa office and remove or update the listing.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "641a4351f96ea088aa8b1d78b39ba70f7afb3d284ad428965d5bf632d36423c4@232345da04012d27aa9d80884388e2cd47a72d2b16df36c954a446dcd11df678",
+  "npi": "1710643325",
+  "name": "Cauwenberghs, Emma E APRN",
+  "specialty": "Acute Care Clinical Nurse Specialist",
+  "behavioral": false,
+  "address": "4301 N Habana Ave, Tampa FL 33607",
+  "phone": "8138795010",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists this APRN only as an Acute Care and Gerontology Nurse Practitioner, not a Clinical Nurse Specialist, which is a separate APRN role, so the listing's specialty should be corrected to Nurse Practitioner, Acute Care (363LA2100X).",
     "by": "claude"
    }
   ],
@@ -543,6 +927,24 @@
   "priority": 34
  },
  {
+  "listing_id": "724c24b59371b63b61e85f3bb2aca6e4eb4453e9196276460afb1c8f4918b94e@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
+  "npi": "1790472165",
+  "name": "Maria Buoni, Tina SLP",
+  "specialty": "Early Intervention Provider Agency",
+  "behavioral": false,
+  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
+  "phone": "8138218026",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists this clinician only as a Speech-Language Pathologist (235Z00000X), which matches the SLP credential, but the directory shows an organizational 'Early Intervention Provider Agency' code (252Y00000X), so the specialty should be corrected to Speech-Language Pathologist.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
   "listing_id": "5c8449c5ae94cf85d7a486ebc62e50fc4626b0f72ae7e0f192e58cb4bc7b77c8@ee4c6abcd92accfbf426810b68c7eda14095e9d2d852f691e344370d075340b1",
   "npi": "1477715118",
   "name": "Miller, Nessa E MD",
@@ -573,6 +975,24 @@
     "code": "LIKELY_MOVED",
     "sev": 3,
     "why": "The NPI registry was updated on 2025-10-28 and lists Dr. Tuli's only practice location in San Antonio, TX, not Tampa, FL, so he has likely moved and the Tampa listing should be verified and removed or updated.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "48895a5e257f4b050d0baf03c5b453f93a879aa86f61886c245823e50568b970@f204a56d388f3f6bb05dfe1c7f340ba226ecfeeae8593ca63426a5752bccd3f1",
+  "npi": "1780047654",
+  "name": "Anon-Vila, Anabel MD",
+  "specialty": "Student in an Organized Health Care Training Program",
+  "behavioral": false,
+  "address": "16702 N Dale Mabry Hwy, Tampa FL 33618",
+  "phone": "3527991451",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The directory lists this MD as a student in a training program, but her registry record (updated October 2025) shows her as a Physical Medicine & Rehabilitation physician at this same Dale Mabry address, so the listing appears to reflect an outdated training status and should be updated to PM&R.",
     "by": "claude"
    }
   ],
@@ -687,6 +1107,42 @@
   "priority": 34
  },
  {
+  "listing_id": "0e7fe12258e506ccb57f21325c0b9aabfba0191a0f4b10b103a6089a44de0946@ff9896354c24a974c4e8ef24789c11f4bd07a68847ccb77f11cd7e7afcf7fa91",
+  "npi": "1821626607",
+  "name": "Pink, Brian MD",
+  "specialty": "Vascular Surgery Physician",
+  "behavioral": false,
+  "address": "2815 W Virginia Ave, Tampa FL 33607",
+  "phone": "8135442589",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists Dr. Pink only as Family Medicine. Vascular surgery is a separate surgical specialty, not a more detailed version of family medicine, so the Vascular Surgery listing is likely wrong and should be confirmed with the office and corrected.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "0edd1d8ceaa66a0b9a80e2d0d1247b95c3e3756bc2a59cba16cab9ce709f5481@741ef7aae59dc0a3befcef81f349c689bb8880ddd4b4528f3ea610a0eafea633",
+  "npi": "1699889204",
+  "name": "Victores, Rebeca ST",
+  "specialty": "Early Intervention Provider Agency",
+  "behavioral": false,
+  "address": "2215 E Henry Ave, Tampa FL 33610",
+  "phone": "8132391179",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists this clinician as a Speech-Language Pathologist (consistent with the ST credential), but the directory shows her under Early Intervention Provider Agency, which is an organization type rather than her profession, so the specialty should be updated to Speech-Language Pathologist (235Z00000X).",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
   "listing_id": "e031c7dfa8cca17442f472ae9134485bf309679b1640d78d85d89cc85c02bfa1@e8eb4ee984b166c3170fe693b895ef55b382a9ad8cc211d50861960aae2435ab",
   "npi": "1013394956",
   "name": "Stefi, Erinda DO",
@@ -699,6 +1155,24 @@
     "code": "LIKELY_MOVED",
     "sev": 3,
     "why": "The NPI registry, updated recently on 2026-08-03, lists Dr. Stefi's only practice location at 3800 Reservoir Rd NW in Washington, DC, so she has likely moved and the Tampa, FL listing should be verified and removed or updated.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "2239b1fb3f38de9dd7ee560fc871a6a0d6311c71133ab584938f2a0e6080691e@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
+  "npi": "1952867673",
+  "name": "Jozwiak, Stacie OT",
+  "specialty": "Early Intervention Provider Agency",
+  "behavioral": false,
+  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
+  "phone": "8139740602",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists this individual only as an Occupational Therapist (225X00000X), matching the OT credential, but the directory shows her under the organizational code 'Early Intervention Provider Agency' (252Y00000X). The specialty should be updated to Occupational Therapist.",
     "by": "claude"
    }
   ],
@@ -741,6 +1215,24 @@
   "priority": 34
  },
  {
+  "listing_id": "43ef80f007fbcf13e931bb684d7f52ceb9480e8da2537af7064475876c1a6135@21c43a6aa85cd72073be0e6817ff9fe39dc073f93376bce81c1fe1beea2eaa53",
+  "npi": "1427932557",
+  "name": "Valentine, Marcell MD",
+  "specialty": "Orthopedic Surgery Physician",
+  "behavioral": false,
+  "address": "2727 W Dr Martin Luther King, Jr Blvd, Tampa FL 33607",
+  "phone": "8135346269",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry, updated September 2025, lists Marcell Valentine only as an Adult Health Nurse Practitioner, but the directory shows an MD orthopedic surgery physician, which is a different profession. Verify the clinician's credential and correct the specialty and the MD suffix.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
   "listing_id": "2bf0739cfff0fbee1a07aa40ee3797507515d3560135883bb74d549c7f6dd5a9@26039df05740a19bf013c61587897ca8fe20537e1dd92dbab4c438366290d547",
   "npi": "1275957755",
   "name": "Khattab, Mohamed MD",
@@ -777,6 +1269,60 @@
   "priority": 34
  },
  {
+  "listing_id": "900ccc497bf59aedd4454d5bba3387b98216c1776370e8f677a3dc6718d2d9f5@c23e28a0f98d339e05a1a14a2999d775257e7eb65526d158af550ef1344b760f",
+  "npi": "1730788266",
+  "name": "Jacob, Aarcha M NP",
+  "specialty": "Family Nurse Practitioner",
+  "behavioral": false,
+  "address": "15303 Amberly Dr, Ste A, Tampa FL 33647",
+  "phone": "8137519727",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists Aarcha Jacob as an Allergy & Immunology physician (207KA0200X) practicing in Bradenton and Sarasota, while the directory shows her as a Family Nurse Practitioner with an NP credential, which is a different profession. Verify her credential and specialty with the practice and correct the listing.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "c7cb5d378bcaf0f2a73f835e0bc52c9ba5a7f19f7f2d85d5028dd17628757c1d@628ea2c8429eb27e656b735e6ca4c415e333608efe83a155fd74f2c0af39f0f0",
+  "npi": "1679886543",
+  "name": "Mikkelson, Natalie M SLP",
+  "specialty": "Early Intervention Provider Agency",
+  "behavioral": false,
+  "address": "4202 E Fowler Ave, Tampa FL 33620",
+  "phone": "8139742011",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists Natalie Mikkelson as an individual Speech-Language Pathologist (235Z00000X), which matches the SLP credential in her name, but the directory shows her under the organizational code Early Intervention Provider Agency (252Y00000X); update her specialty to Speech-Language Pathologist.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "4aad74dcc23e455d3ba0e5c4b5a870d0b776b4f8e853e424085f45e387f0a466@1225d90c15f69cc601e27db2604286aa1ae66a564238aa3a7a0ad4c6cefdf004",
+  "npi": "1710643325",
+  "name": "Cauwenberghs, Emma E APRN",
+  "specialty": "Adult Health Clinical Nurse Specialist",
+  "behavioral": false,
+  "address": "3101 W Dr Martin Luther King Jr, Blvd Ste 225, Tampa FL 33607",
+  "phone": "8138704064",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists this APRN only as a Nurse Practitioner (Acute Care and Gerontology), but the directory shows her as an Adult Health Clinical Nurse Specialist, which is a separate APRN role. Update the listed specialty to the matching Nurse Practitioner taxonomy, or confirm with the office whether she also holds a CNS certification.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
   "listing_id": "ac8e39cca9a2e23c65eb18bc42d79caab79b188e10b5fe225b6a305c41a464e3@23c6740a27b73af7177c976c0f77f139afa716f5abd969de55bd2567d8bb4dc2",
   "npi": "1972862191",
   "name": "Beckford, Janale C DPM",
@@ -789,6 +1335,24 @@
     "code": "WRONG_SPECIALTY",
     "sev": 3,
     "why": "The registry and the DPM credential show a podiatrist (foot and ankle surgery), but the directory lists an Undersea and Hyperbaric Medicine physician specialty, which belongs to a different profession, so the specialty should be corrected to podiatry.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "da48f7218d709b746125c2a647f5ad82796af6583781271164bd74381b19d2c3@5aa3a51281ac32cbaceba577af784268cd1ce8b5ae8b0aba09bbd30b88fed2bd",
+  "npi": "1881613115",
+  "name": "Liu, Shih S MD",
+  "specialty": "Urology Physician",
+  "behavioral": false,
+  "address": "5802 N 30th St, Tampa FL 33610",
+  "phone": "8132365200",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists Dr. Liu only as a Neurological Surgery physician, which is a separate specialty from the Urology shown to members rather than a more detailed version of it, so the office should be asked to confirm the correct specialty and the listing updated.",
     "by": "claude"
    }
   ],
@@ -903,6 +1467,96 @@
   "priority": 34
  },
  {
+  "listing_id": "e833636da8a738bb55b88d499be829f247d1dbe71cbaaf1805399e732d2f0b3c@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
+  "npi": "1669525457",
+  "name": "Amerson, Erica M CCC SLP",
+  "specialty": "Early Intervention Provider Agency",
+  "behavioral": false,
+  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
+  "phone": "8138218026",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry and the CCC-SLP credential show an individual speech-language pathologist (235Z00000X), but the directory lists her under the organizational code Early Intervention Provider Agency (252Y00000X), so the specialty should be corrected to Speech-Language Pathologist.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "08d029d2e739cf62a85a2d9d35cc5d56f3fdcf3c1b9a96c51370265be72cc531@9b41b7e6fefcbb7ccae12634e9431ee766585afa7db82e9c70901b414bb05137",
+  "npi": "1417444852",
+  "name": "Wilson, Axel MD",
+  "specialty": "Neurology Physician",
+  "behavioral": false,
+  "address": "2 Tampa General Cir, Tampa FL 33606",
+  "phone": "8138218038",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists Dr. Wilson only as a Neurological Surgery physician, but the directory shows him as a Neurology Physician; these are distinct specialties rather than the same one at a different level of detail, so confirm with the office and correct the listed specialty.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "08d029d2e739cf62a85a2d9d35cc5d56f3fdcf3c1b9a96c51370265be72cc531@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b",
+  "npi": "1417444852",
+  "name": "Wilson, Axel MD",
+  "specialty": "Neurology Physician",
+  "behavioral": false,
+  "address": "1 Tampa General Cir, Tampa FL 33606",
+  "phone": "8138218038",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists Dr. Wilson only as a Neurological Surgery physician, but the directory shows him as a Neurology Physician; these are distinct specialties rather than the same one at a different level of detail, so confirm with the office and correct the listed specialty.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "fca82b77e2967a25e3db8a87b00d7115246ecf434c0fd69a35bcaaec208fe3a6@996ae98de102a926a77e07e64b3306828e958abf08b23ae45f686f96b6f45310",
+  "npi": "1295969475",
+  "name": "Williams, Trina D APRN",
+  "specialty": "Women's Health Clinical Nurse Specialist",
+  "behavioral": false,
+  "address": "4030 W Boy Scout Blvd, Ste 800, Tampa FL 33607",
+  "phone": "8132860033",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists this APRN only as a Women's Health Nurse Practitioner (363LW0102X), but the directory shows her as a Women's Health Clinical Nurse Specialist (364SW0102X), which is a different APRN role, so the specialty should be changed to Nurse Practitioner, Women's Health.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "d1e2ae6e6524ae53cbeea3bf56f902fb87cd90889aa7cf8781ccee15df4c249d@d641175beb944753abbfff144e61ea55d1188b4a83055a449a8826713fdcedd6",
+  "npi": "1780189845",
+  "name": "Bricoune, Ornella MD",
+  "specialty": "Neurology Physician",
+  "behavioral": false,
+  "address": "2 Tampa General Cir, Tampa FL 33606",
+  "phone": "8138218038",
+  "flags": [
+   {
+    "code": "WRONG_SPECIALTY",
+    "sev": 3,
+    "why": "The registry lists Dr. Bricoune only as a Neurological Surgery physician, but the directory shows her as Neurology (2084N0400X), which is a separate specialty rather than a narrower or broader version of hers, so the listing should be checked and likely changed to neurosurgery (207T00000X).",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
   "listing_id": "97893b6e9c8a3bf8127fca968f6a0894014779e3ac9dc8d175bd8d37044873e2@5751dbff28e2015b1864b84f51afa9211c858bec589d6fd7115a1dead0d5dd38",
   "npi": "1669359329",
   "name": "Harding, Adelaide M RD",
@@ -915,6 +1569,24 @@
     "code": "LIKELY_MOVED",
     "sev": 3,
     "why": "The NPI registry was updated on 2025-08-16 and lists only a Waxhaw, NC practice location, not the Tampa, FL listing, so this dietitian has likely moved and the Tampa listing should be verified or removed.",
+    "by": "claude"
+   }
+  ],
+  "priority": 34
+ },
+ {
+  "listing_id": "99a6a2c50a624e944e29d29d5bcdb34067bb0347525d5072d271fada0538b262@e3709c20719c4a89ce5b343dc9ab848e3e8029c268764308c48db923d2b22765",
+  "npi": "1366837460",
+  "name": "Bhat,Deepa MD",
+  "specialty": "Plastic Surgery Physician",
+  "behavioral": false,
+  "address": "2111 W Swann Ave, Ste 100, Tampa FL 33606",
+  "phone": "8137097511",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPI registry was updated in July 2023 and lists Dr. Bhat's only practice location in Chicago, IL, not the Tampa, FL listing, so she has likely moved; verify with the Tampa office and remove or update the listing.",
     "by": "claude"
    }
   ],
@@ -993,6 +1665,42 @@
   "priority": 34
  },
  {
+  "listing_id": "b9d70595a80359007344bd12bab1243d801cd8854667967cc6e2e5ad888a8be0@1e28aecb21837e8ebe91cde4b3632542220e24e468eb0278537a1566f73364cc",
+  "npi": "1841639101",
+  "name": "Wakeman, Steven M MD",
+  "specialty": "Neurological Surgery Physician",
+  "behavioral": false,
+  "address": "3101 W Dr Martin Luther King Jr, Blvd Ste 125, Tampa FL 33607",
+  "phone": "8135548690",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The registry was updated in March 2023 and lists only Indiana and Virginia practice locations (training-program sites), with none in Florida, so the Tampa listing is likely outdated; call the Tampa office to confirm whether Dr. Wakeman practices there before keeping it.",
+    "by": "claude"
+   }
+  ],
+  "priority": 31
+ },
+ {
+  "listing_id": "30d2df5c42f9e02b2e8b05e4dee2bfb23fe863610b7d0f8b3d667bd24ea211fa@0eff8dcfe4a03ea69d1d006a5387bac73b427e1d598826b33132118329020bca",
+  "npi": "1366837460",
+  "name": "Bhat,Deepa MD",
+  "specialty": "Plastic Surgery Physician",
+  "behavioral": false,
+  "address": "3741 W Neptune St, Tampa FL 33629",
+  "phone": "8133317256",
+  "flags": [
+   {
+    "code": "LIKELY_MOVED",
+    "sev": 3,
+    "why": "The NPI registry was updated in July 2023 and lists Dr. Bhat's only practice location in Chicago, IL, not the Tampa, FL listing, so she has likely moved; verify with the Tampa office and remove or update the listing.",
+    "by": "claude"
+   }
+  ],
+  "priority": 31
+ },
+ {
   "listing_id": "15a12bee06edf5d4134e384f6890e4e82f55af6fda0e24800963d6d66060d043@b66c83399ab9c0b1c52df4d6497aa7334ec9e3dd6013782ded7cba7aeabd11d2",
   "npi": null,
   "name": "Qazi, Baseeruddin DO",
@@ -1027,52 +1735,22 @@
   "priority": 24
  },
  {
-  "listing_id": "bbe138bf7208906afe53a1e6ddda9c8817d965168b2d6cd4fa079db21b50195e@dc915add867097a25df17e525b74c76e36170bf6fc567935dd06ee2714c8ad9f",
-  "npi": "1700895463",
-  "name": "Seidl Denick, Kristen M LCSW",
-  "specialty": "Clinical Social Worker",
-  "behavioral": true,
-  "address": "17407 Bridge Hill Ct, Ste A, Tampa FL 33647",
-  "phone": "8139711800",
+  "listing_id": "ac7a95fb1819a0fa370fb6183525317a8b1334f7b26ef77a687298b1f45194a4@6e4fad79bd00809437ce8adeb93a9133956e54e88f9a7d912fb1455bc75d5958",
+  "npi": "1841632544",
+  "name": "Tomam, Jullia MD",
+  "specialty": "Otolaryngology",
+  "behavioral": false,
+  "address": "2 Tampa General Cir, Fl 2, Tampa FL 33606",
+  "phone": "8138218035",
   "flags": [
    {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   },
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "code": "NAME_DIFFERS",
+    "sev": 2,
+    "why": "The specialty and address match the registry, so this is the same clinician, but the directory misspells her name as \"Jullia Tomam\" instead of \"Julia Toman\" and the listing should be corrected.",
     "by": "claude"
    }
   ],
-  "priority": 20
- },
- {
-  "listing_id": "9868d714d303ca0dfbb76bc7d8ef453d41feb50358266bfa7c09d97ab340a43f@a53d4c2f33f332684db540a180ab185e84be3da7c59049cd3074accdcf4f2534",
-  "npi": "1912320656",
-  "name": "Yurko, Adrianna LMHC",
-  "specialty": "Massage Therapist",
-  "behavioral": true,
-  "address": "2727 W Dr Martin Luther King Jr, Blvd Ste 640, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   },
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 20
+  "priority": 24
  },
  {
   "listing_id": "74a8493c51c1388238a40f80a6fa6a8a25893ccf33818aba4af0fc3c8ef0a394@5751dbff28e2015b1864b84f51afa9211c858bec589d6fd7115a1dead0d5dd38",
@@ -1224,43 +1902,25 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory's Clinical Social Worker specialty matches the LCSW credential on the listing, but the registry, last updated in 2012, lists him only as a Mental Health Counselor, so verify his current license type with the office or the state licensing board.",
     "by": "claude"
    }
   ],
   "priority": 19
  },
  {
-  "listing_id": "20e764fad54c2fb7e5ff7bb76abfb894ed750f771926c9d0ff0ec04f2dbd9972@933d501d22953f6b0216bc7339ce9f781e1574b93f50d5d8be53b17e9cc6b2a2",
-  "npi": "1205412806",
-  "name": "Jhenell Forrest, Kyra-Anne MD",
-  "specialty": "Psychiatry Physician",
+  "listing_id": "bbe138bf7208906afe53a1e6ddda9c8817d965168b2d6cd4fa079db21b50195e@dc915add867097a25df17e525b74c76e36170bf6fc567935dd06ee2714c8ad9f",
+  "npi": "1700895463",
+  "name": "Seidl Denick, Kristen M LCSW",
+  "specialty": "Clinical Social Worker",
   "behavioral": true,
-  "address": "1303 W Kennedy Blvd, Tampa FL 33606",
-  "phone": "8138936330",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "ea7195797f91383e464523d7755820774cf073f8622f75d511f57a98d0bd9288@61b6bac125ea604cfbaa95aeba5e842ddea1c1ff714a834c240b34fb4eab4753",
-  "npi": "1336243799",
-  "name": "Armstrong, Lisa K LCSW",
-  "specialty": "Mental Health Counselor",
-  "behavioral": true,
-  "address": "7402 N 56th St, Ste 801, Tampa FL 33617",
-  "phone": "8133742237",
+  "address": "17407 Bridge Hill Ct, Ste A, Tampa FL 33647",
+  "phone": "8139711800",
   "flags": [
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory shows her as an LCSW clinical social worker, but her registry taxonomy is mental health counselor, a separately licensed profession, so check her Florida license type and correct either the directory specialty or have her update NPPES.",
     "by": "claude"
    }
   ],
@@ -1278,25 +1938,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "1e192813c039fe5238325f035f347734f029985c66fec6ccbff2b65db2c368d5@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1093727943",
-  "name": "Fishkind, Avrim MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory's LMHC credential matches the Counselor specialty, but the NPI registry lists him only as a Clinical Social Worker, so verify with the Florida license lookup or the office which license he holds before changing the specialty.",
     "by": "claude"
    }
   ],
@@ -1314,79 +1956,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "f6fd100412cfc6072316e66117a5f512f467c0089f4869bca7b47901dd63cebc@d661de885b1f57d1f1bb18ed167c7c32d9ed04ec78669925936509fd33172a56",
-  "npi": "1568605582",
-  "name": "Restrepo, Karyn F LCSW",
-  "specialty": "Mental Health Counselor",
-  "behavioral": true,
-  "address": "3314 Henderson Blvd, Ste 100N, Tampa FL 33609",
-  "phone": "8138572243",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "a4cd217d4dcc6b8a633389ae9cada22dc3a1c44eb1096500bcfd50403a0733ce@7e66fa7d86fee41e6e13c4861c78a6e8a76fc29062ce62d72210bc60fc200ca5",
-  "npi": "1053083790",
-  "name": "Senjonovs, Nil PT",
-  "specialty": "Physical Therapist",
-  "behavioral": true,
-  "address": "10311 Cross Creek Blvd, Tampa FL 33647",
-  "phone": "8137125700",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "c28e4688a35f34f31f82b09c8b651048f6b4dc59c3e660c55839d316a7080982@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1396234969",
-  "name": "Chirimunj, Krishan MD",
-  "specialty": "Child & Adolescent Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "83c87b0fd322555e26851ef9b4c602682e635fc089820cf52928a0b0279098f4@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1396234969",
-  "name": "Chirimunj, Krishan MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only an Illinois practice (Eldorado, IL), but the record was last updated in April 2019 and may be stale, so call the Tampa, FL office to confirm whether Dr. Dickinson still practices there.",
     "by": "claude"
    }
   ],
@@ -1404,61 +1974,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "01dfc72288e5dfb0a07c0b72b84ae13619645bddf877b40f608ba63f4a739e6b@5f308a3f70c2020a1cc9740c495f55b46eddee3154ae9b46065ae241cdd0188e",
-  "npi": "1538674106",
-  "name": "Gordon, Brittany LMHC",
-  "specialty": "Mental Health Counselor",
-  "behavioral": true,
-  "address": "4520 Oak Fair Blvd, Tampa FL 33610",
-  "phone": "4078753700",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "d9513afa741d68e4206a300bdb3c3fa5517fea143d8394e3d36c968be54d4f8f@c0ae6233071ad4ebda7936f9dcbab2688551d605c2358a87e385dda53864ddd5",
-  "npi": "1972255917",
-  "name": "Pierre, Saintania Amilcar NP",
-  "specialty": "Psychiatric/Mental Health Nurse Practitioner",
-  "behavioral": true,
-  "address": "12015 Whitmarsh Ln, Tampa FL 33626",
-  "phone": "8136874870",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "f1737dd56710a7edf4c13331b9e36e16dd86001271ff671ada0a2ffbec1d9689@f712f57d25d7dd414f2e2dfb910afce4dbb308dab945f25f70f49cca8a036d2c",
-  "npi": "1184339426",
-  "name": "Onyiuke, Margreth MSN",
-  "specialty": "Psychiatric/Mental Health Nurse Practitioner",
-  "behavioral": true,
-  "address": "4014 Gunn Hwy, Ste 160, Tampa FL 33618",
-  "phone": "7814871107",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory's LCSW credential matches the Clinical Social Worker specialty shown, but the registry lists her only as a Clinical Psychologist, a different profession. Verify her license type with the Florida licensing board or the office before changing the listing.",
     "by": "claude"
    }
   ],
@@ -1483,24 +1999,6 @@
   "priority": 19
  },
  {
-  "listing_id": "3c66d40addd5ba9215b2eade55323038a0e047593c8b8444a28dd40543eae929@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
-  "npi": "1295005833",
-  "name": "Flass, Rhiannon DPT",
-  "specialty": "Pediatric Physical Therapist",
-  "behavioral": true,
-  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
-  "phone": "8138218026",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
   "listing_id": "bc2d593e39e6e02d83a300ffffbf38dfcc505a92d9b729a69de6ee2056ffd5eb@21918fb475417cd581202abd0c1f6a84d60bb8b98711f7cda19fd2da76b04056",
   "npi": "1407306780",
   "name": "Habte, Edn LCSW",
@@ -1512,25 +2010,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "1dbdb5a2b7a14a21dd3a2b28350649edf8465eaa538719a091a7c1c4f18e0c62@2412252c8cf150a7ff2979b00db38e4df9b76ba87b1ea97a383c504b059bfab6",
-  "npi": "1720616840",
-  "name": "Elizabeth Walter Daneman, Lauren MD",
-  "specialty": "Child & Adolescent Psychiatry Physician",
-  "behavioral": true,
-  "address": "3515 E Fletcher Ave, Tampa FL 33613",
-  "phone": "8138218032",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory shows an LCSW and Clinical Social Worker, but the NPI registry lists only Mental Health Counselor in a record last updated in 2016, so check the state license to confirm whether this clinician is a licensed clinical social worker or a mental health counselor.",
     "by": "claude"
    }
   ],
@@ -1548,25 +2028,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "2f6f2d79d03d46c0d3c93a1e7d051dcbd22a0c01cbfe2049c1182a32c39a4d9f@3ad728b4f40dce5f5a774fc5f78ee836a0ee6a6ea0b5aa0aab7c91bbd2c544aa",
-  "npi": "1861283277",
-  "name": "Gardena Flores Saldana, Merari LCSW",
-  "specialty": "Clinical Social Worker",
-  "behavioral": true,
-  "address": "205 S Hoover Blvd, Ste 202, Tampa FL 33609",
-  "phone": "8135631155",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name and the counselor licensure match, but the directory's last name Yurko differs from the registry's Peguero and the registry lists no other last name, so call the office to confirm whether this is a married or changed name before treating it as the same clinician; separately, the Massage Therapist specialty does not fit this LMHC's counselor registration.",
     "by": "claude"
    }
   ],
@@ -1584,25 +2046,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "a0f3848c7a7107eee51553a040da06cd94e680f6e2a312b4ad81416a6363f9bf@fac7ef5eb42d95ddcc826d95c00cbbaa719ca34b1bdca86cd2d85eb71623d088",
-  "npi": "1063629947",
-  "name": "Roath, Vonda LMHC",
-  "specialty": "Massage Therapist",
-  "behavioral": true,
-  "address": "3107 N 50th St, Ste A, Tampa FL 33619",
-  "phone": "8132722244",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory shows Mental Health Counselor with an LMHC credential, but the registry lists only Clinical Social Worker, a different license, and the registry record was last updated in 2007 and may be stale, so check the Florida license board or call the office to confirm which license she holds.",
     "by": "claude"
    }
   ],
@@ -1620,7 +2064,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The listing shows Clinical Social Worker, which matches the LCSW credential in the name, but the registry record (last updated 2007) lists only Counseling Psychologist. Check the state license to confirm whether this clinician is a social worker or a psychologist before changing the specialty.",
     "by": "claude"
    }
   ],
@@ -1656,61 +2100,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "246da49db0aa3a5a8de68e28ba4eee70ed1fd0f7c9c9667c8faf502b0a0b6e73@ee5ca414f8d1ed723a49aafcb57c0b080f02a7d5c167ba6699b5c866961f9386",
-  "npi": "1093924649",
-  "name": "Olsen, Billie M LCSW",
-  "specialty": "Mental Health Counselor",
-  "behavioral": true,
-  "address": "7823 N Dale Mabry Hwy, Ste 104, Tampa FL 33614",
-  "phone": "8139573244",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "917ad74d7545e448bbba0655a79362e90f1e7e2af84aec7973f97fe545756e05@378e78dbff97bb8e4569580ed7ae2d856c9be60033e7c2701be685fdddd58401",
-  "npi": "1326115015",
-  "name": "Blount, M Leslie LCSW",
-  "specialty": "Mental Health Counselor",
-  "behavioral": true,
-  "address": "14505 Bruce B Downs Blvd, Tampa FL 33613",
-  "phone": "8134161454",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "b6d696771c7683591d9f06e937018037c0791772e13da02b17832917c6371974@328dbfba8e74f74aa6f046462a9c75dc2e47e96e823d91ab2894fb891a212984",
-  "npi": "1558729939",
-  "name": "Huertas, Erica LMHC",
-  "specialty": "Mental Health Counselor",
-  "behavioral": true,
-  "address": "5835 Memorial Hwy, Ste 19, Tampa FL 33615",
-  "phone": "8135861414",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name, clinical social worker taxonomy, Tampa Dale Mabry Hwy area and phone 833-769-3524 all match, but the registry last name is Jones rather than Kirksey and no other name is on file. This is likely a married-name change, so confirm the clinician's current legal last name with the office and update the listing if needed.",
     "by": "claude"
    }
   ],
@@ -1728,43 +2118,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "ac8a6b16b4d512482fe9a6701bb2364de9c139eaae373747b5ed8f6454e1f1d5@933d501d22953f6b0216bc7339ce9f781e1574b93f50d5d8be53b17e9cc6b2a2",
-  "npi": "1215774732",
-  "name": "Robert Chiappone, Nicholas APRN",
-  "specialty": "Psychiatric/Mental Health Nurse Practitioner",
-  "behavioral": true,
-  "address": "1303 W Kennedy Blvd, Tampa FL 33606",
-  "phone": "8138936330",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "6d885370a78551bbe50d3db8309673f975bb454cebaf5fd4191438afd7e84b6c@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1710509302",
-  "name": "Patel, Harsh P MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists this NPI as Shannon Ghattas, not Shannon Munz, and records no former last name, so a marriage name change cannot be confirmed. The registry also shows a different specialty (Family NP vs. Psychiatric NP) and only a West Palm Beach location, which raises the possibility that the NPI belongs to someone else. Call the Tampa office to confirm the clinician's current legal name and NPI.",
     "by": "claude"
    }
   ],
@@ -1789,24 +2143,6 @@
   "priority": 19
  },
  {
-  "listing_id": "ab2bcf5d0551ef1d282089d3742eb4b2ceb7102b1dd99bcb533e8acd941c6fee@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1205953858",
-  "name": "Ralph, Pamela MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
   "listing_id": "ac56852ab27bc7bae500b0fee09217ec5aceaae3ebd01a69597c2b67e2c7b5e5@6f65fe8a6641ab3701d70d827b80b915eceaa23702734250636ea1d34ec0051a",
   "npi": "1174659726",
   "name": "Potter, Frederick W LMHC",
@@ -1818,25 +2154,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "f06278c151f9d049d3b33be1092c145fbc84cd6f96dc3b29e3d9bc8a119a4599@7563f52f80bd7fe3d3abb1d9015ca9f10f1b1bfd8016a0e007c6d6540654de6f",
-  "npi": "1952717720",
-  "name": "Williams, Julie PsyD",
-  "specialty": "Mental Health Counselor",
-  "behavioral": true,
-  "address": "13902 N Dale Mabry Hwy, Ste 240, Tampa FL 33618",
-  "phone": "8134219940",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory lists him as an LMHC and Mental Health Counselor, but his only registry taxonomy is Clinical Social Worker, a different license. It isn't clear whether he holds both licenses or one source is wrong, so confirm his actual license type with the office or the Florida licensing board before changing the specialty.",
     "by": "claude"
    }
   ],
@@ -1854,7 +2172,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory lists her as an LCSW and Social Worker, but her NPPES record lists only Mental Health Counselor (101YM0800X), which is a different license type, so check the Florida license lookup to confirm whether she holds an LCSW or an LMHC before keeping or changing the specialty.",
     "by": "claude"
    }
   ],
@@ -1872,7 +2190,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory lists her as an LCSW and Social Worker, but her NPPES record lists only Mental Health Counselor (101YM0800X), which is a different license type, so check the Florida license lookup to confirm whether she holds an LCSW or an LMHC before keeping or changing the specialty.",
     "by": "claude"
    }
   ],
@@ -1890,7 +2208,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory lists an LCSW credential and shows Clinical Social Worker, but the registry has him only under the generic Counselor taxonomy, which is a different profession. Since the registry was last updated in 2018, check his Florida license type (LCSW vs. LMHC) to confirm which specialty is correct.",
     "by": "claude"
    }
   ],
@@ -1908,7 +2226,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory's LCSW credential matches its Clinical Social Worker specialty, but the registry lists only a Mental Health Counselor taxonomy, so check the state license to confirm whether she is an LCSW or an LMHC.",
     "by": "claude"
    }
   ],
@@ -1926,7 +2244,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory's LCSW credential matches its Clinical Social Worker specialty, but the registry lists only a Mental Health Counselor taxonomy, so check the state license to confirm whether she is an LCSW or an LMHC.",
     "by": "claude"
    }
   ],
@@ -1944,172 +2262,11 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only a Fairfax, VA practice, but that record was last updated in February 2020 and may be stale, so call the Tampa office at 813-563-1155 to confirm whether Evangelin Browne still practices there.",
     "by": "claude"
    }
   ],
   "priority": 19
- },
- {
-  "listing_id": "a6e42757bca2733b1a0aca766ac6d87816f5e39b1160eef47ae97edd7ff18648@a9b1cfeb049a369db247f31c1b1367b40710eb738251defb5561ab9b8b3baf11",
-  "npi": "1740742493",
-  "name": "Thomas Lahiff, Dylan MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "5802 N 30th St, Tampa FL 33610",
-  "phone": "8138218038",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "a6e42757bca2733b1a0aca766ac6d87816f5e39b1160eef47ae97edd7ff18648@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b",
-  "npi": "1740742493",
-  "name": "Thomas Lahiff, Dylan MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "1 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218038",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "ba7e6d88a157b033701423b38002c4f0560b6cbe409cd9c3f7ce99610b693f2a@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b",
-  "npi": "1831486273",
-  "name": "Nappe, Thomas M DO",
-  "specialty": "Addiction Medicine (Internal Medicine) Physician",
-  "behavioral": true,
-  "address": "1 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138447000",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "773949052a8ef4cab93dfa6df7a89e3177f1166217187ab6700b99b3687043a8@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4",
-  "npi": "1477133312",
-  "name": "Solanki, Mitali MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "3503 E Frontage Rd, Tampa FL 33607",
-  "phone": "8667621743",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "33083e1a8b9e12319e7cb0bee6d81f87aede4ae299b0be1dc097c825580ef493@2452182e093162695aac4368f2b7e084e59360a6ae7d5bf7022b81733322d6e9",
-  "npi": "1669768610",
-  "name": "Wilson, Amanda A MD",
-  "specialty": "Psychiatry Physician",
-  "behavioral": true,
-  "address": "1 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218038",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 19
- },
- {
-  "listing_id": "df99724ab089cb9aeee1b2ba1b7ee493d275f130a71623665cbe8c343719dc2b@3c9ec630ba5aa048d9126b6b0cdb2a049dc5f6c93f78b6ccee763f8bc90ad336",
-  "npi": "1548503691",
-  "name": "Prieto, Isabel C MD",
-  "specialty": "Urogynecology and Reconstructive Pelvic Surgery (Urology)",
-  "behavioral": false,
-  "address": "6919 N Dale Mabry Hwy, Ste 300, Tampa FL 33614",
-  "phone": "8134674265",
-  "flags": [
-   {
-    "code": "DUPLICATE_CONFLICT",
-    "sev": 1,
-    "why": "2 listings for the same clinician at the same address with different phone numbers."
-   },
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 15
- },
- {
-  "listing_id": "724c24b59371b63b61e85f3bb2aca6e4eb4453e9196276460afb1c8f4918b94e@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
-  "npi": "1790472165",
-  "name": "Maria Buoni, Tina SLP",
-  "specialty": "Early Intervention Provider Agency",
-  "behavioral": false,
-  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
-  "phone": "8138218026",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   },
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 15
- },
- {
-  "listing_id": "96ded3f847bbddfad14e38b8ed68f357ae1386d8279e1e374100a02a06a1ca6f@91c095b282dcaee24e9c36b5aa9ccb38701265d44d4863c9ea783ec73e911ef1",
-  "npi": "1932593381",
-  "name": "Bradshaw, Anthony MD",
-  "specialty": "Neurology Physician",
-  "behavioral": false,
-  "address": "13330 Usf Laurel Dr, Fl 3, Tampa FL 33612",
-  "phone": "8138218017",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "The registry's only practice location is in Houston, TX, but that record was last updated in 2015 and still lists him as a trainee, so it is likely stale; call the Tampa office to confirm Dr. Bradshaw still practices at 13330 USF Laurel Dr.",
-    "by": "claude"
-   },
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 15
  },
  {
   "listing_id": "429ea5c76df6ae31f03d85f70ffaa3a408a762a9c159c54197613ef01528cc43@fccf010889837204de75009687eb04a32316da9ded33733b317007e714c15d57",
@@ -2622,6 +2779,23 @@
   "priority": 14
  },
  {
+  "listing_id": "df99724ab089cb9aeee1b2ba1b7ee493d275f130a71623665cbe8c343719dc2b@3c9ec630ba5aa048d9126b6b0cdb2a049dc5f6c93f78b6ccee763f8bc90ad336",
+  "npi": "1548503691",
+  "name": "Prieto, Isabel C MD",
+  "specialty": "Urogynecology and Reconstructive Pelvic Surgery (Urology)",
+  "behavioral": false,
+  "address": "6919 N Dale Mabry Hwy, Ste 300, Tampa FL 33614",
+  "phone": "8134674265",
+  "flags": [
+   {
+    "code": "DUPLICATE_CONFLICT",
+    "sev": 1,
+    "why": "2 listings for the same clinician at the same address with different phone numbers."
+   }
+  ],
+  "priority": 14
+ },
+ {
   "listing_id": "c948759b789d54974be054aacba92c5c9915b9c406b79ac67806d51ceecceec6@3c9ec630ba5aa048d9126b6b0cdb2a049dc5f6c93f78b6ccee763f8bc90ad336",
   "npi": "1548503691",
   "name": "Prieto, Isabel C MD",
@@ -2843,132 +3017,6 @@
   "priority": 14
  },
  {
-  "listing_id": "4b20858a84f64043f7f857db19a5255848095d90953742fdd34f3d14fa95770b@17e18de577056e76bb8d2f73141bb20e59f204d825e2b7ce52710af0476e2da2",
-  "npi": "1942379466",
-  "name": "Rangel, Orlando S MD",
-  "specialty": "Internal Medicine Physician (PCP)",
-  "behavioral": false,
-  "address": "7820 N Armenia Ave, Tampa FL 33604",
-  "phone": "8139356334",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "111752825d08ff6627e69e41dea401c2c2a5f30729bbd50a80f1f03fd6b7e9de@d4c27e3d1dc088c17e05bc34108ed1bb7c38a5cd9a2e728108aab2027a3519ea",
-  "npi": "1811402068",
-  "name": "Passman, Liliya M NMW",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "10740 Palm River Rd, Tampa FL 33619",
-  "phone": "8138218019",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "57539a936318fcdb15f7de866d3c07719fcfc16e3cb16914d490a5984f9b05c7@932d4dba61416f2cd0455a31d5b8b9888ddb8d4b6ff09f6a37891c06a3fc8093",
-  "npi": "1265069967",
-  "name": "Crespo, Luis A MD",
-  "specialty": "Pain Medicine Physician",
-  "behavioral": false,
-  "address": "4730 N Habana Ave, Ste 104, Tampa FL 33614",
-  "phone": "8137397498",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "c4cf48f71714bccda789d4582ffe248e65109e33d7a32b0c48803eaaf6d94119@237bfcce750dc3b63e285c9efd3f7dc291f07a4d0c55ceb83b88bc75259c13a3",
-  "npi": "1083118228",
-  "name": "Rua, Juan P MD",
-  "specialty": "Surgery Physician",
-  "behavioral": false,
-  "address": "2501 W Kennedy Blvd, Tampa FL 33609",
-  "phone": "8138441385",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "eb02293e72d92c089cbbcf3ac62bc54bb8c44ad6d64c1263a92dac2deecad432@95af0007c3e26b8dc5650fba70e411ca06d594f76d912610e988dc9f9513e16b",
-  "npi": "1740243567",
-  "name": "Ramirez, M Arnold MD",
-  "specialty": "Sports Medicine (Internal Medicine) Physician",
-  "behavioral": false,
-  "address": "602 S Howard Ave, Tampa FL 33606",
-  "phone": "8132532406",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "0d2eb5ecb7460275cc9a38b08f1257c3d56a2091d16a5880526b665be21d4ba7@95af0007c3e26b8dc5650fba70e411ca06d594f76d912610e988dc9f9513e16b",
-  "npi": "1740243567",
-  "name": "Ramirez, M Arnold MD",
-  "specialty": "Sports Medicine (Internal Medicine) Physician",
-  "behavioral": false,
-  "address": "602 S Howard Ave, Tampa FL 33606",
-  "phone": "8132532406",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "2b42ff1beb034ee96012bac2457ca53b7b7860bf8129904f42ca393fae3d8ca3@95af0007c3e26b8dc5650fba70e411ca06d594f76d912610e988dc9f9513e16b",
-  "npi": "1740243567",
-  "name": "Ramirez, M Arnold MD",
-  "specialty": "Sports Medicine (Internal Medicine) Physician",
-  "behavioral": false,
-  "address": "602 S Howard Ave, Tampa FL 33606",
-  "phone": "8132532406",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
   "listing_id": "648be826d074ba6f83e3b74b390637dc03ad891747e081577f54be79a3d18935@1f536ddd60b01556050c920693b06b1f66706985b368610b87d649e639a9d90a",
   "npi": "1679660567",
   "name": "Eversole, Kristin L ARNP",
@@ -2980,25 +3028,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "2acb118846c4accec224308e5182e32e3772dd9b9c8cc3b77450fe00e626fbf9@9b41b7e6fefcbb7ccae12634e9431ee766585afa7db82e9c70901b414bb05137",
-  "npi": "1124337290",
-  "name": "Mokin, Maxim V MD",
-  "specialty": "Neurological Surgery Physician",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Tampa FL 33606",
-  "phone": "8132590904",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory shows her as an ARNP nurse practitioner, but her registry record has no nurse practitioner code, only Registered Nurse (Wound Care) plus physician cardiology and hyperbaric medicine codes that a nurse would not hold, so check her Florida APRN license before keeping or changing the Nurse Practitioner specialty.",
     "by": "claude"
    }
   ],
@@ -3016,61 +3046,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "55e088ba41098fb7304697053162638207057cef549569dc7b99b47e188552b8@ddc858eb5ee34a0e3f8412fed256e739329f531a5f3c3e11a54198cfcf57860a",
-  "npi": "1164419875",
-  "name": "Valentin, Marlene D MD",
-  "specialty": "Thoracic Surgery (Cardiothoracic Vascular Surgery) Physician",
-  "behavioral": false,
-  "address": "2809 W Waters Ave, Tampa FL 33614",
-  "phone": "8133489088",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "27789bcb0b96554b57c3b01667981fadbdebf62e26ab44f210eb7092c89c26d5@d89de27e0562b778ffd25ba2852dc6e3bb85dce4b3e28cd9cef2df5480a98ad9",
-  "npi": "1174582464",
-  "name": "Lefler, James E MD",
-  "specialty": "Vascular Neurology Physician",
-  "behavioral": false,
-  "address": "3100 E Fletcher Ave, Tampa FL 33613",
-  "phone": "8136157008",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "73b79b2b4fa7d183d39dd8e0b54c905c8cf2916766cae202d0a37163c9d350c4@e9bc920d5b3a06b178195265575b7623e07931df378191c4b899295a1bc2aae0",
-  "npi": "1750468914",
-  "name": "Noh, Thomas T MD",
-  "specialty": "Geriatric Medicine (Internal Medicine) Physician (Specialist",
-  "behavioral": false,
-  "address": "8495 W Linebaugh Ave, Tampa FL 33625",
-  "phone": "8139202400",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists her as an MD in pediatric cardiology, while the directory shows adult Cardiovascular Disease; both are physician cardiology, but pediatric and adult cardiology are separate specialties, so call the office to confirm she sees adult patients (e.g., adult congenital heart disease) before keeping the adult cardiology listing.",
     "by": "claude"
    }
   ],
@@ -3088,25 +3064,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "641a4351f96ea088aa8b1d78b39ba70f7afb3d284ad428965d5bf632d36423c4@232345da04012d27aa9d80884388e2cd47a72d2b16df36c954a446dcd11df678",
-  "npi": "1710643325",
-  "name": "Cauwenberghs, Emma E APRN",
-  "specialty": "Acute Care Clinical Nurse Specialist",
-  "behavioral": false,
-  "address": "4301 N Habana Ave, Tampa FL 33607",
-  "phone": "8138795010",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name, Tampa address, phone, and nurse practitioner profession all match, but the registry shows the last name Joniak with no record of Brown as another name, so call the office to confirm whether this is a married-name change and which surname is current.",
     "by": "claude"
    }
   ],
@@ -3124,7 +3082,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "Both sources describe a DO physician, but the directory shows Family Medicine while the registry lists only Internal Medicine and Hospitalist, so confirm the doctor's actual specialty and whether he sees outpatient members before changing the listing.",
     "by": "claude"
    }
   ],
@@ -3142,7 +3100,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name, Tampa location and nurse practitioner profession all match, but the last names (Barnett vs. Reyes) are completely different and the registry records no other last name, so a married-name change cannot be confirmed; call the office to verify the clinician's current legal name.",
     "by": "claude"
    }
   ],
@@ -3160,7 +3118,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name, Tampa location and nurse practitioner profession all match, but the last names (Barnett vs. Reyes) are completely different and the registry records no other last name, so a married-name change cannot be confirmed; call the office to verify the clinician's current legal name.",
     "by": "claude"
    }
   ],
@@ -3178,7 +3136,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only an El Paso, TX practice, but that record was last updated in August 2020 and may be stale, so call the Tampa office to confirm whether Dr. Abu Amr still practices at 2901 W Swann Ave.",
     "by": "claude"
    }
   ],
@@ -3196,7 +3154,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only an El Paso, TX practice, but that record was last updated in August 2020 and may be stale, so call the Tampa office to confirm whether Dr. Abu Amr still practices at 2901 W Swann Ave.",
     "by": "claude"
    }
   ],
@@ -3214,7 +3172,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only a Basking Ridge, NJ practice, but the record was last updated in January 2020 and may be stale, so call the Tampa office at 813-844-7585 to confirm Dr. Rizk still practices at the FL address.",
     "by": "claude"
    }
   ],
@@ -3232,7 +3190,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only a Basking Ridge, NJ practice, but the record was last updated in January 2020 and may be stale, so call the Tampa office at 813-844-7585 to confirm Dr. Rizk still practices at the FL address.",
     "by": "claude"
    }
   ],
@@ -3250,7 +3208,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only a Basking Ridge, NJ practice, but the record was last updated in January 2020 and may be stale, so call the Tampa office at 813-844-7585 to confirm Dr. Rizk still practices at the FL address.",
     "by": "claude"
    }
   ],
@@ -3268,7 +3226,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only a Basking Ridge, NJ practice, but the record was last updated in January 2020 and may be stale, so call the Tampa office at 813-844-7585 to confirm Dr. Rizk still practices at the FL address.",
     "by": "claude"
    }
   ],
@@ -3286,97 +3244,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "8cf4dfc25dde6c794563f5b9c5dea9b7df3fefe9f1561e33754799e7f7ea3fa0@3ca1aed324b8d3228d30a09a4e2d1381541d3f14874fe8d665af1de68292668c",
-  "npi": "1205423373",
-  "name": "Patel, Khussbu D OD",
-  "specialty": "Optometrist",
-  "behavioral": false,
-  "address": "14014 N 46th St, Ste A, Tampa FL 33613",
-  "phone": "8132842323",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "79491ac8aa62ba18f3509f9563efa47148f681fa199eb042aefae66ce6d5f36f@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
-  "npi": "1790472165",
-  "name": "Maria Buoni, Tina SLP",
-  "specialty": "Speech - Language Pathologist",
-  "behavioral": false,
-  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
-  "phone": "8138218026",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "3a4472b4155335a68320ae0e3db7b850a91854e51f03c5b8cb8f7ea131085d9e@bcbdd9de7d49a0fd385eeb6351b22cd9eea62b47f10e685d4d4f8e6feea19d9e",
-  "npi": "1609165794",
-  "name": "Thareja, Sumeet MD",
-  "specialty": "Dermatology Physician",
-  "behavioral": false,
-  "address": "375 S 12th St, Ste 3, Tampa FL 33602",
-  "phone": "8133908831",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "c92a967a848c5b113f6373d91dd4098b23ecb21da9cd421a29b4b554bd07cab5@d6003e053961db6d2b5113182d0eb054b95d3e1e5cdd543dfd14b30ef920cdbd",
-  "npi": "1750378170",
-  "name": "Baines, Pamela B MD",
-  "specialty": "Allergy & Immunology Physician",
-  "behavioral": false,
-  "address": "5105 N Armenia Ave, Tampa FL 33603",
-  "phone": "8138798045",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "c95a895602f7c97693d67bfe360aa5693a6999c65d799b82afdebc494c49edde@a9b1cfeb049a369db247f31c1b1367b40710eb738251defb5561ab9b8b3baf11",
-  "npi": "1184155616",
-  "name": "Wuthrich, Kyle DO",
-  "specialty": "Neuromuscular Medicine (Physical Medicine & Rehab) Physician",
-  "behavioral": false,
-  "address": "5802 N 30th St, Tampa FL 33610",
-  "phone": "8138218022",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only a Basking Ridge, NJ practice, but the record was last updated in January 2020 and may be stale, so call the Tampa office at 813-844-7585 to confirm Dr. Rizk still practices at the FL address.",
     "by": "claude"
    }
   ],
@@ -3394,133 +3262,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "48895a5e257f4b050d0baf03c5b453f93a879aa86f61886c245823e50568b970@f204a56d388f3f6bb05dfe1c7f340ba226ecfeeae8593ca63426a5752bccd3f1",
-  "npi": "1780047654",
-  "name": "Anon-Vila, Anabel MD",
-  "specialty": "Student in an Organized Health Care Training Program",
-  "behavioral": false,
-  "address": "16702 N Dale Mabry Hwy, Tampa FL 33618",
-  "phone": "3527991451",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "5d77b5e03ec81e2f47c13f165a2beff27e09e6df5d40765bf5104b619ad5f12b@3c9ec630ba5aa048d9126b6b0cdb2a049dc5f6c93f78b6ccee763f8bc90ad336",
-  "npi": "1235399130",
-  "name": "Bassaly, Renee M DO",
-  "specialty": "Urogynecology and Reconstructive Pelvic Surgery (Urology)",
-  "behavioral": false,
-  "address": "6919 N Dale Mabry Hwy, Ste 300, Tampa FL 33614",
-  "phone": "8134674265",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "0e7fe12258e506ccb57f21325c0b9aabfba0191a0f4b10b103a6089a44de0946@ff9896354c24a974c4e8ef24789c11f4bd07a68847ccb77f11cd7e7afcf7fa91",
-  "npi": "1821626607",
-  "name": "Pink, Brian MD",
-  "specialty": "Vascular Surgery Physician",
-  "behavioral": false,
-  "address": "2815 W Virginia Ave, Tampa FL 33607",
-  "phone": "8135442589",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "0edd1d8ceaa66a0b9a80e2d0d1247b95c3e3756bc2a59cba16cab9ce709f5481@741ef7aae59dc0a3befcef81f349c689bb8880ddd4b4528f3ea610a0eafea633",
-  "npi": "1699889204",
-  "name": "Victores, Rebeca ST",
-  "specialty": "Early Intervention Provider Agency",
-  "behavioral": false,
-  "address": "2215 E Henry Ave, Tampa FL 33610",
-  "phone": "8132391179",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "f1f12b7f698a836def08d0eb84a9ee680b91ee5bd82a0206d9e48fe65c67dc9e@26039df05740a19bf013c61587897ca8fe20537e1dd92dbab4c438366290d547",
-  "npi": "1801648522",
-  "name": "Allen Dy, Marc APRN",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "10740 Palm River Rd, Ste 360, Tampa FL 33619",
-  "phone": "8138447585",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "f1f12b7f698a836def08d0eb84a9ee680b91ee5bd82a0206d9e48fe65c67dc9e@038e4177eb2a6bfd89fbbab0e60495bfc756f7a68b5893d45342276ca6f70d88",
-  "npi": "1801648522",
-  "name": "Allen Dy, Marc APRN",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Fl 3, Tampa FL 33606",
-  "phone": "8138447585",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "2239b1fb3f38de9dd7ee560fc871a6a0d6311c71133ab584938f2a0e6080691e@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
-  "npi": "1952867673",
-  "name": "Jozwiak, Stacie OT",
-  "specialty": "Early Intervention Provider Agency",
-  "behavioral": false,
-  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
-  "phone": "8139740602",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry shows only a Bronx, NY practice, but it was last updated in February 2022, which may be too old to confirm a move; call the Tampa office to verify she still practices there.",
     "by": "claude"
    }
   ],
@@ -3538,43 +3280,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "329207d05f3af147c8940e2a018e5431a897ca361fddef0c89a1b06c366ad69f@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b",
-  "npi": "1235949991",
-  "name": "Dale Olaes, Edmun APRN",
-  "specialty": "Acute Care Nurse Practitioner",
-  "behavioral": false,
-  "address": "1 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218038",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "43ef80f007fbcf13e931bb684d7f52ceb9480e8da2537af7064475876c1a6135@21c43a6aa85cd72073be0e6817ff9fe39dc073f93376bce81c1fe1beea2eaa53",
-  "npi": "1427932557",
-  "name": "Valentine, Marcell MD",
-  "specialty": "Orthopedic Surgery Physician",
-  "behavioral": false,
-  "address": "2727 W Dr Martin Luther King, Jr Blvd, Tampa FL 33607",
-  "phone": "8135346269",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name and nurse practitioner profession match, but the registry lists the last name as Sussman with no other last names recorded, and the practice address is different. This could be an unrecorded married-name change or a mismatched NPI, so call the office to confirm the clinician's legal name and NPI.",
     "by": "claude"
    }
   ],
@@ -3592,7 +3298,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "Both sources describe an MD physician, and sleep medicine is a plausible subspecialty for a child neurologist, but the directory files it under Family Medicine while the registry lists only Child Neurology, so confirm with the office whether she practices sleep medicine and recode it under Neurology if so.",
     "by": "claude"
    }
   ],
@@ -3617,42 +3323,6 @@
   "priority": 14
  },
  {
-  "listing_id": "b474d4af97dcbf03bc721467a4499bb198e4d0c375e0df414580921960bd8679@26039df05740a19bf013c61587897ca8fe20537e1dd92dbab4c438366290d547",
-  "npi": "1306673132",
-  "name": "Acosta Giraldo, Tahiana A APRN",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "10740 Palm River Rd, Ste 360, Tampa FL 33619",
-  "phone": "8138447585",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "b474d4af97dcbf03bc721467a4499bb198e4d0c375e0df414580921960bd8679@038e4177eb2a6bfd89fbbab0e60495bfc756f7a68b5893d45342276ca6f70d88",
-  "npi": "1306673132",
-  "name": "Acosta Giraldo, Tahiana A APRN",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Fl 3, Tampa FL 33606",
-  "phone": "8138447585",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
   "listing_id": "13c3d7339b17a6ef08b16214834f7c123bb90466459ed1a6b9aa3ab9fa076915@be18fe3c0eb9b032dd96ef3a9a9a701be4547d78ddbe70c40390fc6596c17613",
   "npi": "1104808054",
   "name": "Haj Obeid, Jack I MD",
@@ -3664,7 +3334,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "Both sources show a physician (MD), but the registry lists only Anesthesiology\u2013Critical Care Medicine while the directory shows Pulmonary Disease, a different board specialty that overlaps only through critical care, so the office should confirm whether he actually practices pulmonology.",
     "by": "claude"
    }
   ],
@@ -3682,169 +3352,25 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "Both sources show a physician (MD), but the registry lists only Anesthesiology\u2013Critical Care Medicine while the directory shows Pulmonary Disease, a different board specialty that overlaps only through critical care, so the office should confirm whether he actually practices pulmonology.",
     "by": "claude"
    }
   ],
   "priority": 14
  },
  {
-  "listing_id": "9963fdb662b434288eae742005ade5a90f2e86ad502ad54dbf6898c9e27f3672@bc7b5b7524fa46652b8d73504eea2f219e3fea3423be5418d8afc981fc62a6c8",
-  "npi": "1023540390",
-  "name": "Kirtikumar Patel, Komal MD",
-  "specialty": "Rheumatology Physician",
+  "listing_id": "96ded3f847bbddfad14e38b8ed68f357ae1386d8279e1e374100a02a06a1ca6f@91c095b282dcaee24e9c36b5aa9ccb38701265d44d4863c9ea783ec73e911ef1",
+  "npi": "1932593381",
+  "name": "Bradshaw, Anthony MD",
+  "specialty": "Neurology Physician",
   "behavioral": false,
-  "address": "3102 W Cypress St, Tampa FL 33607",
-  "phone": "8133335080",
+  "address": "13330 Usf Laurel Dr, Fl 3, Tampa FL 33612",
+  "phone": "8138218017",
   "flags": [
    {
-    "code": "NAME_UNCLEAR",
+    "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "0d2a239d8ca295118def95ebb1d564b5b1253ac9f591fa56ff1bac65c516c3c8@cc25723c8de3ed5105eb8949bc6e27eee71996a4c73d921f683f28923934ac55",
-  "npi": "1902271331",
-  "name": "Foreman, Sara NP",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "5016 W Cypress St, Ste 200, Tampa FL 33607",
-  "phone": "8135422589",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "debbbb672c074fb4abf56398b500e9755df22a6f534513f8ad814f8ca8397398@585fc9caa8cf24d45f13ac84ed9c3fc3545c824b41e71b025c05a6c25f9e3dc3",
-  "npi": "1235367483",
-  "name": "Yi, Seung J MD",
-  "specialty": "Sports Medicine (Internal Medicine) Physician",
-  "behavioral": false,
-  "address": "6117 Gunn Hwy, Tampa FL 33625",
-  "phone": "8139789700",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "6d33a71a6cc599da7bfe54c2c6dc5cf5f5c132538831cb054fc949f14e429bd2@038e4177eb2a6bfd89fbbab0e60495bfc756f7a68b5893d45342276ca6f70d88",
-  "npi": "1811286982",
-  "name": "Lorch, Steven M MD",
-  "specialty": "Transplant Surgery Physician",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Fl 3, Tampa FL 33606",
-  "phone": "8138218034",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "900ccc497bf59aedd4454d5bba3387b98216c1776370e8f677a3dc6718d2d9f5@c23e28a0f98d339e05a1a14a2999d775257e7eb65526d158af550ef1344b760f",
-  "npi": "1730788266",
-  "name": "Jacob, Aarcha M NP",
-  "specialty": "Family Nurse Practitioner",
-  "behavioral": false,
-  "address": "15303 Amberly Dr, Ste A, Tampa FL 33647",
-  "phone": "8137519727",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "c7cb5d378bcaf0f2a73f835e0bc52c9ba5a7f19f7f2d85d5028dd17628757c1d@628ea2c8429eb27e656b735e6ca4c415e333608efe83a155fd74f2c0af39f0f0",
-  "npi": "1679886543",
-  "name": "Mikkelson, Natalie M SLP",
-  "specialty": "Early Intervention Provider Agency",
-  "behavioral": false,
-  "address": "4202 E Fowler Ave, Tampa FL 33620",
-  "phone": "8139742011",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "69d5a1c61cb520f15ca478ae7120017b8ca49e520121cb1f57c87de0dcb5f0a5@2f3eba0ccf91700767b16e3585ed785b5b1def7a1c4dd9b93061891a408f2728",
-  "npi": "1235758715",
-  "name": "STOMBAUGH, MICHELLE LEA DO",
-  "specialty": "Pain Medicine (Physical Medicine & Rehabilitation) Physician",
-  "behavioral": false,
-  "address": "625 E Twiggs St, Ste 103, Tampa FL 33602",
-  "phone": "8132287696",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "e18107c422eb83227ced3631567962da2e081ea014d3eb9673d591364a7f946e@dabe83fdbf7ddbfcfd80211990238eed6740687d71222d3a6dc466cd31004547",
-  "npi": "1053749903",
-  "name": "Guerette, Nathan J ARNP",
-  "specialty": "Midwife",
-  "behavioral": false,
-  "address": "13330 Usf Laurel Dr, Fl 5, Tampa FL 33612",
-  "phone": "8138218019",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "e18107c422eb83227ced3631567962da2e081ea014d3eb9673d591364a7f946e@d4c27e3d1dc088c17e05bc34108ed1bb7c38a5cd9a2e728108aab2027a3519ea",
-  "npi": "1053749903",
-  "name": "Guerette, Nathan J ARNP",
-  "specialty": "Midwife",
-  "behavioral": false,
-  "address": "10740 Palm River Rd, Tampa FL 33619",
-  "phone": "8138218019",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry's only practice location is in Houston, TX, but that record was last updated in 2015 and still lists him as a trainee, so it is likely stale; call the Tampa office to confirm Dr. Bradshaw still practices at 13330 USF Laurel Dr.",
     "by": "claude"
    }
   ],
@@ -3862,25 +3388,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "4aad74dcc23e455d3ba0e5c4b5a870d0b776b4f8e853e424085f45e387f0a466@1225d90c15f69cc601e27db2604286aa1ae66a564238aa3a7a0ad4c6cefdf004",
-  "npi": "1710643325",
-  "name": "Cauwenberghs, Emma E APRN",
-  "specialty": "Adult Health Clinical Nurse Specialist",
-  "behavioral": false,
-  "address": "3101 W Dr Martin Luther King Jr, Blvd Ste 225, Tampa FL 33607",
-  "phone": "8138704064",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The listing's APRN credential matches the Pediatric Nurse Practitioner specialty, but the registry lists her only under the physician Pediatrics taxonomy, so check her state license to confirm whether she is a nurse practitioner or a physician before changing the listing.",
     "by": "claude"
    }
   ],
@@ -3898,25 +3406,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "fb4d509acef58a084a379f6feae2cf0d780381d766ca22a6db559142f7bf4863@9b41b7e6fefcbb7ccae12634e9431ee766585afa7db82e9c70901b414bb05137",
-  "npi": "1376868935",
-  "name": "David Bennett, Robert MD",
-  "specialty": "Colon & Rectal Surgery Physician",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218034",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name, nurse practitioner profession and Tampa General campus all match, but the registry's last name is Lancaster rather than Nowicki and no former last name is on record. Contact the office to confirm whether this is a name change, and if so update the listing to the current legal name.",
     "by": "claude"
    }
   ],
@@ -3941,24 +3431,6 @@
   "priority": 14
  },
  {
-  "listing_id": "da48f7218d709b746125c2a647f5ad82796af6583781271164bd74381b19d2c3@5aa3a51281ac32cbaceba577af784268cd1ce8b5ae8b0aba09bbd30b88fed2bd",
-  "npi": "1881613115",
-  "name": "Liu, Shih S MD",
-  "specialty": "Urology Physician",
-  "behavioral": false,
-  "address": "5802 N 30th St, Tampa FL 33610",
-  "phone": "8132365200",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
   "listing_id": "fa76cb63c1b35a8c6a21c7c5f8ecc5efd39f9c4d8ab28384869b0fd38b89d9b4@7f76b9954dd65112b913bde46382eddf56d1e89c6c7f7cc9fe9817d3ff0488b8",
   "npi": "1033240510",
   "name": "Diaz, Neisa I MD",
@@ -3970,79 +3442,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "c7238ce3982e454ece78c803699cc8fd7508d57cc06997f6cb86e58e2f0f452c@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
-  "npi": "1720786585",
-  "name": "Anne Yavelow, Michelle RD",
-  "specialty": "Registered Dietitian",
-  "behavioral": false,
-  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
-  "phone": "8138218026",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "c7238ce3982e454ece78c803699cc8fd7508d57cc06997f6cb86e58e2f0f452c@ea05ad72a89674af301bee0112f5e13a0c4a39e926eeac4ac23673807abf77db",
-  "npi": "1720786585",
-  "name": "Anne Yavelow, Michelle RD",
-  "specialty": "Registered Dietitian",
-  "behavioral": false,
-  "address": "17 Davis Blvd, Tampa FL 33606",
-  "phone": "8138218026",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "48570d764d7f84268127faa8d8e25cb8400a22dd4e019cd4a9ad3cf6edb9bc28@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b",
-  "npi": "1659084689",
-  "name": "Marie Gray, Violet APRN",
-  "specialty": "Family Nurse Practitioner",
-  "behavioral": false,
-  "address": "1 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138447000",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "bd0f52014106c72677adc3d528ba87503fa88c2c82ff16bc364551e90d885226@4c2937b0373dbf280292c262970c2c3dd0adcd1cae86b437a497e279d04a6659",
-  "npi": "1922538586",
-  "name": "Layton, Christina R MD",
-  "specialty": "Plastic Surgery Physician",
-  "behavioral": false,
-  "address": "3030 W Dr Martin Luther King Jr, Blvd Ste 101, Tampa FL 33607",
-  "phone": "8133028718",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "Both sources show an MD primary care physician, but the directory lists Family Medicine while the registry lists only Internal Medicine, which are distinct specialties (family medicine also treats children), so confirm her board specialty with the office before changing the listing.",
     "by": "claude"
    }
   ],
@@ -4060,115 +3460,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "4e7109a0e30f6867de7df050ec8d9bd27071a2e9303470b6e914111d49912f23@2f3eba0ccf91700767b16e3585ed785b5b1def7a1c4dd9b93061891a408f2728",
-  "npi": "1326726308",
-  "name": "Anne Quinn, Rachel APRN",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "625 E Twiggs St, Ste 103, Tampa FL 33602",
-  "phone": "8132287696",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "c24afd398e78309e5a1eeb06e0ad2987311aa752f6ba77ec51615d641dfdd2fb@394aedeef6e84478dedfb8f69d7abf2e03974b528cf9206559832dc835133515",
-  "npi": "1750393088",
-  "name": "Murr, Michel M MD",
-  "specialty": "Obesity Medicine (Obstetrics & Gynecology) Physician",
-  "behavioral": false,
-  "address": "3000 Medical Park Dr, Ste 490, Tampa FL 33613",
-  "phone": "8139712470",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "d5de081ce4fc0793cc7b6ce2fb15e17977beaaa9bede9d213c9ef9f263b00ce1@394aedeef6e84478dedfb8f69d7abf2e03974b528cf9206559832dc835133515",
-  "npi": "1750393088",
-  "name": "Murr, Michel M MD",
-  "specialty": "Obesity Medicine (Obstetrics & Gynecology) Physician",
-  "behavioral": false,
-  "address": "3000 Medical Park Dr, Ste 490, Tampa FL 33613",
-  "phone": "8139712470",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "7eed7c3b061df901ca6d1c7ee941644028e26445938b08cd5bf2f958b8219794@6cb4eb0192e575b0f468e8e10a107109886936ac7e5891cc5b5e31fcb401603f",
-  "npi": "1760403307",
-  "name": "Rosenthal, Todd K MD",
-  "specialty": "Family Medicine Physician (PCP)",
-  "behavioral": false,
-  "address": "8004 N Armenia Ave, Tampa FL 33604",
-  "phone": "8139339131",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "d5cedf7c9774511fed404ef7b90349691f89eca57f791666e35687608e4cc43c@0ee68ec40325d9bc755a5e90df458da996ae2c367be3cdfd6c9201809db8d27d",
-  "npi": "1255695185",
-  "name": "Walsh, Nathaniel J MD",
-  "specialty": "Plastic Surgery Within the Head and Neck Physician",
-  "behavioral": false,
-  "address": "5959 Webb Rd, Tampa FL 33615",
-  "phone": "8139403130",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "664b9bd663e371b99751ccba43ecaf450a02aa3cb92eae559ae3741627c0f7ac@d6003e053961db6d2b5113182d0eb054b95d3e1e5cdd543dfd14b30ef920cdbd",
-  "npi": "1215023023",
-  "name": "Boothby, Rene MD",
-  "specialty": "Plastic Surgery Within the Head and Neck Physician",
-  "behavioral": false,
-  "address": "5105 N Armenia Ave, Tampa FL 33603",
-  "phone": "8138798045",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory lists Melissa Joseph as an APRN and Nurse Practitioner, but her NPI registry record shows only physician taxonomies (Family Medicine and Interventional Pain Medicine), so check her state license to confirm whether she is a nurse practitioner or a physician before changing the listing.",
     "by": "claude"
    }
   ],
@@ -4186,7 +3478,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory lists last name Margaret but the registry shows Erin Reilly with no other last names on file; the middle initial R could be a maiden name Reilly kept after marriage, so call the office to confirm her current legal last name before changing the listing.",
     "by": "claude"
    }
   ],
@@ -4222,43 +3514,7 @@
    {
     "code": "SPECIALTY_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "e833636da8a738bb55b88d499be829f247d1dbe71cbaaf1805399e732d2f0b3c@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543",
-  "npi": "1669525457",
-  "name": "Amerson, Erica M CCC SLP",
-  "specialty": "Early Intervention Provider Agency",
-  "behavioral": false,
-  "address": "13101 Bruce B Downs Blvd, Tampa FL 33612",
-  "phone": "8138218026",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "e74e1c2a8f18274a1cf4fbb5cd958f61da32a396656fb1bfab82aa346863b59e@090a41108a5143968afe175c3dcd8ca7bc30128c7a38f8899fbd06523e08ebe6",
-  "npi": "1235429408",
-  "name": "Suzanne Thelin, Camille MD",
-  "specialty": "Gastroenterology Physician",
-  "behavioral": false,
-  "address": "13330 Usf Laurel Dr, Fl 6, Tampa FL 33612",
-  "phone": "8138218033",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory lists her as a Nurse Practitioner with an ARNP credential, but her registry record lists only a physician taxonomy (Internal Medicine, Infectious Disease) at the same address, so call the office to confirm whether she is an NP or a physician before changing the specialty.",
     "by": "claude"
    }
   ],
@@ -4276,25 +3532,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "7bbd71c82cb4179d0ee348b07546e980ffe74b2006a45f7893f5ccc2db0a46ba@26ef92c14489e1065caa77dbbebee5a151f914047d4058c60eedfb2215e28b59",
-  "npi": "1508834706",
-  "name": "Lubin, Edward MD",
-  "specialty": "Pain Medicine (Physical Medicine & Rehabilitation) Physician",
-  "behavioral": false,
-  "address": "2333 W Hillsborough Ave, Ste 100, Tampa FL 33603",
-  "phone": "8138724492",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry lists only a Chicago, IL practice, but that record was last updated in December 2021 and may be stale, so call the Tampa office to confirm Dr. Fisher still practices at 701 N West Shore Blvd.",
     "by": "claude"
    }
   ],
@@ -4312,7 +3550,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry's only practice location is a New York training program and it still lists him as a student, last updated May 2023, so it may simply predate a move to Tampa after training; call the Tampa office to confirm he practices there.",
     "by": "claude"
    }
   ],
@@ -4330,7 +3568,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory's last name (Irizarry) differs entirely from the registry's (Hurtado), and the registry lists no other last name, though the first name, nurse practitioner role, Tampa General address and phone all match. This may be a married-name change or a different NP at the same hospital, so contact the office to confirm which name belongs to this NPI.",
     "by": "claude"
    }
   ],
@@ -4348,151 +3586,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "08d029d2e739cf62a85a2d9d35cc5d56f3fdcf3c1b9a96c51370265be72cc531@9b41b7e6fefcbb7ccae12634e9431ee766585afa7db82e9c70901b414bb05137",
-  "npi": "1417444852",
-  "name": "Wilson, Axel MD",
-  "specialty": "Neurology Physician",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218038",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "08d029d2e739cf62a85a2d9d35cc5d56f3fdcf3c1b9a96c51370265be72cc531@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b",
-  "npi": "1417444852",
-  "name": "Wilson, Axel MD",
-  "specialty": "Neurology Physician",
-  "behavioral": false,
-  "address": "1 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218038",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "fca82b77e2967a25e3db8a87b00d7115246ecf434c0fd69a35bcaaec208fe3a6@996ae98de102a926a77e07e64b3306828e958abf08b23ae45f686f96b6f45310",
-  "npi": "1295969475",
-  "name": "Williams, Trina D APRN",
-  "specialty": "Women's Health Clinical Nurse Specialist",
-  "behavioral": false,
-  "address": "4030 W Boy Scout Blvd, Ste 800, Tampa FL 33607",
-  "phone": "8132860033",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "1866a0009d9ff3b75be3934509887c64703880fb6a3b592907c4a2074fa8c2f0@9b41b7e6fefcbb7ccae12634e9431ee766585afa7db82e9c70901b414bb05137",
-  "npi": "1598150153",
-  "name": "Jeremy Hidalgo, Ryan MD",
-  "specialty": "Urogynecology and Reconstructive Pelvic Surgery (OBGYN)",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218019",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "1866a0009d9ff3b75be3934509887c64703880fb6a3b592907c4a2074fa8c2f0@a9b1cfeb049a369db247f31c1b1367b40710eb738251defb5561ab9b8b3baf11",
-  "npi": "1598150153",
-  "name": "Jeremy Hidalgo, Ryan MD",
-  "specialty": "Urogynecology and Reconstructive Pelvic Surgery (OBGYN)",
-  "behavioral": false,
-  "address": "5802 N 30th St, Tampa FL 33610",
-  "phone": "8138218019",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "1866a0009d9ff3b75be3934509887c64703880fb6a3b592907c4a2074fa8c2f0@d4c27e3d1dc088c17e05bc34108ed1bb7c38a5cd9a2e728108aab2027a3519ea",
-  "npi": "1598150153",
-  "name": "Jeremy Hidalgo, Ryan MD",
-  "specialty": "Urogynecology and Reconstructive Pelvic Surgery (OBGYN)",
-  "behavioral": false,
-  "address": "10740 Palm River Rd, Tampa FL 33619",
-  "phone": "8138218019",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "89a3a328c84384c945b9b3882ee8cb9ae21e155aba8380187dffc1abde93b84c@5a3231050a615ef4a15e2ec381a412af25cbb43ebaa6d17cc0723f085b524166",
-  "npi": "1164663332",
-  "name": "Shah, Neal MD",
-  "specialty": "Pain Medicine (Physical Medicine & Rehabilitation) Physician",
-  "behavioral": false,
-  "address": "3218 W Azeele St, Tampa FL 33609",
-  "phone": "8137015804",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "fd7d8165271e2a09282fef73d38baaf7c1ff2f467c1c7bd84fdc56e4696ea349@116e830d16e4d6116747aa5b0bccd54461db861ee32af8a19254a44743dbb097",
-  "npi": "1649373697",
-  "name": "Kabaria, Vipul V MD",
-  "specialty": "Pain Medicine (Anesthesiology) Physician",
-  "behavioral": false,
-  "address": "13910 N Dale Mabry Hwy, Ste 1, Tampa FL 33618",
-  "phone": "8139632200",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The directory's last name (Irizarry) differs entirely from the registry's (Hurtado), and the registry lists no other last name, though the first name, nurse practitioner role, Tampa General address and phone all match. This may be a married-name change or a different NP at the same hospital, so contact the office to confirm which name belongs to this NPI.",
     "by": "claude"
    }
   ],
@@ -4535,132 +3629,6 @@
   "priority": 14
  },
  {
-  "listing_id": "d1e2ae6e6524ae53cbeea3bf56f902fb87cd90889aa7cf8781ccee15df4c249d@d641175beb944753abbfff144e61ea55d1188b4a83055a449a8826713fdcedd6",
-  "npi": "1780189845",
-  "name": "Bricoune, Ornella MD",
-  "specialty": "Neurology Physician",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Tampa FL 33606",
-  "phone": "8138218038",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "3f7bcf68030bd1d612176e582a9b5f30c77290c95606f8eebda1997f56d00704@ddcaaf7f55a185d0460d298a86bf44ee850bf20315d50a9571625261d161ccf2",
-  "npi": "1891453866",
-  "name": "Neely, Grant M NP",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "2829 Deleon St, Tampa FL 33609",
-  "phone": "8133331186",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "a8c696bfc0c5a50f92fed41f65b0c7c40792c40dedac197dc08d55a2d9df7e5d@83a20307337d94d393b0c333032875e91fe35fa400e5430e882b826a8e0dd8d0",
-  "npi": "1104357995",
-  "name": "Sumara Taranum Basith, Syeda MD",
-  "specialty": "Ophthalmology Physician",
-  "behavioral": false,
-  "address": "13330 Usf Laurel Dr, Fl 4, Tampa FL 33612",
-  "phone": "8138218022",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "99a6a2c50a624e944e29d29d5bcdb34067bb0347525d5072d271fada0538b262@e3709c20719c4a89ce5b343dc9ab848e3e8029c268764308c48db923d2b22765",
-  "npi": "1366837460",
-  "name": "Bhat,Deepa MD",
-  "specialty": "Plastic Surgery Physician",
-  "behavioral": false,
-  "address": "2111 W Swann Ave, Ste 100, Tampa FL 33606",
-  "phone": "8137097511",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "317af82f1d3ff554a3dcaa1d8915eaef72079acc532f21741b2fb030b4838d48@abbbade7d55cc78bb9b317d8ab118022035726d2181fe70e12909572af800fc3",
-  "npi": "1598768160",
-  "name": "Elder, Kevin E MD",
-  "specialty": "Sports Medicine (Internal Medicine) Physician",
-  "behavioral": false,
-  "address": "711 S Dale Mabry Hwy, Ste 303, Tampa FL 33609",
-  "phone": "8135487890",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "0c667d69c42950034f84c873505147fab632d45e3c65dcf9f8191a35e9ecf58b@e8eb4ee984b166c3170fe693b895ef55b382a9ad8cc211d50861960aae2435ab",
-  "npi": "1871597708",
-  "name": "Huang, James T MD",
-  "specialty": "Surgery Physician",
-  "behavioral": false,
-  "address": "409 Bayshore Blvd, Tampa FL 33606",
-  "phone": "8138445544",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "476601bc2bfd703845f0186b253d04367ab77dfd49ca695884ac54602c265c3f@e8eb4ee984b166c3170fe693b895ef55b382a9ad8cc211d50861960aae2435ab",
-  "npi": "1871597708",
-  "name": "Huang, James T MD",
-  "specialty": "Surgery Physician",
-  "behavioral": false,
-  "address": "409 Bayshore Blvd, Tampa FL 33606",
-  "phone": "8138445544",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
   "listing_id": "98ecf14f3b5ab06b27e15b9a409f4a17dfc375dad156894b48ea3ed11a46785c@9b41b7e6fefcbb7ccae12634e9431ee766585afa7db82e9c70901b414bb05137",
   "npi": "1013490309",
   "name": "Bhat Kulthe Ramesh, Seetharam MD",
@@ -4672,7 +3640,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry's only practice location is Syracuse, NY, but that record was last updated in October 2021 and may be stale (possibly a training-era address), so call the Tampa General office to confirm whether Dr. Bhat Kulthe Ramesh still practices at 2 Tampa General Cir.",
     "by": "claude"
    }
   ],
@@ -4690,25 +3658,7 @@
    {
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "ecd57ef3ebc7364fb3988233e3de5a2174bd438b7b9d3c15e198e8a4fdfc4ef2@91c095b282dcaee24e9c36b5aa9ccb38701265d44d4863c9ea783ec73e911ef1",
-  "npi": "1518320381",
-  "name": "Varun Sharma, Abhay MD",
-  "specialty": "Otolaryngology",
-  "behavioral": false,
-  "address": "13330 Usf Laurel Dr, Fl 3, Tampa FL 33612",
-  "phone": "8138218012",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The registry's only practice location is Syracuse, NY, but that record was last updated in October 2021 and may be stale (possibly a training-era address), so call the Tampa General office to confirm whether Dr. Bhat Kulthe Ramesh still practices at 2 Tampa General Cir.",
     "by": "claude"
    }
   ],
@@ -4787,78 +3737,6 @@
   "priority": 14
  },
  {
-  "listing_id": "c39e5822c26c1b1663e38a900f92f4960d25f9fb8cf678a1e7c5ba0d8d68e9a9@585fc9caa8cf24d45f13ac84ed9c3fc3545c824b41e71b025c05a6c25f9e3dc3",
-  "npi": "1740453349",
-  "name": "Epting, Stephanie J DO",
-  "specialty": "Physical Medicine & Rehabilitation Physician",
-  "behavioral": false,
-  "address": "6117 Gunn Hwy, Tampa FL 33625",
-  "phone": "8139789700",
-  "flags": [
-   {
-    "code": "SPECIALTY_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "ac7a95fb1819a0fa370fb6183525317a8b1334f7b26ef77a687298b1f45194a4@6e4fad79bd00809437ce8adeb93a9133956e54e88f9a7d912fb1455bc75d5958",
-  "npi": "1841632544",
-  "name": "Tomam, Jullia MD",
-  "specialty": "Otolaryngology",
-  "behavioral": false,
-  "address": "2 Tampa General Cir, Fl 2, Tampa FL 33606",
-  "phone": "8138218035",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "cc523a134f6c897c9119aee1c7cd0a05d28c9c5e3970621012c8db6f0c38ab72@0bd1f32b543086df8726c57632ea39e636fd2215e1d69231a62347dbc52d682a",
-  "npi": "1013041714",
-  "name": "Straka, Elizabeth APRN",
-  "specialty": "Adult Health Nurse Practitioner",
-  "behavioral": false,
-  "address": "2605 W Swann Ave Ste 600, Tampa FL 33609",
-  "phone": "8138767073",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
-  "listing_id": "82fcf0c6ed6ac8fda24adead01f6849b242bf9b7251527e823a2751f0c98b5bf@74a2799ba521d193aca0099adf87162d4308a079c2edf7e89a5a6300275e9bc5",
-  "npi": "1942642301",
-  "name": "De La Luz Perez Parra, Yanet APRN",
-  "specialty": "Nurse Practitioner",
-  "behavioral": false,
-  "address": "6821 W Hillsborough Ave, Ste 10-11, Tampa FL 33634",
-  "phone": "8136093983",
-  "flags": [
-   {
-    "code": "NAME_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 14
- },
- {
   "listing_id": "b404e067792c76bacfa3919dbdf6cc605534cdd1e9bb25f9a457ba4f1cb94488@26039df05740a19bf013c61587897ca8fe20537e1dd92dbab4c438366290d547",
   "npi": "1841625332",
   "name": "Garcia, Stephanie L APRN",
@@ -4870,7 +3748,7 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name, nurse practitioner taxonomy and phone number all match, but the registry lists the last name as McKinnish with no other last names on record, so the link to Garcia cannot be confirmed; call the office to check whether this is a married-name change and which surname she currently uses.",
     "by": "claude"
    }
   ],
@@ -4888,29 +3766,11 @@
    {
     "code": "NAME_UNCLEAR",
     "sev": 1,
-    "why": "Model reply could not be read.",
+    "why": "The first name, nurse practitioner taxonomy and phone number all match, but the registry lists the last name as McKinnish with no other last names on record, so the link to Garcia cannot be confirmed; call the office to check whether this is a married-name change and which surname she currently uses.",
     "by": "claude"
    }
   ],
   "priority": 14
- },
- {
-  "listing_id": "b9d70595a80359007344bd12bab1243d801cd8854667967cc6e2e5ad888a8be0@1e28aecb21837e8ebe91cde4b3632542220e24e468eb0278537a1566f73364cc",
-  "npi": "1841639101",
-  "name": "Wakeman, Steven M MD",
-  "specialty": "Neurological Surgery Physician",
-  "behavioral": false,
-  "address": "3101 W Dr Martin Luther King Jr, Blvd Ste 125, Tampa FL 33607",
-  "phone": "8135548690",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
-    "by": "claude"
-   }
-  ],
-  "priority": 11
  },
  {
   "listing_id": "92e96a81f8e0aa67e610e57be74db5bacb644b90600314e1e542b15fc3054e55@8056dc9e4d0d8195ca9f7e5982de1a01a3fbb3ffc8adbc6ea7c1db69aebf0a0b",
@@ -4925,24 +3785,6 @@
     "code": "LOCATION_UNCLEAR",
     "sev": 1,
     "why": "The registry lists only a Temecula, CA practice for Dr. Rosanio, but that record was last updated in October 2019 and may be stale, so call the Tampa office at 813-425-8970 to confirm he still practices at 4340 W Hillsborough Ave.",
-    "by": "claude"
-   }
-  ],
-  "priority": 11
- },
- {
-  "listing_id": "30d2df5c42f9e02b2e8b05e4dee2bfb23fe863610b7d0f8b3d667bd24ea211fa@0eff8dcfe4a03ea69d1d006a5387bac73b427e1d598826b33132118329020bca",
-  "npi": "1366837460",
-  "name": "Bhat,Deepa MD",
-  "specialty": "Plastic Surgery Physician",
-  "behavioral": false,
-  "address": "3741 W Neptune St, Tampa FL 33629",
-  "phone": "8133317256",
-  "flags": [
-   {
-    "code": "LOCATION_UNCLEAR",
-    "sev": 1,
-    "why": "Model reply could not be read.",
     "by": "claude"
    }
   ],

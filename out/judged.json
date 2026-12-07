@@ -1,11 +1,15 @@
 {
  "model": "claude-opus-5-5",
- "batch_id": "msgbatch_01JsbKBsJznRMmigyCxb9Pgu",
+ "batch_id": "msgbatch_01GfgYZxgVWeimnefNWiAHAM",
+ "batches": [
+  "msgbatch_01JsbKBsJznRMmigyCxb9Pgu",
+  "msgbatch_01GfgYZxgVWeimnefNWiAHAM"
+ ],
  "usage": {
-  "input": 249824,
-  "cache_read": 0,
-  "cache_write": 0,
-  "output": 47707
+  "input": 296375,
+  "cache_read": 98020,
+  "cache_write": 754,
+  "output": 86390
  },
  "results": {
   "q212": {
@@ -40,8 +44,8 @@
     "b9d70595a80359007344bd12bab1243d801cd8854667967cc6e2e5ad888a8be0@1e28aecb21837e8ebe91cde4b3632542220e24e468eb0278537a1566f73364cc"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry was updated in March 2023 and lists only Indiana and Virginia practice locations (training-program sites), with none in Florida, so the Tampa listing is likely outdated; call the Tampa office to confirm whether Dr. Wakeman practices there before keeping it."
   },
   "q51": {
    "listing_ids": [
@@ -82,7 +86,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory's Clinical Social Worker specialty matches the LCSW credential on the listing, but the registry, last updated in 2012, lists him only as a Mental Health Counselor, so verify his current license type with the office or the state licensing board."
   },
   "q234": {
    "listing_ids": [
@@ -122,16 +126,16 @@
     "4b20858a84f64043f7f857db19a5255848095d90953742fdd34f3d14fa95770b@17e18de577056e76bb8d2f73141bb20e59f204d825e2b7ce52710af0476e2da2"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The listing shows an MD as an internal medicine PCP and the registry has him as a General Practice physician; both are primary care physician specialties at a different level of detail, so the listing is consistent."
   },
   "q225": {
    "listing_ids": [
     "111752825d08ff6627e69e41dea401c2c2a5f30729bbd50a80f1f03fd6b7e9de@d4c27e3d1dc088c17e05bc34108ed1bb7c38a5cd9a2e728108aab2027a3519ea"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists this clinician only as an Advanced Practice Midwife and Midwife, and the credential is NMW (nurse midwife), so the Nurse Practitioner specialty in the directory is likely wrong. Update it to Advanced Practice Midwife (367A00000X) after confirming with the practice."
   },
   "q186": {
    "listing_ids": [
@@ -146,8 +150,8 @@
     "57539a936318fcdb15f7de866d3c07719fcfc16e3cb16914d490a5984f9b05c7@932d4dba61416f2cd0455a31d5b8b9888ddb8d4b6ff09f6a37891c06a3fc8093"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory lists Dr. Crespo, an MD, as a Pain Medicine physician, and the registry lists him as a physician in Physical Medicine & Rehabilitation and Family Medicine (Sports Medicine), so it is the same profession at a different specialty focus (pain medicine is a common PM&R subspecialty) and no correction is needed."
   },
   "q31": {
    "listing_ids": [
@@ -155,15 +159,15 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory shows her as an LCSW clinical social worker, but her registry taxonomy is mental health counselor, a separately licensed profession, so check her Florida license type and correct either the directory specialty or have her update NPPES."
   },
   "q93": {
    "listing_ids": [
     "c4cf48f71714bccda789d4582ffe248e65109e33d7a32b0c48803eaaf6d94119@237bfcce750dc3b63e285c9efd3f7dc291f07a4d0c55ceb83b88bc75259c13a3"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry record, updated August 2023, lists Dr. Rua's only practice location in Plainsboro, NJ, so he has likely moved and the Tampa, FL listing should be verified and removed or corrected."
   },
   "q82": {
    "listing_ids": [
@@ -180,8 +184,8 @@
     "2b42ff1beb034ee96012bac2457ca53b7b7860bf8129904f42ca393fae3d8ca3@95af0007c3e26b8dc5650fba70e411ca06d594f76d912610e988dc9f9513e16b"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory lists Sports Medicine under Internal Medicine, and the registry shows this MD as Sports Medicine under Family Medicine and Orthopaedic Surgery; it is the same physician sports medicine profession with a different parent board code, so no correction is needed."
   },
   "q36": {
    "listing_ids": [
@@ -197,15 +201,15 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory shows her as an ARNP nurse practitioner, but her registry record has no nurse practitioner code, only Registered Nurse (Wound Care) plus physician cardiology and hyperbaric medicine codes that a nurse would not hold, so check her Florida APRN license before keeping or changing the Nurse Practitioner specialty."
   },
   "q279": {
    "listing_ids": [
     "2acb118846c4accec224308e5182e32e3772dd9b9c8cc3b77450fe00e626fbf9@9b41b7e6fefcbb7ccae12634e9431ee766585afa7db82e9c70901b414bb05137"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Both sources describe the same physician (MD) at the same Tampa General address, and vascular neurology versus neurological surgery is a specialty-level difference within one profession, consistent with a neuroendovascular physician practicing in a neurosurgery department, so the listing can stand. Optionally confirm with the office which label members should see."
   },
   "q52": {
    "listing_ids": [
@@ -229,7 +233,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry lists her as an MD in pediatric cardiology, while the directory shows adult Cardiovascular Disease; both are physician cardiology, but pediatric and adult cardiology are separate specialties, so call the office to confirm she sees adult patients (e.g., adult congenital heart disease) before keeping the adult cardiology listing."
   },
   "q57": {
    "listing_ids": [
@@ -244,24 +248,24 @@
     "55e088ba41098fb7304697053162638207057cef549569dc7b99b47e188552b8@ddc858eb5ee34a0e3f8412fed256e739329f531a5f3c3e11a54198cfcf57860a"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The registry lists this MD under Vascular Surgery (2086S0129X), which matches the directory's Thoracic Surgery (Cardiothoracic Vascular Surgery) physician listing as the same profession at a different level of detail, so no change is needed."
   },
   "q117": {
    "listing_ids": [
     "27789bcb0b96554b57c3b01667981fadbdebf62e26ab44f210eb7092c89c26d5@d89de27e0562b778ffd25ba2852dc6e3bb85dce4b3e28cd9cef2df5480a98ad9"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The directory lists Dr. Lefler as a Vascular Neurology physician (2084V0102X), but the registry shows only Diagnostic Radiology and Vascular & Interventional Radiology. That is a different specialty, not the same specialty at a different level of detail, so the listing should be corrected to radiology."
   },
   "q44": {
    "listing_ids": [
     "73b79b2b4fa7d183d39dd8e0b54c905c8cf2916766cae202d0a37163c9d350c4@e9bc920d5b3a06b178195265575b7623e07931df378191c4b899295a1bc2aae0"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory shows Geriatric Medicine under Internal Medicine while the registry lists Family Medicine with a Geriatric Medicine subspecialty. Both describe an MD physician practicing geriatrics, so this is the same profession at a slightly different classification, and no correction is needed."
   },
   "q260": {
    "listing_ids": [
@@ -269,7 +273,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The first name, Tampa address, phone, and nurse practitioner profession all match, but the registry shows the last name Joniak with no record of Brown as another name, so call the office to confirm whether this is a married-name change and which surname is current."
   },
   "q179": {
    "listing_ids": [
@@ -284,16 +288,16 @@
     "20e764fad54c2fb7e5ff7bb76abfb894ed750f771926c9d0ff0ec04f2dbd9972@933d501d22953f6b0216bc7339ce9f781e1574b93f50d5d8be53b17e9cc6b2a2"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory's last name 'Jhenell Forrest' is a compound or married form of the registry's 'Forrest', and the first name Kyra-Anne, the psychiatry taxonomy and the Tampa address all match, so this is the same clinician and the name needs no correction."
   },
   "q99": {
    "listing_ids": [
     "641a4351f96ea088aa8b1d78b39ba70f7afb3d284ad428965d5bf632d36423c4@232345da04012d27aa9d80884388e2cd47a72d2b16df36c954a446dcd11df678"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists this APRN only as an Acute Care and Gerontology Nurse Practitioner, not a Clinical Nurse Specialist, which is a separate APRN role, so the listing's specialty should be corrected to Nurse Practitioner, Acute Care (363LA2100X)."
   },
   "q4": {
    "listing_ids": [
@@ -301,7 +305,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "Both sources describe a DO physician, but the directory shows Family Medicine while the registry lists only Internal Medicine and Hospitalist, so confirm the doctor's actual specialty and whether he sees outpatient members before changing the listing."
   },
   "q40": {
    "listing_ids": [
@@ -340,8 +344,8 @@
     "ea7195797f91383e464523d7755820774cf073f8622f75d511f57a98d0bd9288@61b6bac125ea604cfbaa95aeba5e842ddea1c1ff714a834c240b34fb4eab4753"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The clinician is credentialed as an LCSW and registered only as a Clinical Social Worker (1041C0700X), but the directory shows her as a Mental Health Counselor (101YM0800X), which is a separate license type, so the specialty should be corrected to Clinical Social Worker."
   },
   "q170": {
    "listing_ids": [
@@ -366,7 +370,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The first name, Tampa location and nurse practitioner profession all match, but the last names (Barnett vs. Reyes) are completely different and the registry records no other last name, so a married-name change cannot be confirmed; call the office to verify the clinician's current legal name."
   },
   "q194": {
    "listing_ids": [
@@ -383,7 +387,7 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry lists only an El Paso, TX practice, but that record was last updated in August 2020 and may be stale, so call the Tampa office to confirm whether Dr. Abu Amr still practices at 2901 W Swann Ave."
   },
   "q203": {
    "listing_ids": [
@@ -399,23 +403,23 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory's LMHC credential matches the Counselor specialty, but the NPI registry lists him only as a Clinical Social Worker, so verify with the Florida license lookup or the office which license he holds before changing the specialty."
   },
   "q252": {
    "listing_ids": [
     "724c24b59371b63b61e85f3bb2aca6e4eb4453e9196276460afb1c8f4918b94e@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists this clinician only as a Speech-Language Pathologist (235Z00000X), which matches the SLP credential, but the directory shows an organizational 'Early Intervention Provider Agency' code (252Y00000X), so the specialty should be corrected to Speech-Language Pathologist."
   },
   "q136": {
    "listing_ids": [
     "1e192813c039fe5238325f035f347734f029985c66fec6ccbff2b65db2c368d5@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry was updated in March 2024 and lists this psychiatrist only at Houston, TX and West Hollywood, CA, with no Florida location, so the Tampa listing is likely wrong; call the toll-free number to confirm whether he still sees members in Florida, for example by telehealth, before removing or correcting it."
   },
   "q221": {
    "listing_ids": [
@@ -435,7 +439,7 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry lists only a Basking Ridge, NJ practice, but the record was last updated in January 2020 and may be stale, so call the Tampa office at 813-844-7585 to confirm Dr. Rizk still practices at the FL address."
   },
   "q35": {
    "listing_ids": [
@@ -450,8 +454,8 @@
     "8cf4dfc25dde6c794563f5b9c5dea9b7df3fefe9f1561e33754799e7f7ea3fa0@3ca1aed324b8d3228d30a09a4e2d1381541d3f14874fe8d665af1de68292668c"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The unusual first name Khussbu, the optometry taxonomy, the address and the phone all match the registry, so the Patel/Shah difference is most likely a married-name change for the same person; consider updating the listing's last name to Shah after confirming with the office."
   },
   "q253": {
    "listing_ids": [
@@ -459,7 +463,7 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry lists only an Illinois practice (Eldorado, IL), but the record was last updated in April 2019 and may be stale, so call the Tampa, FL office to confirm whether Dr. Dickinson still practices there."
   },
   "q158": {
    "listing_ids": [
@@ -474,8 +478,8 @@
     "f6fd100412cfc6072316e66117a5f512f467c0089f4869bca7b47901dd63cebc@d661de885b1f57d1f1bb18ed167c7c32d9ed04ec78669925936509fd33172a56"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The clinician is licensed as a clinical social worker, shown by the LCSW credential and the registry taxonomy 1041C0700X, but the directory lists her as a Mental Health Counselor (101YM0800X), which is a separate license type, so the specialty should be updated to Clinical Social Worker."
   },
   "q251": {
    "listing_ids": [
@@ -483,32 +487,32 @@
     "724c24b59371b63b61e85f3bb2aca6e4eb4453e9196276460afb1c8f4918b94e@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name \"Maria Buoni, Tina\" is the registry's Tina Buoni with an extra first or middle name of Maria, and the specialty and address also match, so no name correction is needed."
   },
   "q149": {
    "listing_ids": [
     "3a4472b4155335a68320ae0e3db7b850a91854e51f03c5b8cb8f7ea131085d9e@bcbdd9de7d49a0fd385eeb6351b22cd9eea62b47f10e685d4d4f8e6feea19d9e"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The registry lists this MD only under a trainee (resident) code and the generic Specialist code, which is the same physician profession at less detail and does not contradict the Dermatology listing, so no specialty change is needed."
   },
   "q167": {
    "listing_ids": [
     "c92a967a848c5b113f6373d91dd4098b23ecb21da9cd421a29b4b554bd07cab5@d6003e053961db6d2b5113182d0eb054b95d3e1e5cdd543dfd14b30ef920cdbd"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Dr. Baines is an MD registered in otolaryngology with an otolaryngic allergy subspecialty and practices at Florida ENT & Allergy at the listed address, so the allergy physician listing describes the same physician practice at a different level of detail; no correction is needed."
   },
   "q247": {
    "listing_ids": [
     "c95a895602f7c97693d67bfe360aa5693a6999c65d799b82afdebc494c49edde@a9b1cfeb049a369db247f31c1b1367b40710eb738251defb5561ab9b8b3baf11"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Both sources describe a DO physician practicing neuromuscular medicine; the directory files it under Physical Medicine & Rehab, while the registry files it under Neurology. The specialty shown to members is accurate, though the code could optionally be updated to 2084N0008X to match the registry."
   },
   "q223": {
    "listing_ids": [
@@ -516,7 +520,7 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry shows only a Bronx, NY practice, but it was last updated in February 2022, which may be too old to confirm a move; call the Tampa office to verify she still practices there."
   },
   "q37": {
    "listing_ids": [
@@ -539,8 +543,8 @@
     "a4cd217d4dcc6b8a633389ae9cada22dc3a1c44eb1096500bcfd50403a0733ce@7e66fa7d86fee41e6e13c4861c78a6e8a76fc29062ce62d72210bc60fc200ca5"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name 'Senjonovs, Nil' looks like a typo of the registry's 'Nils Semjonovs' (m/n swap and dropped final s), with a matching Physical Therapist taxonomy in the same Tampa-area region, so this is the same clinician; correct the spelling to 'Semjonovs, Nils'."
   },
   "q278": {
    "listing_ids": [
@@ -555,8 +559,8 @@
     "48895a5e257f4b050d0baf03c5b453f93a879aa86f61886c245823e50568b970@f204a56d388f3f6bb05dfe1c7f340ba226ecfeeae8593ca63426a5752bccd3f1"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The directory lists this MD as a student in a training program, but her registry record (updated October 2025) shows her as a Physical Medicine & Rehabilitation physician at this same Dale Mabry address, so the listing appears to reflect an outdated training status and should be updated to PM&R."
   },
   "q271": {
    "listing_ids": [
@@ -607,8 +611,8 @@
     "5d77b5e03ec81e2f47c13f165a2beff27e09e6df5d40765bf5104b619ad5f12b@3c9ec630ba5aa048d9126b6b0cdb2a049dc5f6c93f78b6ccee763f8bc90ad336"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory lists urogynecology/reconstructive pelvic surgery under the urology code, while the registry lists the same subspecialty under OB/GYN; this is the same physician subspecialty filed under a different parent board, so no specialty correction is needed."
   },
   "q157": {
    "listing_ids": [
@@ -642,8 +646,8 @@
     "83c87b0fd322555e26851ef9b4c602682e635fc089820cf52928a0b0279098f4@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The NPI registry was updated in December 2025 and lists this child psychiatrist only at practice locations in Connecticut, Virginia and Pennsylvania, with none in Florida, so the Tampa listing is likely outdated; confirm with the provider before removing or correcting the location, since the toll-free number may point to a telehealth group."
   },
   "q43": {
    "listing_ids": [
@@ -690,8 +694,8 @@
     "0e7fe12258e506ccb57f21325c0b9aabfba0191a0f4b10b103a6089a44de0946@ff9896354c24a974c4e8ef24789c11f4bd07a68847ccb77f11cd7e7afcf7fa91"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists Dr. Pink only as Family Medicine. Vascular surgery is a separate surgical specialty, not a more detailed version of family medicine, so the Vascular Surgery listing is likely wrong and should be confirmed with the office and corrected."
   },
   "q91": {
    "listing_ids": [
@@ -717,8 +721,8 @@
     "0edd1d8ceaa66a0b9a80e2d0d1247b95c3e3756bc2a59cba16cab9ce709f5481@741ef7aae59dc0a3befcef81f349c689bb8880ddd4b4528f3ea610a0eafea633"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists this clinician as a Speech-Language Pathologist (consistent with the ST credential), but the directory shows her under Early Intervention Provider Agency, which is an organization type rather than her profession, so the specialty should be updated to Speech-Language Pathologist (235Z00000X)."
   },
   "q155": {
    "listing_ids": [
@@ -726,8 +730,8 @@
     "f1f12b7f698a836def08d0eb84a9ee680b91ee5bd82a0206d9e48fe65c67dc9e@038e4177eb2a6bfd89fbbab0e60495bfc756f7a68b5893d45342276ca6f70d88"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name \"Allen Dy, Marc\" is the same person as registry \"Marc-Allen Dy\" with the hyphenated first name split differently, and the credential (APRN, nurse practitioner) and Tampa, FL location match, so no name correction is needed."
   },
   "q134": {
    "listing_ids": [
@@ -758,8 +762,8 @@
     "2239b1fb3f38de9dd7ee560fc871a6a0d6311c71133ab584938f2a0e6080691e@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists this individual only as an Occupational Therapist (225X00000X), matching the OT credential, but the directory shows her under the organizational code 'Early Intervention Provider Agency' (252Y00000X). The specialty should be updated to Occupational Therapist."
   },
   "q104": {
    "listing_ids": [
@@ -767,7 +771,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The first name and nurse practitioner profession match, but the registry lists the last name as Sussman with no other last names recorded, and the practice address is different. This could be an unrecorded married-name change or a mismatched NPI, so call the office to confirm the clinician's legal name and NPI."
   },
   "q74": {
    "listing_ids": [
@@ -782,8 +786,8 @@
     "329207d05f3af147c8940e2a018e5431a897ca361fddef0c89a1b06c366ad69f@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The listing reads as last name \"Dale Olaes\", first name \"Edmun\", which matches registry name Edmun Olaes with a likely compound surname or extra name part, and the taxonomy and Tampa address also match, so no name correction is needed."
   },
   "q45": {
    "listing_ids": [
@@ -815,8 +819,8 @@
     "43ef80f007fbcf13e931bb684d7f52ceb9480e8da2537af7064475876c1a6135@21c43a6aa85cd72073be0e6817ff9fe39dc073f93376bce81c1fe1beea2eaa53"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry, updated September 2025, lists Marcell Valentine only as an Adult Health Nurse Practitioner, but the directory shows an MD orthopedic surgery physician, which is a different profession. Verify the clinician's credential and correct the specialty and the MD suffix."
   },
   "q246": {
    "listing_ids": [
@@ -824,7 +828,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "Both sources describe an MD physician, and sleep medicine is a plausible subspecialty for a child neurologist, but the directory files it under Family Medicine while the registry lists only Child Neurology, so confirm with the office whether she practices sleep medicine and recode it under Neurology if so."
   },
   "q69": {
    "listing_ids": [
@@ -840,7 +844,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory's LCSW credential matches the Clinical Social Worker specialty shown, but the registry lists her only as a Clinical Psychologist, a different profession. Verify her license type with the Florida licensing board or the office before changing the listing."
   },
   "q159": {
    "listing_ids": [
@@ -856,8 +860,8 @@
     "b474d4af97dcbf03bc721467a4499bb198e4d0c375e0df414580921960bd8679@038e4177eb2a6bfd89fbbab0e60495bfc756f7a68b5893d45342276ca6f70d88"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory's 'Acosta Giraldo' is a compound Hispanic surname that includes the registry's last name 'Acosta', and the first name Tahiana and the nurse practitioner taxonomy both match, so this is the same clinician."
   },
   "q42": {
    "listing_ids": [
@@ -866,7 +870,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "Both sources show a physician (MD), but the registry lists only Anesthesiology\u2013Critical Care Medicine while the directory shows Pulmonary Disease, a different board specialty that overlaps only through critical care, so the office should confirm whether he actually practices pulmonology."
   },
   "q47": {
    "listing_ids": [
@@ -914,8 +918,8 @@
     "9963fdb662b434288eae742005ade5a90f2e86ad502ad54dbf6898c9e27f3672@bc7b5b7524fa46652b8d73504eea2f219e3fea3423be5418d8afc981fc62a6c8"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name 'Kirtikumar Patel, Komal' matches registry Komal Patel; 'Kirtikumar' is likely a father's or middle name folded into the last name, and the specialty, address and phone all match the same rheumatologist."
   },
   "q211": {
    "listing_ids": [
@@ -978,16 +982,16 @@
     "96ded3f847bbddfad14e38b8ed68f357ae1386d8279e1e374100a02a06a1ca6f@91c095b282dcaee24e9c36b5aa9ccb38701265d44d4863c9ea783ec73e911ef1"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory and registry both describe an MD physician; the registry record dates from 2015, when he was registered as a trainee in internal medicine, which fits later neurology practice, so the Neurology Physician listing is consistent with his profession."
   },
   "q219": {
    "listing_ids": [
     "0d2a239d8ca295118def95ebb1d564b5b1253ac9f591fa56ff1bac65c516c3c8@cc25723c8de3ed5105eb8949bc6e27eee71996a4c73d921f683f28923934ac55"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "\"Foreman\" vs \"Forman\" is a one-letter spelling difference for the same Sara at the identical Tampa address, phone, and Nurse Practitioner taxonomy, so this is the same clinician; confirm which spelling is correct and fix it if needed."
   },
   "q280": {
    "listing_ids": [
@@ -1002,8 +1006,8 @@
     "debbbb672c074fb4abf56398b500e9755df22a6f534513f8ad814f8ca8397398@585fc9caa8cf24d45f13ac84ed9c3fc3545c824b41e71b025c05a6c25f9e3dc3"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Both sources describe an MD practicing sports medicine. The directory uses the internal medicine sports medicine code while the registry lists orthopaedic surgery sports medicine, so the profession and focus match, though the code could be updated to 207XX0005X."
   },
   "q154": {
    "listing_ids": [
@@ -1012,31 +1016,31 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry lists only New Haven, CT practice locations for this clinician, but the record was last updated in July 2021 and may be stale, so call the Tampa office to confirm whether Jaime Kramer still practices there; separately, note that the listing shows a physician specialty (Gynecologic Oncology) for a clinician registered as a Physician Assistant."
   },
   "q198": {
    "listing_ids": [
     "01dfc72288e5dfb0a07c0b72b84ae13619645bddf877b40f608ba63f4a739e6b@5f308a3f70c2020a1cc9740c495f55b46eddee3154ae9b46065ae241cdd0188e"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The NPPES record was updated in June 2024 and lists only a Houston, TX practice location, so the clinician has likely moved and the Tampa, FL listing should be verified and probably removed or updated."
   },
   "q206": {
    "listing_ids": [
     "6d33a71a6cc599da7bfe54c2c6dc5cf5f5c132538831cb054fc949f14e429bd2@038e4177eb2a6bfd89fbbab0e60495bfc756f7a68b5893d45342276ca6f70d88"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Both sources describe an MD general surgeon. The registry lists Surgery and Trauma Surgery while the directory shows Transplant Surgery, which is a different subspecialty within the same surgical profession, not a different profession."
   },
   "q133": {
    "listing_ids": [
     "900ccc497bf59aedd4454d5bba3387b98216c1776370e8f677a3dc6718d2d9f5@c23e28a0f98d339e05a1a14a2999d775257e7eb65526d158af550ef1344b760f"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists Aarcha Jacob as an Allergy & Immunology physician (207KA0200X) practicing in Bradenton and Sarasota, while the directory shows her as a Family Nurse Practitioner with an NP credential, which is a different profession. Verify her credential and specialty with the practice and correct the listing."
   },
   "q272": {
    "listing_ids": [
@@ -1051,8 +1055,8 @@
     "c7cb5d378bcaf0f2a73f835e0bc52c9ba5a7f19f7f2d85d5028dd17628757c1d@628ea2c8429eb27e656b735e6ca4c415e333608efe83a155fd74f2c0af39f0f0"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists Natalie Mikkelson as an individual Speech-Language Pathologist (235Z00000X), which matches the SLP credential in her name, but the directory shows her under the organizational code Early Intervention Provider Agency (252Y00000X); update her specialty to Speech-Language Pathologist."
   },
   "q50": {
    "listing_ids": [
@@ -1067,16 +1071,16 @@
     "69d5a1c61cb520f15ca478ae7120017b8ca49e520121cb1f57c87de0dcb5f0a5@2f3eba0ccf91700767b16e3585ed785b5b1def7a1c4dd9b93061891a408f2728"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The listing's DO credential makes her a physician, and the registry's 'Student in an Organized Health Care Education/Training Program' code is the generic code used by residents and fellows, so this is the same profession; the registry taxonomy likely just wasn't updated after training ended, and no directory change is needed."
   },
   "q67": {
    "listing_ids": [
     "d9513afa741d68e4206a300bdb3c3fa5517fea143d8394e3d36c968be54d4f8f@c0ae6233071ad4ebda7936f9dcbab2688551d605c2358a87e385dda53864ddd5"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory lists Saintania with Amilcar as a middle name and Pierre as the last name, which is consistent with a married surname added to the registry's maiden name Amilcar; the first name and psychiatric NP taxonomy match, so this is the same clinician."
   },
   "q143": {
    "listing_ids": [
@@ -1100,8 +1104,8 @@
     "e18107c422eb83227ced3631567962da2e081ea014d3eb9673d591364a7f946e@d4c27e3d1dc088c17e05bc34108ed1bb7c38a5cd9a2e728108aab2027a3519ea"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The registry lists this ARNP as an Advanced Practice Midwife, and the directory shows Midwife, which is the same profession at a less specific level, so no specialty correction is needed."
   },
   "q46": {
    "listing_ids": [
@@ -1118,7 +1122,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The listing's APRN credential matches the Pediatric Nurse Practitioner specialty, but the registry lists her only under the physician Pediatrics taxonomy, so check her state license to confirm whether she is a nurse practitioner or a physician before changing the listing."
   },
   "q148": {
    "listing_ids": [
@@ -1133,8 +1137,8 @@
     "f1737dd56710a7edf4c13331b9e36e16dd86001271ff671ada0a2ffbec1d9689@f712f57d25d7dd414f2e2dfb910afce4dbb308dab945f25f70f49cca8a036d2c"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The NPI registry was updated in March 2025 and lists only an Austin, TX practice location for this nurse practitioner, so she has likely moved and the Tampa, FL listing should be verified and removed or updated."
   },
   "q22": {
    "listing_ids": [
@@ -1151,8 +1155,8 @@
     "4aad74dcc23e455d3ba0e5c4b5a870d0b776b4f8e853e424085f45e387f0a466@1225d90c15f69cc601e27db2604286aa1ae66a564238aa3a7a0ad4c6cefdf004"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists this APRN only as a Nurse Practitioner (Acute Care and Gerontology), but the directory shows her as an Adult Health Clinical Nurse Specialist, which is a separate APRN role. Update the listed specialty to the matching Nurse Practitioner taxonomy, or confirm with the office whether she also holds a CNS certification."
   },
   "q185": {
    "listing_ids": [
@@ -1175,8 +1179,8 @@
     "bbe138bf7208906afe53a1e6ddda9c8817d965168b2d6cd4fa079db21b50195e@dc915add867097a25df17e525b74c76e36170bf6fc567935dd06ee2714c8ad9f"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name 'Seidl Denick, Kristen' is the same person as the registry's 'Kristen Seidl-Denick'; the only difference is the hyphen in the compound last name, so no name correction is needed."
   },
   "q239": {
    "listing_ids": [
@@ -1191,8 +1195,8 @@
     "3c66d40addd5ba9215b2eade55323038a0e047593c8b8444a28dd40543eae929@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry record, updated in April 2022, lists this physical therapist's only practice location in Worcester, MA, so she has likely left the Tampa, FL office; confirm with the office and remove or update the listing."
   },
   "q267": {
    "listing_ids": [
@@ -1200,7 +1204,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The first name, nurse practitioner profession and Tampa General campus all match, but the registry's last name is Lancaster rather than Nowicki and no former last name is on record. Contact the office to confirm whether this is a name change, and if so update the listing to the current legal name."
   },
   "q240": {
    "listing_ids": [
@@ -1215,8 +1219,8 @@
     "fb4d509acef58a084a379f6feae2cf0d780381d766ca22a6db559142f7bf4863@9b41b7e6fefcbb7ccae12634e9431ee766585afa7db82e9c70901b414bb05137"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory's \"David Bennett, Robert\" matches registry Robert Bennett at the same Tampa address with the same colon and rectal surgery taxonomy, so the extra \"David\" is most likely a middle name misplaced into the last-name field; consider correcting the name format to \"Bennett, Robert\"."
   },
   "q227": {
    "listing_ids": [
@@ -1266,8 +1270,8 @@
     "da48f7218d709b746125c2a647f5ad82796af6583781271164bd74381b19d2c3@5aa3a51281ac32cbaceba577af784268cd1ce8b5ae8b0aba09bbd30b88fed2bd"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists Dr. Liu only as a Neurological Surgery physician, which is a separate specialty from the Urology shown to members rather than a more detailed version of it, so the office should be asked to confirm the correct specialty and the listing updated."
   },
   "q230": {
    "listing_ids": [
@@ -1275,7 +1279,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "Both sources show an MD primary care physician, but the directory lists Family Medicine while the registry lists only Internal Medicine, which are distinct specialties (family medicine also treats children), so confirm her board specialty with the office before changing the listing."
   },
   "q27": {
    "listing_ids": [
@@ -1299,7 +1303,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory shows an LCSW and Clinical Social Worker, but the NPI registry lists only Mental Health Counselor in a record last updated in 2016, so check the state license to confirm whether this clinician is a licensed clinical social worker or a mental health counselor."
   },
   "q114": {
    "listing_ids": [
@@ -1315,24 +1319,24 @@
     "c7238ce3982e454ece78c803699cc8fd7508d57cc06997f6cb86e58e2f0f452c@ea05ad72a89674af301bee0112f5e13a0c4a39e926eeac4ac23673807abf77db"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name \"Anne Yavelow, Michelle\" matches registry Michelle Yavelow, with \"Anne\" likely a middle or compound first name placed in the last-name field, so it is the same person, but the analyst may want to tidy the name formatting."
   },
   "q238": {
    "listing_ids": [
     "48570d764d7f84268127faa8d8e25cb8400a22dd4e019cd4a9ad3cf6edb9bc28@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The listing reads as last name 'Marie Gray', first name 'Violet', which matches registry clinician Violet Gray with the same Family Nurse Practitioner taxonomy; 'Marie' is most likely a middle name or part of a two-word surname, so no name correction is needed."
   },
   "q175": {
    "listing_ids": [
     "df99724ab089cb9aeee1b2ba1b7ee493d275f130a71623665cbe8c343719dc2b@3c9ec630ba5aa048d9126b6b0cdb2a049dc5f6c93f78b6ccee763f8bc90ad336"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory shows the urology-board version of Urogynecology and Reconstructive Pelvic Surgery and the registry lists the OB/GYN-board version of the same subspecialty, so this MD is the same physician specialty at a different board pathway and no correction is needed."
   },
   "q177": {
    "listing_ids": [
@@ -1358,8 +1362,8 @@
     "bd0f52014106c72677adc3d528ba87503fa88c2c82ff16bc364551e90d885226@4c2937b0373dbf280292c262970c2c3dd0adcd1cae86b437a497e279d04a6659"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Both sources describe an MD surgeon. Plastic surgery is a surgical specialty that commonly follows general surgery training, so the registry's generic Surgery taxonomy is the same profession at a different level of detail and no specialty correction is needed."
   },
   "q163": {
    "listing_ids": [
@@ -1383,23 +1387,23 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory lists Melissa Joseph as an APRN and Nurse Practitioner, but her NPI registry record shows only physician taxonomies (Family Medicine and Interventional Pain Medicine), so check her state license to confirm whether she is a nurse practitioner or a physician before changing the listing."
   },
   "q132": {
    "listing_ids": [
     "1dbdb5a2b7a14a21dd3a2b28350649edf8465eaa538719a091a7c1c4f18e0c62@2412252c8cf150a7ff2979b00db38e4df9b76ba87b1ea97a383c504b059bfab6"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The listing appears to show Lauren Daneman with her middle name (Elizabeth) and former last name (Walter, which the registry records as an other last name) folded into the last-name field; specialty, address and phone all match the registry, so this is the same clinician and only the name formatting needs cleanup."
   },
   "q166": {
    "listing_ids": [
     "4e7109a0e30f6867de7df050ec8d9bd27071a2e9303470b6e914111d49912f23@2f3eba0ccf91700767b16e3585ed785b5b1def7a1c4dd9b93061891a408f2728"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name \"Anne Quinn, Rachel APRN\" appears to be a formatting variant (likely a middle name or field-order issue) of registry clinician Rachel Quinn, with matching first and last names, nurse practitioner taxonomy, address and phone, so it is the same person; consider cleaning up the name format."
   },
   "q53": {
    "listing_ids": [
@@ -1407,16 +1411,16 @@
     "d5de081ce4fc0793cc7b6ce2fb15e17977beaaa9bede9d213c9ef9f263b00ce1@394aedeef6e84478dedfb8f69d7abf2e03974b528cf9206559832dc835133515"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Both sources describe an MD physician, and obesity medicine plausibly fits a surgeon who treats obesity (bariatric surgery), so no change is required; optionally recode from the OB/GYN obesity medicine code to a surgery-based code to match the registry."
   },
   "q41": {
    "listing_ids": [
     "7eed7c3b061df901ca6d1c7ee941644028e26445938b08cd5bf2f958b8219794@6cb4eb0192e575b0f468e8e10a107109886936ac7e5891cc5b5e31fcb401603f"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Dr. Rosenthal is an MD registered in Internal Medicine and listed as a Family Medicine PCP, so he is the same profession and both are adult primary care; the label differs, so consider updating it to Internal Medicine, though the 2007 registry record is old."
   },
   "q128": {
    "listing_ids": [
@@ -1441,31 +1445,31 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The first name and the counselor licensure match, but the directory's last name Yurko differs from the registry's Peguero and the registry lists no other last name, so call the office to confirm whether this is a married or changed name before treating it as the same clinician; separately, the Massage Therapist specialty does not fit this LMHC's counselor registration."
   },
   "q90": {
    "listing_ids": [
     "d5cedf7c9774511fed404ef7b90349691f89eca57f791666e35687608e4cc43c@0ee68ec40325d9bc755a5e90df458da996ae2c367be3cdfd6c9201809db8d27d"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The clinician is an MD registered under the general Surgery taxonomy, and the listed plastic surgery within the head and neck is a surgical physician specialty at a finer level of detail, so the profession matches and no correction is needed."
   },
   "q108": {
    "listing_ids": [
     "2f6f2d79d03d46c0d3c93a1e7d051dcbd22a0c01cbfe2049c1182a32c39a4d9f@3ad728b4f40dce5f5a774fc5f78ee836a0ee6a6ea0b5aa0aab7c91bbd2c544aa"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory's last name 'Gardena Flores Saldana' contains the registry's 'Flores Saldana' plus an extra surname, which fits a compound or married Hispanic surname; the first name, clinical social worker taxonomy and Tampa suite address all match, so this is the same person and no name correction is needed."
   },
   "q168": {
    "listing_ids": [
     "664b9bd663e371b99751ccba43ecaf450a02aa3cb92eae559ae3741627c0f7ac@d6003e053961db6d2b5113182d0eb054b95d3e1e5cdd543dfd14b30ef920cdbd"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory lists Plastic Surgery Within the Head and Neck, and the registry lists this MD as an Otolaryngologist subspecialized in Facial Plastic Surgery, so both describe the same physician specialty at different levels of detail."
   },
   "q78": {
    "listing_ids": [
@@ -1554,7 +1558,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory lists last name Margaret but the registry shows Erin Reilly with no other last names on file; the middle initial R could be a maiden name Reilly kept after marriage, so call the office to confirm her current legal last name before changing the listing."
   },
   "q59": {
    "listing_ids": [
@@ -1562,7 +1566,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory shows Mental Health Counselor with an LMHC credential, but the registry lists only Clinical Social Worker, a different license, and the registry record was last updated in 2007 and may be stale, so check the Florida license board or call the office to confirm which license she holds."
   },
   "q95": {
    "listing_ids": [
@@ -1617,8 +1621,8 @@
     "a0f3848c7a7107eee51553a040da06cd94e680f6e2a312b4ad81416a6363f9bf@fac7ef5eb42d95ddcc826d95c00cbbaa719ca34b1bdca86cd2d85eb71623d088"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "Vonda Roath is a licensed mental health professional (LMHC credential in the listing, registered in NPPES as a Clinical Social Worker), but the directory shows her as a Massage Therapist, which is a different profession, so the specialty should be corrected to a behavioral health counseling specialty."
   },
   "q169": {
    "listing_ids": [
@@ -1634,7 +1638,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The listing shows Clinical Social Worker, which matches the LCSW credential in the name, but the registry record (last updated 2007) lists only Counseling Psychologist. Check the state license to confirm whether this clinician is a social worker or a psychologist before changing the specialty."
   },
   "q92": {
    "listing_ids": [
@@ -1658,7 +1662,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The first name, clinical social worker taxonomy, Tampa Dale Mabry Hwy area and phone 833-769-3524 all match, but the registry last name is Jones rather than Kirksey and no other name is on file. This is likely a married-name change, so confirm the clinician's current legal last name with the office and update the listing if needed."
   },
   "q288": {
    "listing_ids": [
@@ -1673,8 +1677,8 @@
     "246da49db0aa3a5a8de68e28ba4eee70ed1fd0f7c9c9667c8faf502b0a0b6e73@ee5ca414f8d1ed723a49aafcb57c0b080f02a7d5c167ba6699b5c866961f9386"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The clinician's credential is LCSW and the registry lists only Clinical Social Worker (1041C0700X), so the listing's Mental Health Counselor specialty (101YM0800X) is a different license type and should be changed to Clinical Social Worker."
   },
   "q178": {
    "listing_ids": [
@@ -1682,15 +1686,15 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory lists her as a Nurse Practitioner with an ARNP credential, but her registry record lists only a physician taxonomy (Internal Medicine, Infectious Disease) at the same address, so call the office to confirm whether she is an NP or a physician before changing the specialty."
   },
   "q24": {
    "listing_ids": [
     "917ad74d7545e448bbba0655a79362e90f1e7e2af84aec7973f97fe545756e05@378e78dbff97bb8e4569580ed7ae2d856c9be60033e7c2701be685fdddd58401"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The clinician is credentialed as an LCSW and registered in NPPES only as a Social Worker (104100000X), but the directory lists them as a Mental Health Counselor (101YM0800X), which is a separately licensed profession, so the specialty should be corrected to Social Worker/Clinical Social Worker."
   },
   "q218": {
    "listing_ids": [
@@ -1705,8 +1709,8 @@
     "e833636da8a738bb55b88d499be829f247d1dbe71cbaaf1805399e732d2f0b3c@7e880416dbf663fe308bf7427ed26753c8dae06a7dcd63663d0a49aa6a6ee543"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry and the CCC-SLP credential show an individual speech-language pathologist (235Z00000X), but the directory lists her under the organizational code Early Intervention Provider Agency (252Y00000X), so the specialty should be corrected to Speech-Language Pathologist."
   },
   "q11": {
    "listing_ids": [
@@ -1721,16 +1725,16 @@
     "e74e1c2a8f18274a1cf4fbb5cd958f61da32a396656fb1bfab82aa346863b59e@090a41108a5143968afe175c3dcd8ca7bc30128c7a38f8899fbd06523e08ebe6"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name \"Suzanne Thelin, Camille MD\" is the registry's Camille Thelin with fields out of order (\"Suzanne\" is likely a middle or second last name), and the specialty and Tampa address also match, so this is the same clinician and only the name formatting needs cleanup."
   },
   "q2": {
    "listing_ids": [
     "b6d696771c7683591d9f06e937018037c0791772e13da02b17832917c6371974@328dbfba8e74f74aa6f046462a9c75dc2e47e96e823d91ab2894fb891a212984"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The first name, mental health counselor taxonomy, Tampa location and phone number (8135861414) all match the registry, so the different last name (Huertas vs. Cossia) most likely reflects a marriage or name change for the same clinician; confirm which last name she currently uses so the listing shows it."
   },
   "q197": {
    "listing_ids": [
@@ -1738,7 +1742,7 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry lists only a Chicago, IL practice, but that record was last updated in December 2021 and may be stale, so call the Tampa office to confirm Dr. Fisher still practices at 701 N West Shore Blvd."
   },
   "q84": {
    "listing_ids": [
@@ -1753,8 +1757,8 @@
     "7bbd71c82cb4179d0ee348b07546e980ffe74b2006a45f7893f5ccc2db0a46ba@26ef92c14489e1065caa77dbbebee5a151f914047d4058c60eedfb2215e28b59"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory lists pain medicine under PM&R, while the registry shows Dr. Lubin, an MD, as a pain medicine physician under Anesthesiology (208VP0000X, 207LP2900X); both describe the same physician pain-medicine specialty at a different subspecialty path, so no change is needed."
   },
   "q70": {
    "listing_ids": [
@@ -1762,7 +1766,7 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry's only practice location is a New York training program and it still lists him as a student, last updated May 2023, so it may simply predate a move to Tampa after training; call the Tampa office to confirm he practices there."
   },
   "q102": {
    "listing_ids": [
@@ -1770,7 +1774,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry lists this NPI as Shannon Ghattas, not Shannon Munz, and records no former last name, so a marriage name change cannot be confirmed. The registry also shows a different specialty (Family NP vs. Psychiatric NP) and only a West Palm Beach location, which raises the possibility that the NPI belongs to someone else. Call the Tampa office to confirm the clinician's current legal name and NPI."
   },
   "q150": {
    "listing_ids": [
@@ -1779,7 +1783,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory's last name (Irizarry) differs entirely from the registry's (Hurtado), and the registry lists no other last name, though the first name, nurse practitioner role, Tampa General address and phone all match. This may be a married-name change or a different NP at the same hospital, so contact the office to confirm which name belongs to this NPI."
   },
   "q18": {
    "listing_ids": [
@@ -1795,16 +1799,16 @@
     "08d029d2e739cf62a85a2d9d35cc5d56f3fdcf3c1b9a96c51370265be72cc531@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists Dr. Wilson only as a Neurological Surgery physician, but the directory shows him as a Neurology Physician; these are distinct specialties rather than the same one at a different level of detail, so confirm with the office and correct the listed specialty."
   },
   "q160": {
    "listing_ids": [
     "fca82b77e2967a25e3db8a87b00d7115246ecf434c0fd69a35bcaaec208fe3a6@996ae98de102a926a77e07e64b3306828e958abf08b23ae45f686f96b6f45310"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists this APRN only as a Women's Health Nurse Practitioner (363LW0102X), but the directory shows her as a Women's Health Clinical Nurse Specialist (364SW0102X), which is a different APRN role, so the specialty should be changed to Nurse Practitioner, Women's Health."
   },
   "q226": {
    "listing_ids": [
@@ -1813,8 +1817,8 @@
     "1866a0009d9ff3b75be3934509887c64703880fb6a3b592907c4a2074fa8c2f0@d4c27e3d1dc088c17e05bc34108ed1bb7c38a5cd9a2e728108aab2027a3519ea"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The listing appears to be in \"Last, First\" format, and it matches registry clinician Ryan Hidalgo, with the same urogynecology specialty and the same 2 Tampa General Cir address; \"Jeremy\" is likely a middle name placed in the last-name field, so only the name formatting needs cleanup."
   },
   "q61": {
    "listing_ids": [
@@ -1829,24 +1833,24 @@
     "ac8a6b16b4d512482fe9a6701bb2364de9c139eaae373747b5ed8f6454e1f1d5@933d501d22953f6b0216bc7339ce9f781e1574b93f50d5d8be53b17e9cc6b2a2"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The listing's name is just jumbled: Chiappone and Nicholas match the registry, Robert is likely a middle name, and the taxonomy, Kennedy Blvd address and phone all match, so this is the same clinician (consider cleaning the name format to Nicholas Chiappone, APRN)."
   },
   "q140": {
    "listing_ids": [
     "6d885370a78551bbe50d3db8309673f975bb454cebaf5fd4191438afd7e84b6c@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The NPI registry, updated 2026-07-15, lists this psychiatrist only at practices in NJ, PA and VA and none in Florida, so the Tampa, FL listing is likely outdated; confirm with the provider and remove or correct the address."
   },
   "q190": {
    "listing_ids": [
     "89a3a328c84384c945b9b3882ee8cb9ae21e155aba8380187dffc1abde93b84c@5a3231050a615ef4a15e2ec381a412af25cbb43ebaa6d17cc0723f085b524166"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Both sources describe a Pain Medicine physician (MD): the directory files him under the Physical Medicine & Rehabilitation pain subspecialty, while the registry lists him under the Anesthesiology pain subspecialty, so this is the same profession at a different level of detail and the listing can stay as is."
   },
   "q83": {
    "listing_ids": [
@@ -1869,8 +1873,8 @@
     "ab2bcf5d0551ef1d282089d3742eb4b2ceb7102b1dd99bcb533e8acd941c6fee@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The NPI registry record was updated recently (2026-06-11) and lists practice locations only in Pennsylvania and Virginia, with none in Florida, so the Tampa, FL listing is likely outdated; confirm with the provider before updating or removing it."
   },
   "q129": {
    "listing_ids": [
@@ -1894,8 +1898,8 @@
     "fd7d8165271e2a09282fef73d38baaf7c1ff2f467c1c7bd84fdc56e4696ea349@116e830d16e4d6116747aa5b0bccd54461db861ee32af8a19254a44743dbb097"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The registry lists this MD under Pain Medicine and Interventional Pain Medicine, so showing him as a Pain Medicine physician matches his registered specialty and needs no change, even though the directory files it under the anesthesiology pathway rather than internal medicine."
   },
   "q200": {
    "listing_ids": [
@@ -1903,7 +1907,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory lists him as an LMHC and Mental Health Counselor, but his only registry taxonomy is Clinical Social Worker, a different license. It isn't clear whether he holds both licenses or one source is wrong, so confirm his actual license type with the office or the Florida licensing board before changing the specialty."
   },
   "q98": {
    "listing_ids": [
@@ -1919,24 +1923,24 @@
     "f06278c151f9d049d3b33be1092c145fbc84cd6f96dc3b29e3d9bc8a119a4599@7563f52f80bd7fe3d3abb1d9015ca9f10f1b1bfd8016a0e007c6d6540654de6f"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The directory lists her as a Mental Health Counselor, but her PsyD credential and her registry taxonomy (Clinical Psychologist, 103TC0700X) show she is a psychologist, which is a different profession, so the specialty should be corrected to Clinical Psychologist."
   },
   "q213": {
    "listing_ids": [
     "d1e2ae6e6524ae53cbeea3bf56f902fb87cd90889aa7cf8781ccee15df4c249d@d641175beb944753abbfff144e61ea55d1188b4a83055a449a8826713fdcedd6"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists Dr. Bricoune only as a Neurological Surgery physician, but the directory shows her as Neurology (2084N0400X), which is a separate specialty rather than a narrower or broader version of hers, so the listing should be checked and likely changed to neurosurgery (207T00000X)."
   },
   "q6": {
    "listing_ids": [
     "3f7bcf68030bd1d612176e582a9b5f30c77290c95606f8eebda1997f56d00704@ddcaaf7f55a185d0460d298a86bf44ee850bf20315d50a9571625261d161ccf2"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Grant Neely NP and registry Grant Neeley, a Family Nurse Practitioner in Florida, are the same person; the last name differs by one letter, so correct the directory spelling to match the registry (Neeley)."
   },
   "q145": {
    "listing_ids": [
@@ -1953,7 +1957,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory lists her as an LCSW and Social Worker, but her NPPES record lists only Mental Health Counselor (101YM0800X), which is a different license type, so check the Florida license lookup to confirm whether she holds an LCSW or an LMHC before keeping or changing the specialty."
   },
   "q64": {
    "listing_ids": [
@@ -1961,7 +1965,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory lists an LCSW credential and shows Clinical Social Worker, but the registry has him only under the generic Counselor taxonomy, which is a different profession. Since the registry was last updated in 2018, check his Florida license type (LCSW vs. LMHC) to confirm which specialty is correct."
   },
   "q54": {
    "listing_ids": [
@@ -1986,8 +1990,8 @@
     "a8c696bfc0c5a50f92fed41f65b0c7c40792c40dedac197dc08d55a2d9df7e5d@83a20307337d94d393b0c333032875e91fe35fa400e5430e882b826a8e0dd8d0"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name \"Sumara Taranum Basith, Syeda\" uses the same given names as the registry's \"Syeda Sumara Taranum Basith\" in a different order, with the same last name, specialty and Tampa address, so it is the same clinician."
   },
   "q189": {
    "listing_ids": [
@@ -1996,7 +2000,7 @@
    ],
    "field": "specialty",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The directory's LCSW credential matches its Clinical Social Worker specialty, but the registry lists only a Mental Health Counselor taxonomy, so check the state license to confirm whether she is an LCSW or an LMHC."
   },
   "q7": {
    "listing_ids": [
@@ -2021,8 +2025,8 @@
     "99a6a2c50a624e944e29d29d5bcdb34067bb0347525d5072d271fada0538b262@e3709c20719c4a89ce5b343dc9ab848e3e8029c268764308c48db923d2b22765"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The NPI registry was updated in July 2023 and lists Dr. Bhat's only practice location in Chicago, IL, not the Tampa, FL listing, so she has likely moved; verify with the Tampa office and remove or update the listing."
   },
   "q131": {
    "listing_ids": [
@@ -2046,15 +2050,15 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry lists only a Fairfax, VA practice, but that record was last updated in February 2020 and may be stale, so call the Tampa office at 813-563-1155 to confirm whether Evangelin Browne still practices there."
   },
   "q34": {
    "listing_ids": [
     "317af82f1d3ff554a3dcaa1d8915eaef72079acc532f21741b2fb030b4838d48@abbbade7d55cc78bb9b317d8ab118022035726d2181fe70e12909572af800fc3"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory shows Sports Medicine under Internal Medicine while the registry lists Sports Medicine under Family Medicine; both describe the same MD sports medicine physician at a different level of detail, so no specialty correction is needed."
   },
   "q266": {
    "listing_ids": [
@@ -2070,8 +2074,8 @@
     "476601bc2bfd703845f0186b253d04367ab77dfd49ca695884ac54602c265c3f@e8eb4ee984b166c3170fe693b895ef55b382a9ad8cc211d50861960aae2435ab"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The registry's legal first name Ting matches the directory's middle initial T, and James is likely a preferred English name; last name, address and surgery taxonomy all match, so this is the same clinician and no name correction is needed."
   },
   "q269": {
    "listing_ids": [
@@ -2080,7 +2084,7 @@
    ],
    "field": "location",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The registry's only practice location is Syracuse, NY, but that record was last updated in October 2021 and may be stale (possibly a training-era address), so call the Tampa General office to confirm whether Dr. Bhat Kulthe Ramesh still practices at 2 Tampa General Cir."
   },
   "q255": {
    "listing_ids": [
@@ -2096,8 +2100,8 @@
     "a6e42757bca2733b1a0aca766ac6d87816f5e39b1160eef47ae97edd7ff18648@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory's last name 'Thomas Lahiff' contains the registry surname Lahiff, most likely as a compound surname or a stray middle name, and the first name Dylan, the psychiatry specialty and the phone 8138218038 all match the registry, so this is the same clinician."
   },
   "q120": {
    "listing_ids": [
@@ -2137,8 +2141,8 @@
     "ecd57ef3ebc7364fb3988233e3de5a2174bd438b7b9d3c15e198e8a4fdfc4ef2@91c095b282dcaee24e9c36b5aa9ccb38701265d44d4863c9ea783ec73e911ef1"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name 'Varun Sharma, Abhay MD' looks like a misordered form of Abhay (Varun) Sharma, and the registry's Abhay Sharma has the same otolaryngology specialty and USF Laurel Dr Tampa address, so it is the same person; consider reformatting the name to 'Sharma, Abhay Varun MD'."
   },
   "q216": {
    "listing_ids": [
@@ -2221,16 +2225,16 @@
     "ba7e6d88a157b033701423b38002c4f0560b6cbe409cd9c3f7ce99610b693f2a@8ee279771f554a1cf4b93214ef5609bf8743ae9f38bcda60802c9e065881139b"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Dr. Nappe is a DO physician registered in Emergency Medicine with a Medical Toxicology subspecialty, a field that overlaps with addiction medicine, so the Addiction Medicine physician listing is the same profession at a different level of detail; the registry also confirms the Tampa address."
   },
   "q281": {
    "listing_ids": [
     "c39e5822c26c1b1663e38a900f92f4960d25f9fb8cf678a1e7c5ba0d8d68e9a9@585fc9caa8cf24d45f13ac84ed9c3fc3545c824b41e71b025c05a6c25f9e3dc3"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "Dr. Epting is a DO registered under Interventional Pain Medicine, a physician subspecialty commonly reached through Physical Medicine & Rehabilitation, so the PM&R physician listing is the same profession at a different level of detail and needs no correction."
   },
   "q71": {
    "listing_ids": [
@@ -2287,8 +2291,8 @@
     "9868d714d303ca0dfbb76bc7d8ef453d41feb50358266bfa7c09d97ab340a43f@a53d4c2f33f332684db540a180ab185e84be3da7c59049cd3074accdcf4f2534"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The clinician is credentialed as an LMHC and registered in NPPES as a mental health and addiction counselor, but the directory shows her as a Massage Therapist (225700000X), so the specialty should be corrected to mental health counselor."
   },
   "q191": {
    "listing_ids": [
@@ -2303,8 +2307,8 @@
     "ac7a95fb1819a0fa370fb6183525317a8b1334f7b26ef77a687298b1f45194a4@6e4fad79bd00809437ce8adeb93a9133956e54e88f9a7d912fb1455bc75d5958"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The specialty and address match the registry, so this is the same clinician, but the directory misspells her name as \"Jullia Tomam\" instead of \"Julia Toman\" and the listing should be corrected."
   },
   "q58": {
    "listing_ids": [
@@ -2319,16 +2323,16 @@
     "773949052a8ef4cab93dfa6df7a89e3177f1166217187ab6700b99b3687043a8@fe9bf3964da287cddd73fa9f4bc70bda0c38cb56d48ed29c7cb1cfbb58e028a4"
    ],
    "field": "location",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The NPI registry was updated in March 2026 and lists this psychiatrist only at practices in Tennessee, Pennsylvania and Virginia, with nothing in Florida, so the Tampa listing is likely wrong; the toll-free directory number may point to a telehealth arrangement, so confirm with that group before removing the listing."
   },
   "q142": {
    "listing_ids": [
     "cc523a134f6c897c9119aee1c7cd0a05d28c9c5e3970621012c8db6f0c38ab72@0bd1f32b543086df8726c57632ea39e636fd2215e1d69231a62347dbc52d682a"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The first name, Adult Health NP taxonomy, street address and phone all match, and the registry record has not been updated since 2014, so Straka is most likely a married name not yet reflected in NPPES; confirm the name change with the office if needed."
   },
   "q204": {
    "listing_ids": [
@@ -2361,16 +2365,16 @@
     "33083e1a8b9e12319e7cb0bee6d81f87aede4ae299b0be1dc097c825580ef493@2452182e093162695aac4368f2b7e084e59360a6ae7d5bf7022b81733322d6e9"
    ],
    "field": "specialty",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "likely_wrong",
+   "reason": "The registry lists this MD only under Internal Medicine and Hospice and Palliative Medicine, with no psychiatry taxonomy, so showing her to members as a Psychiatry Physician is likely wrong and the specialty should be confirmed with the office and corrected."
   },
   "q39": {
    "listing_ids": [
     "82fcf0c6ed6ac8fda24adead01f6849b242bf9b7251527e823a2751f0c98b5bf@74a2799ba521d193aca0099adf87162d4308a079c2edf7e89a5a6300275e9bc5"
    ],
    "field": "name",
-   "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "verdict": "same",
+   "reason": "The directory name \"De La Luz Perez Parra, Yanet\" matches the registry's Yanet Perez Parra, differing only by an extra surname component, and the address, phone and nurse practitioner profession all agree, so no name correction is needed."
   },
   "q144": {
    "listing_ids": [
@@ -2405,7 +2409,7 @@
    ],
    "field": "name",
    "verdict": "unclear",
-   "reason": "Model reply could not be read."
+   "reason": "The first name, nurse practitioner taxonomy and phone number all match, but the registry lists the last name as McKinnish with no other last names on record, so the link to Garcia cannot be confirmed; call the office to check whether this is a married-name change and which surname she currently uses."
   },
   "q112": {
    "listing_ids": [
