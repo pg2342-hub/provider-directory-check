@@ -6,22 +6,41 @@
  "label": "Tampa, FL",
  "network": "FL Medicare HMO27",
  "pulled_on": "2026-12-07",
- "ambiguous_sent_to_claude": 470,
+ "ambiguous_sent_to_claude": 365,
  "listings": 2933,
  "clinicians": 2034,
- "flagged_listings": 928,
- "high_severity_listings": 9,
+ "flagged_listings": 276,
+ "high_severity_listings": 55,
  "behavioral_listings": 627,
- "behavioral_flagged": 260,
+ "behavioral_flagged": 74,
  "by_code": {
-  "ADDRESS_AND_PHONE_UNCONFIRMED": 893,
+  "SPECIALTY_UNCLEAR": 80,
+  "NAME_UNCLEAR": 51,
   "DUPLICATE_CONFLICT": 50,
+  "LOCATION_UNCLEAR": 45,
+  "LIKELY_MOVED": 32,
+  "WRONG_SPECIALTY": 14,
   "NAME_SWAPPED": 5,
   "NPI_NOT_FOUND": 3,
   "NO_NPI": 2,
   "NAME_MISMATCH": 1
  },
- "claude_reviewed": 0,
- "claude_verdicts": {},
- "claude_usage": null
+ "registry_unconfirmed_same_state": 998,
+ "claude_questions": 292,
+ "claude_listings_covered": 365,
+ "claude_verdicts": {
+  "name:same": 66,
+  "specialty:likely_wrong": 13,
+  "location:unclear": 32,
+  "specialty:same": 46,
+  "location:likely_wrong": 24,
+  "specialty:unclear": 72,
+  "name:unclear": 39
+ },
+ "claude_usage": {
+  "input": 249824,
+  "cache_read": 0,
+  "cache_write": 0,
+  "output": 47707
+ }
 }
